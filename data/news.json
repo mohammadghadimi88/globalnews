@@ -23,6 +23,1250 @@
     "rankScore": 95.05
   },
   {
+    "id": "gn-aed33c42ed2d6b19",
+    "title": "Match of the Day",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T23:37:55Z",
+    "summary": "Five games from the Premier League, including high-flying Hull’s trip to Manchester City.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Premier League",
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 80.79
+  },
+  {
+    "id": "gn-2d202ea3c721d8a5",
+    "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+    "source": "NPR",
+    "sourceId": "npr",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+    "publishedAt": "2026-12-19T22:31:42Z",
+    "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+    "author": "Lisa Hagen",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Americas",
+    "country": "United States",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 95.35
+  },
+  {
+    "id": "gn-74d479fac667caac",
+    "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T22:30:48Z",
+    "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 94.75
+  },
+  {
+    "id": "gn-c7a5ace93166dfea",
+    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+    "source": "NPR",
+    "sourceId": "npr",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+    "publishedAt": "2026-12-19T22:27:10Z",
+    "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+    "author": "Michael Levitt",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Africa",
+    "country": "Sudan",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 95.08
+  },
+  {
+    "id": "gn-3073deb02a462be5",
+    "title": "84-year-old Australian woman wins legal battle after daughter refuses to return A$725,000 apartment",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/australia/an-84-year-old-australian-woman-borrowed-against-her-own-home-to-buy-an-apartment-for-a725000-in-her-daughters-name-in-2021-five-years-later-a-judge-has-ordered-the-daughter-to-transfer-it-to-her/articleshow/136869914.cms",
+    "publishedAt": "2026-12-19T22:25:00Z",
+    "summary": "An 84-year-old Australian woman who borrowed against her home to buy a A$725,000 apartment in her daughter's name has won a court battle to recover it. The NSW Supreme Court ruled that the daughter must transfer the property to her mother...",
+    "author": "TOI World Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "health",
+    "subcategory": "public health",
+    "region": "Oceania",
+    "country": "Australia",
+    "tags": [
+      "Public Health",
+      "Health"
+    ],
+    "rankScore": 91.09
+  },
+  {
+    "id": "gn-3ed63292f55eb9ef",
+    "title": "India's Kumar extends record return for Asian darts",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T22:21:09Z",
+    "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Asia",
+    "tags": [
+      "Sports"
+    ],
+    "rankScore": 94.16
+  },
+  {
+    "id": "gn-140188bd2c514449",
+    "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+    "publishedAt": "2026-12-19T22:18:22Z",
+    "summary": "The Supreme Court is reportedly in a battle with the Justice Department to limit the scope of its investigation into who leaked the draft opinion for the 2022 overturning of Roe v. Wade. The court sent a memo to prosecutors in October, The...",
+    "author": "Suryatapa Chakraborty",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Americas",
+    "country": "United States",
+    "tags": [
+      "Public Health",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 91.24
+  },
+  {
+    "id": "gn-e2cf3cdf1a74fec9",
+    "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+    "publishedAt": "2026-12-19T22:11:36Z",
+    "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Middle East",
+    "country": "Qatar",
+    "tags": [
+      "Premier League",
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 94.15
+  },
+  {
+    "id": "gn-10d7b98f0dfcbe47",
+    "title": "Edwards submits Bouafia and calls out Van Steenis",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T22:10:23Z",
+    "summary": "Britain's Fabian Edwards sets his sights on PFL middleweight champion Costello van Steenis after a first-round submission win over Ilian Bouafia in Lyon.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "Britain",
+    "tags": [
+      "United Kingdom",
+      "Sports"
+    ],
+    "rankScore": 93.52
+  },
+  {
+    "id": "gn-2e621f57aaa2133e",
+    "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+    "source": "Financial Times",
+    "sourceId": "financial-times",
+    "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+    "publishedAt": "2026-12-19T22:08:57Z",
+    "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "business",
+    "priority": 95,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "elections",
+    "region": "Americas",
+    "country": "Us",
+    "tags": [
+      "Politics",
+      "Elections"
+    ],
+    "rankScore": 95.64
+  },
+  {
+    "id": "gn-cd1c2115bf819fad",
+    "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+    "publishedAt": "2026-12-19T22:07:15Z",
+    "summary": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel’s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police said protesters hurled stones, lit...",
+    "author": "Reuters",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "World"
+    ],
+    "rankScore": 92.24
+  },
+  {
+    "id": "gn-68d40f1cb2e4aad2",
+    "title": "CNA Explains: What happens if you mistakenly transfer money to the wrong PayNow account?",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/singapore/paynow-mistaken-transfer-wrong-account-6716801",
+    "publishedAt": "2026-12-19T22:07:09Z",
+    "summary": "A mistaken PayNow transfer to a recycled mobile number has sparked debate online. What obligations do banks have to help recover the funds, and are unintended recipients legally required to return the money?",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "business",
+    "subcategory": "banking",
+    "region": "Asia",
+    "country": "Singapore",
+    "tags": [
+      "Business",
+      "Banking"
+    ],
+    "rankScore": 91.69
+  },
+  {
+    "id": "gn-937c80f0191b629e",
+    "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+    "source": "The Hindu",
+    "sourceId": "the-hindu",
+    "url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
+    "publishedAt": "2026-12-19T22:01:45Z",
+    "summary": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 87,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 90.83
+  },
+  {
+    "id": "gn-6654d2e12bc6ef85",
+    "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+    "publishedAt": "2026-12-19T22:00:39Z",
+    "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Bangladesh",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 93.51
+  },
+  {
+    "id": "gn-956928d6d9634dbd",
+    "title": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
+    "publishedAt": "2026-12-19T22:00:09Z",
+    "summary": "When President Xi Jinping and his then-Peruvian counterpart Dina Boluarte gave an order in November 2024 to “open the port” via video link, cranes began moving cargo at Chancay terminal, while a Cosco shipping vessel sounded its horn and...",
+    "author": "Mia Nurmamat",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "China",
+    "tags": [
+      "China",
+      "World"
+    ],
+    "rankScore": 91.84
+  },
+  {
+    "id": "gn-9f79aaa65373df06",
+    "title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296",
+    "publishedAt": "2026-12-19T22:00:00Z",
+    "summary": "To strengthen its economy against imagined enemies, the US is shifting goalposts and jumping at shadows, says economics professor Danny Quah from the Lee Kuan Yew School of Public Policy.",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "business",
+    "subcategory": "economy",
+    "region": "Asia",
+    "country": "Singapore",
+    "tags": [
+      "Business",
+      "Economy"
+    ],
+    "rankScore": 91.28
+  },
+  {
+    "id": "gn-a386c723e5111f61",
+    "title": "Why the ‘honey trap’ label cuts deeper for women of Chinese descent",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/east-asia/chinese-asian-women-honeytrap-stigma-stereotype-6722621",
+    "publishedAt": "2026-12-19T22:00:00Z",
+    "summary": "In the wake of Nvidia chief Jensen Huang’s affair, six women tell CNA how ‘honey trap’ jokes reinforce longstanding racial and gender stereotypes, with consequences that extend well beyond social media.",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "technology",
+    "subcategory": "ai",
+    "region": "Asia",
+    "country": "Chinese",
+    "tags": [
+      "NVIDIA",
+      "Technology",
+      "Ai"
+    ],
+    "rankScore": 91.28
+  },
+  {
+    "id": "gn-da1c9561dc726b67",
+    "title": "Commentary: Your brain may be hiding Alzheimer’s from you – and that’s not always a good thing",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/commentary/dementia-symptoms-alzheimers-disease-brain-research-6568931",
+    "publishedAt": "2026-12-19T21:59:00Z",
+    "summary": "A brain that copes well with Alzheimer’s may also be hiding the disease, sometimes until it’s too late to act, says a neuroimmunology researcher.",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "health",
+    "subcategory": "public health",
+    "region": "Asia",
+    "country": "Singapore",
+    "tags": [
+      "Health",
+      "Public Health"
+    ],
+    "rankScore": 91.22
+  },
+  {
+    "id": "gn-7e6fc7a68e69e2e7",
+    "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T21:58:13Z",
+    "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Sports"
+    ],
+    "rankScore": 92.83
+  },
+  {
+    "id": "gn-ad701a04db6a42c6",
+    "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/",
+    "publishedAt": "2026-12-19T21:57:29Z",
+    "summary": "Three people survived a U.S. military strike on alleged drug boat in the Pacific Ocean on Friday, according to U.S. officials and another person familiar with the matter. They were transferred to a U.S. Coast Guard ship and are being...",
+    "author": "Filip Timotija",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "health",
+    "subcategory": "medicine",
+    "region": "Americas",
+    "country": "Us",
+    "tags": [
+      "Health",
+      "Medicine"
+    ],
+    "rankScore": 90.03
+  },
+  {
+    "id": "gn-d3a1d58249f95884",
+    "title": "Police fire tear gas as anti-government protests sweep France",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+    "publishedAt": "2026-12-19T21:53:46Z",
+    "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "France",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 93.13
+  },
+  {
+    "id": "gn-0c3f8b3731467d2c",
+    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+    "source": "Ars Technica",
+    "sourceId": "ars-technica",
+    "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+    "publishedAt": "2026-12-19T21:46:30Z",
+    "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+    "author": "Jennifer Ouellette",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "technology",
+    "priority": 92,
+    "language": "en",
+    "category": "technology",
+    "subcategory": "general",
+    "region": "Americas",
+    "country": "United States",
+    "tags": [
+      "Technology"
+    ],
+    "rankScore": 92.72
+  },
+  {
+    "id": "gn-ed408433726c11f8",
+    "title": "Melania Trump demands apology from lawmaker over Epstein comments",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/world/melania-trump-demand-apology-lawmaker-epstein-6727511",
+    "publishedAt": "2026-12-19T21:35:36Z",
+    "summary": "",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Americas",
+    "country": "Trump",
+    "tags": [
+      "Donald Trump",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 89.94
+  },
+  {
+    "id": "gn-63949985aecd34e9",
+    "title": "Hong Kong is back. But it’s a reinvention, not a return",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378372/hong-kong-back-its-reinvention-not-return",
+    "publishedAt": "2026-12-19T21:30:05Z",
+    "summary": "Returning to Hong Kong after more than a year away feels like walking into a city in mid-rehearsal for a different show. Leading a group of classmates from Oxford here not long ago, I found the city humming with a familiar kinetic energy...",
+    "author": "Neville Lai",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Hong Kong",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 90.19
+  },
+  {
+    "id": "gn-025543ac2ce99881",
+    "title": "Vance confronts hecklers at Turning Point USA conference",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/",
+    "publishedAt": "2026-12-19T21:25:37Z",
+    "summary": "Vice President Vance confronted hecklers Saturday as he delivered remarks on the midterms, what’s next for the Republican Party and the legacy of the late Charlie Kirk at a conference for conservative youth organization Turning Point USA...",
+    "author": "Julia Mueller",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "general",
+    "region": "Americas",
+    "country": "Usa",
+    "tags": [
+      "Politics"
+    ],
+    "rankScore": 88.31
+  },
+  {
+    "id": "gn-95e812ea6c2e607f",
+    "title": "Texas couple wins $34.5 million after oilfield truck crash leaves man permanently injured",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/us/a-texas-truck-driver-was-unable-to-return-to-work-following-a-2024-crash-involving-an-oilfield-companys-truck-a-jury-has-awarded-him-and-his-wife-more-than-34-5-million-following-a-two-week-trial/articleshow/136843795.cms",
+    "publishedAt": "2026-12-19T21:25:00Z",
+    "summary": "A Texas truck driver left with permanent nerve damage and multiple fractures after a 2024 collision with an oilfield truck has been awarded $34.5 million along with his wife. A jury held Cudd Pressure Control responsible after a two-week...",
+    "author": "TOI World Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 87.73
+  },
+  {
+    "id": "gn-b2ec8d2a91dcfdf2",
+    "title": "California vet awarded $6 million after being wrongly linked to death of bomb-sniffing police dog",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/us/a-california-veterinarian-was-named-in-a-sheriffs-memo-as-having-examined-a-police-dog-that-died-in-a-hot-car-despite-never-seeing-the-animal-a-jury-has-now-awarded-her-6-million-in-a-lawsuit-against-the-county/articleshow/136870922.cms",
+    "publishedAt": "2026-12-19T21:20:00Z",
+    "summary": "A California jury has awarded veterinarian Yolanda Cassidy $6 million after finding in her favour over a sheriff's department memo that falsely claimed she had examined a police dog that died in a hot patrol car. Cassidy said the...",
+    "author": "TOI World Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 87.47
+  },
+  {
+    "id": "gn-6b002da19c38c3b6",
+    "title": "Nigeria faces widespread electricity outage",
+    "source": "France 24",
+    "sourceId": "france24",
+    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+    "publishedAt": "2026-12-19T21:17:44Z",
+    "summary": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at...",
+    "author": "Clarisse FORTUNÉ",
+    "sourceRegion": "Europe",
+    "sourceCountry": "France",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "environment",
+    "subcategory": "climate",
+    "region": "Africa",
+    "country": "Nigeria",
+    "tags": [
+      "Environment",
+      "Climate"
+    ],
+    "rankScore": 89.56
+  },
+  {
+    "id": "gn-8799887db440f182",
+    "title": "Three survivors rescued after US boat strike in Pacific",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+    "publishedAt": "2026-12-19T21:10:29Z",
+    "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "health",
+    "subcategory": "medicine",
+    "region": "Americas",
+    "country": "Us",
+    "tags": [
+      "Health",
+      "Medicine"
+    ],
+    "rankScore": 90.84
+  },
+  {
+    "id": "gn-4de297e6d763ded9",
+    "title": "US believes Russia was behind Serbia explosives factory blast: NY Times",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/world/us-believes-russia-responsible-serbia-factory-blast-6727501",
+    "publishedAt": "2026-12-19T21:05:15Z",
+    "summary": "The explosion killed 16 people and injured more than 1,800, while Serbia is seeking international expert help and says no scenario is excluded.",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "culture",
+    "subcategory": "film",
+    "region": "Europe",
+    "country": "Russia",
+    "tags": [
+      "Russia",
+      "Culture",
+      "Film"
+    ],
+    "rankScore": 88.38
+  },
+  {
+    "id": "gn-a475be70ac5492bf",
+    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+    "source": "NPR",
+    "sourceId": "npr",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+    "publishedAt": "2026-12-19T21:00:36Z",
+    "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+    "author": "Michelle Aslam",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Americas",
+    "country": "United States",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 90.35
+  },
+  {
+    "id": "gn-f235621169a0f6cf",
+    "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+    "source": "The Hindu",
+    "sourceId": "the-hindu",
+    "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+    "publishedAt": "2026-12-19T20:57:25Z",
+    "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 87,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 87.45
+  },
+  {
+    "id": "gn-c6acee3841259f19",
+    "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+    "publishedAt": "2026-12-19T20:56:48Z",
+    "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Americas",
+    "country": "Us",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 90.17
+  },
+  {
+    "id": "gn-33490c19feb1c90c",
+    "title": "World Darts Championship schedule and results",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:56:08Z",
+    "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Sports"
+    ],
+    "rankScore": 89.59
+  },
+  {
+    "id": "gn-930e579851ca43b6",
+    "title": "Thune calls Heritage Foundation president ‘ill-informed,’ ‘irrelevant’ after criticism",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/",
+    "publishedAt": "2026-12-19T20:53:32Z",
+    "summary": "Senate Majority Leader John Thune (R-S.D.) hit back Saturday afternoon at criticism from Heritage Foundation President Kevin Roberts, calling him “ill-informed” on his leadership record in Congress. Fox News’s Aishah Hasnie asked the GOP...",
+    "author": "Sarah Davis",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Americas",
+    "country": "Congress",
+    "tags": [
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 86.71
+  },
+  {
+    "id": "gn-c2490b29f95477e5",
+    "title": "Israel imposes sweeping movement restrictions across West Bank",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+    "publishedAt": "2026-12-19T20:52:16Z",
+    "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "business",
+    "subcategory": "banking",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "Business",
+      "Banking"
+    ],
+    "rankScore": 89.95
+  },
+  {
+    "id": "gn-23f71446e7adda1c",
+    "title": "Watkins attracting Premier League interest - Sunday's gossip",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:47:37Z",
+    "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Premier League",
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 89.18
+  },
+  {
+    "id": "gn-446c8c6ddc558a67",
+    "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:41:48Z",
+    "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Premier League",
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 88.91
+  },
+  {
+    "id": "gn-cf00fdfdaa06077a",
+    "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+    "source": "BBC News",
+    "sourceId": "bbc-news",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:38:17Z",
+    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "world",
+    "priority": 96,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Americas",
+    "country": "Trump",
+    "tags": [
+      "Donald Trump",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 91.49
+  },
+  {
+    "id": "gn-00991b1290621956",
+    "title": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/",
+    "publishedAt": "2026-12-19T20:37:33Z",
+    "summary": "The crowd at Turning Point USA’s annual conference in Phoenix erupted in cheers when former Trump White House aide John McEntee slammed the Iran war as a “mistake,” comments which came as some Republicans break from the Trump...",
+    "author": "Ford McCracken",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 85.96
+  },
+  {
+    "id": "gn-ee222d1e3ba31040",
+    "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:35:02Z",
+    "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Sports"
+    ],
+    "rankScore": 88.59
+  },
+  {
+    "id": "gn-80f2393712f7e072",
+    "title": "MacKenzie Scott donates $50 million to nonprofit after a $1,000 loan once helped her stay in college",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/us/mackenzie-scott-nearly-dropped-out-of-college-before-a-roommate-lent-her-1000-she-has-now-donated-50-million-to-a-nonprofit-that-has-helped-more-than-100000-students-pursue-higher-education/articleshow/136781804.cms",
+    "publishedAt": "2026-12-19T20:30:00Z",
+    "summary": "MacKenzie Scott donated $50 million to College Possible through Yield Giving on December 3, 2026, to strengthen its long-term sustainability, organisational capacity and student programmes. Since 2000, the nonprofit has served 100,000...",
+    "author": "TOI World Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "business",
+    "subcategory": "companies",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "Business",
+      "Companies"
+    ],
+    "rankScore": 85.06
+  },
+  {
+    "id": "gn-28add771df67cb7a",
+    "title": "Liverpool deserved win in 'high-level' game - Iraola",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:29:47Z",
+    "summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Sports"
+    ],
+    "rankScore": 88.35
+  },
+  {
+    "id": "gn-36e42b0153300973",
+    "title": "Melania Trump demands apology from Thomas Massie after he claims Epstein files may contain ‘embarrassing’ information about her: 'Using me as a pawn in your sophomoric political game'",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/us/melania-trump-demands-apology-from-thomas-massie-after-he-claims-epstein-files-may-contain-embarrassing-information-about-her-using-me-as-a-pawn-in-your-sophomoric-political-game/articleshow/136884933.cms",
+    "publishedAt": "2026-12-19T20:28:08Z",
+    "summary": "",
+    "author": "Poulomi Ghosh",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Americas",
+    "country": "Trump",
+    "tags": [
+      "Donald Trump",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 72.23
+  },
+  {
+    "id": "gn-69e973a6f4784f95",
+    "title": "Actress Marsha Mason's 228-acre herb farm across the river from Georgia O'Keeffe's home listed for $13.5 million",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/real-estate/news/actress-marsha-mason-paid-about-1-million-for-bare-land-in-new-mexico-in-1993-turned-it-into-a-228-acre-herb-farm-across-the-river-from-georgia-okeeffes-home-and-the-estate-is-now-listed-for-13-5-million/articleshow/136869656.cms",
+    "publishedAt": "2026-12-19T20:25:00Z",
+    "summary": "",
+    "author": "TOI Real Estate Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "science",
+    "subcategory": "space",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "Science",
+      "Space"
+    ],
+    "rankScore": 84.84
+  },
+  {
+    "id": "gn-2961093ee6befefc",
+    "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+    "publishedAt": "2026-12-19T20:24:59Z",
+    "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "Spain",
+    "tags": [
+      "Cybersecurity",
+      "World"
+    ],
+    "rankScore": 88.69
+  },
+  {
+    "id": "gn-f36a31157e803cbc",
+    "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+    "publishedAt": "2026-12-19T20:19:05Z",
+    "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast...",
+    "author": "Agence France-Presse",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "culture",
+    "subcategory": "film",
+    "region": "Europe",
+    "country": "Russia",
+    "tags": [
+      "Russia",
+      "Culture",
+      "Film"
+    ],
+    "rankScore": 86.78
+  },
+  {
+    "id": "gn-f6a66887cf61ed66",
+    "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "source": "France 24",
+    "sourceId": "france24",
+    "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+    "publishedAt": "2026-12-19T20:17:34Z",
+    "summary": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month, while the government warned against protest violence...",
+    "author": "FRANCE 24",
+    "sourceRegion": "Europe",
+    "sourceCountry": "France",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "business",
+    "subcategory": "markets",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "Business",
+      "Markets"
+    ],
+    "rankScore": 86.71
+  },
+  {
+    "id": "gn-12c703c29b5c77f8",
+    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:17:15Z",
+    "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Premier League",
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 87.79
+  },
+  {
+    "id": "gn-8a5a283d46e2cb30",
+    "title": "South Africa's Pretorius ruled out of England series with broken thumb",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/sport/south-africas-pretorius-ruled-out-england-series-broken-thumb-6727466",
+    "publishedAt": "2026-12-19T20:16:57Z",
+    "summary": "",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Africa",
+    "country": "Africa",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 86.13
+  },
+  {
+    "id": "gn-c75243c26a0fa55d",
+    "title": "Netanyahu tells protesters to fight new Israeli govt 'everywhere'",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/world/netanyahu-israel-protest-eisenkot-fight-everywhere-6727456",
+    "publishedAt": "2026-12-19T20:16:00Z",
+    "summary": "Netanyahu has called for nationwide demonstrations to topple Eisenkot’s coalition, arguing it lacks a “Jewish majority” because it relied on Arab lawmakers’ votes.",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "World"
+    ],
+    "rankScore": 86.09
+  },
+  {
+    "id": "gn-6b9c635b2af233e4",
+    "title": "'No H-1B stamping slots in India, not even for 2027': Visa guide says many Indians won't get their stamping and shuffling between agents won't fix it",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/us/no-h-1b-stamping-slots-in-india-not-even-for-2027-visa-guide-says-many-indians-wont-get-their-stamping-and-shuffling-between-agents-wont-fix-it/articleshow/136884866.cms",
+    "publishedAt": "2026-12-19T20:15:17Z",
+    "summary": "",
+    "author": "Poulomi Ghosh",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 71.75
+  },
+  {
     "id": "gn-d6a15c55067ae210",
     "title": "Watch Sportscene highlights",
     "source": "BBC Sport",
@@ -44,6 +1288,313 @@
       "Sports"
     ],
     "rankScore": 80.79
+  },
+  {
+    "id": "gn-0fa05cae3c129e91",
+    "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+    "source": "The Guardian",
+    "sourceId": "the-guardian",
+    "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+    "publishedAt": "2026-12-19T20:11:49Z",
+    "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over...",
+    "author": "Nadeem Badshah and agency",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "world",
+    "priority": 94,
+    "language": "en",
+    "category": "culture",
+    "subcategory": "books",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Culture",
+      "Books"
+    ],
+    "rankScore": 89.21
+  },
+  {
+    "id": "gn-ebbd9f84d90dd5e3",
+    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+    "publishedAt": "2026-12-19T20:02:06Z",
+    "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Saudi",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 87.69
+  },
+  {
+    "id": "gn-fdc0249930803cdb",
+    "title": "Spotify Wrapped: How much does it know about you?",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+    "publishedAt": "2026-12-19T20:00:48Z",
+    "summary": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Qatar",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 87.63
+  },
+  {
+    "id": "gn-d2a2373deb15b8fa",
+    "title": "Coventry earn late point to extend Bournemouth's winless run",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:00:40Z",
+    "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Sports"
+    ],
+    "rankScore": 87.08
+  },
+  {
+    "id": "gn-643b2193414085ca",
+    "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:00:34Z",
+    "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Premier League",
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 87.07
+  },
+  {
+    "id": "gn-6b17162a7234ac5c",
+    "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:00:31Z",
+    "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Premier League",
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 87.07
+  },
+  {
+    "id": "gn-d34e945c9fad4396",
+    "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T20:00:18Z",
+    "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the...",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Premier League",
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 87.06
+  },
+  {
+    "id": "gn-8804ffd2e83cfbde",
+    "title": "Leeds flying high into festive fixtures after Calvert-Lewin double",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/sport/leeds-flying-high-festive-fixtures-after-calvert-lewin-double-6727451",
+    "publishedAt": "2026-12-19T19:53:22Z",
+    "summary": "",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Singapore",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 85.12
+  },
+  {
+    "id": "gn-61dafef89993a3bf",
+    "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+    "publishedAt": "2026-12-19T19:53:00Z",
+    "summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "elections",
+    "region": "Middle East",
+    "country": "Qatar",
+    "tags": [
+      "Politics",
+      "Elections"
+    ],
+    "rankScore": 87.31
+  },
+  {
+    "id": "gn-8a742d6051e15ebb",
+    "title": "Why does London say Wallahi?",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+    "publishedAt": "2026-12-19T19:52:46Z",
+    "summary": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "London",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 74.2
+  },
+  {
+    "id": "gn-da4eef5a995591a3",
+    "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/world/yemen-houthi-threaten-saudi-port-ras-isa-6727426",
+    "publishedAt": "2026-12-19T19:43:26Z",
+    "summary": "",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Saudi",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 84.71
+  },
+  {
+    "id": "gn-0384f9be9db8ba8e",
+    "title": "Gakpo clinical for Liverpool but Tottenham rue Solanke misses",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/sport/gakpo-clinical-liverpool-tottenham-rue-solanke-misses-6727441",
+    "publishedAt": "2026-12-19T19:40:15Z",
+    "summary": "",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Singapore",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 84.58
+  },
+  {
+    "id": "gn-1f13dde55ab4f19e",
+    "title": "Roma handed 3-0 defeat by Juve, Milan frustrated in Como draw",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/sport/roma-handed-3-0-defeat-juve-milan-frustrated-in-como-draw-6727431",
+    "publishedAt": "2026-12-19T19:36:47Z",
+    "summary": "",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Singapore",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 84.45
   },
   {
     "id": "gn-1cfb3ccdcbb085e9",
@@ -69,6 +1620,123 @@
     "rankScore": 93.08
   },
   {
+    "id": "gn-dc0f0799ed242277",
+    "title": "An ex-NRI man names one unique thing he misses in India after he shifted from Melbourne. It's not clean air",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/nri/an-ex-nri-man-names-one-unique-thing-he-misses-in-india-after-he-shifted-from-melbourne-its-not-clean-air/articleshow/136884558.cms",
+    "publishedAt": "2026-12-19T19:34:51Z",
+    "summary": "",
+    "author": "Poulomi Ghosh",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 82.72
+  },
+  {
+    "id": "gn-4ce9a4b23af523ca",
+    "title": "Why Nigeria’s battleground state is split ahead of January elections",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+    "publishedAt": "2026-12-19T19:33:09Z",
+    "summary": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Africa",
+    "country": "Nigeria",
+    "tags": [
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 86.5
+  },
+  {
+    "id": "gn-470e0b0899e01946",
+    "title": "Australian court removes executor over delay in distributing A$430,659 estate",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/australia/an-australian-man-left-an-estate-valued-at-a430659-to-institutions-and-individuals-when-he-died-aged-92-five-years-later-a-judge-has-removed-the-executor-who-had-paid-himself-but-not-finished-the-distributions/articleshow/136845919.cms",
+    "publishedAt": "2026-12-19T19:30:00Z",
+    "summary": "An Australian court has removed an executor after finding that he failed to complete the distribution of a A$430,659 estate more than five years after the deceased’s death. The executor had received A$55,565 from the estate while some...",
+    "author": "TOI World Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Oceania",
+    "country": "Australia",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 82.53
+  },
+  {
+    "id": "gn-789fc9228baa4ec4",
+    "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+    "publishedAt": "2026-12-19T19:28:57Z",
+    "summary": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Gaza",
+    "tags": [
+      "Middle East",
+      "World"
+    ],
+    "rankScore": 86.33
+  },
+  {
+    "id": "gn-afc4e284f6e911c0",
+    "title": "Sheehan treble as seven-try Leinster beat Glasgow",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T19:27:52Z",
+    "summary": "Dan Sheehan scores a hat-trick of tries as Leinster bounce back from a rare Champions Cup pool stage defeat with a bonus-point United Rugby Championship victory over Glasgow Warriors.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Sports"
+    ],
+    "rankScore": 85.74
+  },
+  {
     "id": "gn-329851cd7f97bb21",
     "title": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
     "source": "CNA",
@@ -91,7 +1759,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 92.5
+    "rankScore": 84.07
   },
   {
     "id": "gn-c9e1d46bb19dba9d",
@@ -115,7 +1783,7 @@
       "Health",
       "Medicine"
     ],
-    "rankScore": 90.72
+    "rankScore": 82.33
   },
   {
     "id": "gn-4534b7941d005d0b",
@@ -140,7 +1808,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 94.02
+    "rankScore": 85.63
   },
   {
     "id": "gn-3fb12772619fba0c",
@@ -164,7 +1832,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 93.97
+    "rankScore": 85.6
   },
   {
     "id": "gn-23ffaf3a8b9b144d",
@@ -188,7 +1856,7 @@
       "Science",
       "Research"
     ],
-    "rankScore": 90.42
+    "rankScore": 82.13
   },
   {
     "id": "gn-64a8b4cce722925f",
@@ -197,7 +1865,7 @@
     "sourceId": "the-guardian",
     "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
     "publishedAt": "2026-12-19T19:19:10Z",
-    "summary": "Courts ban planned march through Paris, while police check bags at train stations and use teargas in clashes with protesters French police using teargas clashed with protesters Saturday as authorities used a mass presence of security...",
+    "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces...",
     "author": "AFP in Paris",
     "sourceRegion": "Europe",
     "sourceCountry": "United Kingdom",
@@ -212,7 +1880,7 @@
       "Culture",
       "Books"
     ],
-    "rankScore": 95.32
+    "rankScore": 87.05
   },
   {
     "id": "gn-02b023da15c616d9",
@@ -236,7 +1904,7 @@
       "Business",
       "Companies"
     ],
-    "rankScore": 91.43
+    "rankScore": 83.17
   },
   {
     "id": "gn-19470614034800e9",
@@ -259,7 +1927,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 91.42
+    "rankScore": 83.17
   },
   {
     "id": "gn-d61c14a3fb55a5c4",
@@ -282,7 +1950,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 91.41
+    "rankScore": 83.16
   },
   {
     "id": "gn-fb03bebd339e161c",
@@ -306,7 +1974,7 @@
       "Public Health",
       "World"
     ],
-    "rankScore": 91.19
+    "rankScore": 83.02
   },
   {
     "id": "gn-97562059085b154f",
@@ -330,7 +1998,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 96.04
+    "rankScore": 87.9
   },
   {
     "id": "gn-4af575edb8b2102a",
@@ -354,7 +2022,7 @@
       "Environment",
       "Climate"
     ],
-    "rankScore": 90.8
+    "rankScore": 82.76
   },
   {
     "id": "gn-64157d1d35a781da",
@@ -377,7 +2045,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 95.74
+    "rankScore": 87.7
   },
   {
     "id": "gn-cc1175773a680da9",
@@ -402,7 +2070,7 @@
       "Technology",
       "Gadgets"
     ],
-    "rankScore": 92.97
+    "rankScore": 84.94
   },
   {
     "id": "gn-ecbf520ce86f916e",
@@ -411,7 +2079,7 @@
     "sourceId": "the-guardian",
     "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
     "publishedAt": "2026-12-19T19:06:48Z",
-    "summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus An indoor carnival in Glasgow will not reopen this winter following a fairground ride accident that left three people hurt...",
+    "summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus An indoor carnival in Glasgow will not reopen this winter after a fairground ride accident left three people hurt, including a...",
     "author": "Priya Bharadia, Patrick Greenfield and Nadeem Badshah",
     "sourceRegion": "Europe",
     "sourceCountry": "United Kingdom",
@@ -425,7 +2093,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 94.61
+    "rankScore": 86.58
   },
   {
     "id": "gn-3dff2ead8714a7a5",
@@ -448,7 +2116,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.98
+    "rankScore": 69.24
   },
   {
     "id": "gn-701f41b4b4095a16",
@@ -473,7 +2141,7 @@
       "Culture",
       "Film"
     ],
-    "rankScore": 90.46
+    "rankScore": 82.53
   },
   {
     "id": "gn-99d48993b037e6ce",
@@ -497,7 +2165,7 @@
       "Technology",
       "Software"
     ],
-    "rankScore": 94.27
+    "rankScore": 86.36
   },
   {
     "id": "gn-578a87cf984bfaac",
@@ -520,7 +2188,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 89.31
+    "rankScore": 81.4
   },
   {
     "id": "gn-0fb5d1f1c8b633bd",
@@ -545,7 +2213,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 89.83
+    "rankScore": 81.93
   },
   {
     "id": "gn-e26d00690f39e952",
@@ -568,7 +2236,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 90.36
+    "rankScore": 82.47
   },
   {
     "id": "gn-8dd809e43370e731",
@@ -593,7 +2261,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 91.34
+    "rankScore": 83.49
   },
   {
     "id": "gn-9fd80d5083a4f7d5",
@@ -616,7 +2284,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 90.23
+    "rankScore": 82.38
   },
   {
     "id": "gn-769cbf97b0b5b68b",
@@ -639,7 +2307,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 90.06
+    "rankScore": 82.27
   },
   {
     "id": "gn-25a4254c78bf9e43",
@@ -662,7 +2330,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 89.86
+    "rankScore": 82.14
   },
   {
     "id": "gn-1a8756cb83f9b0dd",
@@ -686,7 +2354,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 92.01
+    "rankScore": 84.3
   },
   {
     "id": "gn-5dc73a43998eec41",
@@ -710,7 +2378,7 @@
       "Business",
       "Banking"
     ],
-    "rankScore": 89.63
+    "rankScore": 81.98
   },
   {
     "id": "gn-41c9c032a6b696b5",
@@ -733,7 +2401,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 91.82
+    "rankScore": 84.17
   },
   {
     "id": "gn-819019f20e6fb932",
@@ -757,7 +2425,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 89.56
+    "rankScore": 81.94
   },
   {
     "id": "gn-c067c72fd0ac5fa9",
@@ -783,7 +2451,7 @@
       "Health",
       "Medicine"
     ],
-    "rankScore": 88.92
+    "rankScore": 81.33
   },
   {
     "id": "gn-2c9df617d5e92a24",
@@ -808,7 +2476,7 @@
       "Sports",
       "Motorsport"
     ],
-    "rankScore": 89.93
+    "rankScore": 82.37
   },
   {
     "id": "gn-c3d414d90c892562",
@@ -831,7 +2499,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.24
+    "rankScore": 80.69
   },
   {
     "id": "gn-4fd9525549680287",
@@ -855,7 +2523,7 @@
       "Sports",
       "Olympics"
     ],
-    "rankScore": 89.27
+    "rankScore": 81.74
   },
   {
     "id": "gn-0c68834fb69dc027",
@@ -878,7 +2546,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 89.18
+    "rankScore": 81.68
   },
   {
     "id": "gn-cc4f77e1beeee38f",
@@ -901,7 +2569,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 91.38
+    "rankScore": 83.88
   },
   {
     "id": "gn-9eed625ff4b294f4",
@@ -924,7 +2592,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 91.37
+    "rankScore": 83.87
   },
   {
     "id": "gn-8b81533ec3e84604",
@@ -948,7 +2616,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 89.1
+    "rankScore": 81.63
   },
   {
     "id": "gn-981bec0524250215",
@@ -973,7 +2641,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 89.03
+    "rankScore": 81.58
   },
   {
     "id": "gn-2b00a6324020785d",
@@ -997,7 +2665,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 92.82
+    "rankScore": 85.39
   },
   {
     "id": "gn-d296f123f311f698",
@@ -1023,7 +2691,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 92.81
+    "rankScore": 85.38
   },
   {
     "id": "gn-812b19e6255fe14e",
@@ -1046,7 +2714,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 92.78
+    "rankScore": 85.36
   },
   {
     "id": "gn-17400f0bcf30bf39",
@@ -1055,7 +2723,7 @@
     "sourceId": "bbc-sport",
     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss",
     "publishedAt": "2026-12-19T18:30:46Z",
-    "summary": "Wales and Cardiff flanker James Botham faces a race to be for the start of next year's Six Nations.",
+    "summary": "Wales and Cardiff flanker James Botham faces a race to be fit for the start of next year's Six Nations.",
     "author": "",
     "sourceRegion": "Europe",
     "sourceCountry": "United Kingdom",
@@ -1070,7 +2738,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 91.0
+    "rankScore": 83.63
   },
   {
     "id": "gn-685396f07adce204",
@@ -1095,7 +2763,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 88.06
+    "rankScore": 80.75
   },
   {
     "id": "gn-5bcd3d2dbac03a1f",
@@ -1118,7 +2786,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 89.64
+    "rankScore": 82.35
   },
   {
     "id": "gn-5d2de0907db2b1c9",
@@ -1141,7 +2809,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.41
+    "rankScore": 80.13
   },
   {
     "id": "gn-b698ed6980c56fb8",
@@ -1164,7 +2832,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.36
+    "rankScore": 80.1
   },
   {
     "id": "gn-bc9ac7a77af7888c",
@@ -1187,7 +2855,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.41
+    "rankScore": 81.17
   },
   {
     "id": "gn-9f1aa1016eed5397",
@@ -1211,7 +2879,7 @@
       "Environment",
       "Conservation"
     ],
-    "rankScore": 87.26
+    "rankScore": 80.03
   },
   {
     "id": "gn-936e6d40da12e87b",
@@ -1234,7 +2902,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.29
+    "rankScore": 81.08
   },
   {
     "id": "gn-3137263573f32118",
@@ -1257,7 +2925,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.28
+    "rankScore": 81.08
   },
   {
     "id": "gn-9121e058de1dc2ba",
@@ -1280,7 +2948,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.15
+    "rankScore": 79.96
   },
   {
     "id": "gn-d11cabce30d8fdb6",
@@ -1303,7 +2971,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.68
+    "rankScore": 81.53
   },
   {
     "id": "gn-2e39858e66cd987f",
@@ -1326,7 +2994,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.02
+    "rankScore": 79.87
   },
   {
     "id": "gn-ac63c5810ba8697f",
@@ -1351,7 +3019,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 88.58
+    "rankScore": 81.46
   },
   {
     "id": "gn-0efa7e39b97c8087",
@@ -1374,7 +3042,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.03
+    "rankScore": 80.91
   },
   {
     "id": "gn-4f0d8cc5cbe96303",
@@ -1398,7 +3066,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 87.95
+    "rankScore": 80.85
   },
   {
     "id": "gn-ed6c055b3342a721",
@@ -1422,7 +3090,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 87.39
+    "rankScore": 80.29
   },
   {
     "id": "gn-b0d66a7e3bf31820",
@@ -1445,7 +3113,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 89.91
+    "rankScore": 82.89
   },
   {
     "id": "gn-98caaf9d2bcaf316",
@@ -1470,7 +3138,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 89.91
+    "rankScore": 82.89
   },
   {
     "id": "gn-d1b15526c9b77f33",
@@ -1493,7 +3161,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.69
+    "rankScore": 80.68
   },
   {
     "id": "gn-cc4657f8544595b4",
@@ -1516,7 +3184,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.68
+    "rankScore": 80.67
   },
   {
     "id": "gn-69e8d13234a5bbbe",
@@ -1539,7 +3207,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.55
+    "rankScore": 80.58
   },
   {
     "id": "gn-a1d7cdf284a43a62",
@@ -1563,7 +3231,7 @@
       "China",
       "World"
     ],
-    "rankScore": 90.24
+    "rankScore": 83.29
   },
   {
     "id": "gn-9d817a390d02c4eb",
@@ -1586,7 +3254,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.46
+    "rankScore": 80.52
   },
   {
     "id": "gn-1d1d800e340b1314",
@@ -1610,7 +3278,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 87.36
+    "rankScore": 80.45
   },
   {
     "id": "gn-ec4c5480134dc8b4",
@@ -1633,7 +3301,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.29
+    "rankScore": 80.4
   },
   {
     "id": "gn-a3628e7d57a7b05e",
@@ -1657,7 +3325,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 86.72
+    "rankScore": 79.84
   },
   {
     "id": "gn-a653e8f5d852eb30",
@@ -1680,7 +3348,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 88.92
+    "rankScore": 82.04
   },
   {
     "id": "gn-c133af6cba9003d0",
@@ -1703,7 +3371,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.1
+    "rankScore": 80.28
   },
   {
     "id": "gn-85f629bd6ae17eaf",
@@ -1726,7 +3394,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 89.68
+    "rankScore": 82.91
   },
   {
     "id": "gn-937ae1fc31991e2a",
@@ -1750,30 +3418,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 86.32
-  },
-  {
-    "id": "gn-f235621169a0f6cf",
-    "title": "West Bengal mine explosion LIVE: CM Adhikari chairs review meeting; death toll remains at 42",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
-    "publishedAt": "2026-12-19T17:47:36Z",
-    "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 86.69
+    "rankScore": 79.57
   },
   {
     "id": "gn-3b37b83d9840b77a",
@@ -1796,7 +3441,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 86.63
+    "rankScore": 79.95
   },
   {
     "id": "gn-31422e461566e9ee",
@@ -1821,7 +3466,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 87.12
+    "rankScore": 80.46
   },
   {
     "id": "gn-6d677c41806e41a0",
@@ -1844,7 +3489,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 86.52
+    "rankScore": 79.88
   },
   {
     "id": "gn-eb24f0a43b7002a2",
@@ -1868,7 +3513,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 86.47
+    "rankScore": 79.84
   },
   {
     "id": "gn-46998f5ad0be4cc9",
@@ -1892,7 +3537,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 86.38
+    "rankScore": 79.78
   },
   {
     "id": "gn-ca0ae8e0a1f608e2",
@@ -1916,7 +3561,7 @@
       "Business",
       "Companies"
     ],
-    "rankScore": 86.32
+    "rankScore": 79.74
   },
   {
     "id": "gn-f8b1343b1f71010d",
@@ -1940,7 +3585,7 @@
       "Health",
       "Medicine"
     ],
-    "rankScore": 86.31
+    "rankScore": 79.73
   },
   {
     "id": "gn-644e1bafa2c4c9a2",
@@ -1963,7 +3608,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 85.08
+    "rankScore": 78.55
   },
   {
     "id": "gn-55e89121546b880f",
@@ -1986,7 +3631,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 86.14
+    "rankScore": 79.62
   },
   {
     "id": "gn-93aeb235c8ee758c",
@@ -2011,7 +3656,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 88.32
+    "rankScore": 81.8
   },
   {
     "id": "gn-fe86bb6029342f24",
@@ -2082,7 +3727,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 85.91
+    "rankScore": 79.46
   },
   {
     "id": "gn-d564aa9e4720fec2",
@@ -2105,7 +3750,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 86.34
+    "rankScore": 79.92
   },
   {
     "id": "gn-de5207d97229af39",
@@ -2128,7 +3773,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 85.74
+    "rankScore": 79.34
   },
   {
     "id": "gn-88c10ede996ddbc3",
@@ -2152,7 +3797,7 @@
       "China",
       "World"
     ],
-    "rankScore": 85.71
+    "rankScore": 79.32
   },
   {
     "id": "gn-e6118681516f0592",
@@ -2179,7 +3824,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 90.51
+    "rankScore": 84.17
   },
   {
     "id": "gn-ed660e6db98a6853",
@@ -2202,7 +3847,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.3
+    "rankScore": 81.96
   },
   {
     "id": "gn-dc9853b36b51ed17",
@@ -2226,7 +3871,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 88.21
+    "rankScore": 81.89
   },
   {
     "id": "gn-7f340fff44016c08",
@@ -2251,7 +3896,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 85.43
+    "rankScore": 79.13
   },
   {
     "id": "gn-7035cb76fb8b7d48",
@@ -2274,7 +3919,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.17
+    "rankScore": 81.87
   },
   {
     "id": "gn-0856345d9b772580",
@@ -2297,7 +3942,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 85.9
+    "rankScore": 79.62
   },
   {
     "id": "gn-a9fa715d2460ee3e",
@@ -2322,7 +3967,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 85.3
+    "rankScore": 79.03
   },
   {
     "id": "gn-75eedd3a19d244d7",
@@ -2345,7 +3990,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 87.34
+    "rankScore": 81.13
   },
   {
     "id": "gn-45739fc8d75e5337",
@@ -2368,7 +4013,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 85.13
+    "rankScore": 78.92
   },
   {
     "id": "gn-2cc86e4f5f3f1653",
@@ -2392,7 +4037,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 85.13
+    "rankScore": 78.92
   },
   {
     "id": "gn-da8562d98848a61f",
@@ -2439,7 +4084,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.85
+    "rankScore": 78.73
   },
   {
     "id": "gn-1a76d752b3a13bda",
@@ -2463,7 +4108,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 84.85
+    "rankScore": 78.72
   },
   {
     "id": "gn-d96b088a8d43bab9",
@@ -2487,7 +4132,32 @@
       "Russia",
       "World"
     ],
-    "rankScore": 85.37
+    "rankScore": 79.25
+  },
+  {
+    "id": "gn-7c9b083546204bd5",
+    "title": "Amarinder Singh | Captain returns",
+    "source": "The Hindu",
+    "sourceId": "the-hindu",
+    "url": "https://www.thehindu.com/news/national/amarinder-singh-captain-returns/article71836125.ece",
+    "publishedAt": "2026-12-19T17:05:26Z",
+    "summary": "The former Punjab CM who returned to the Congress five years after quitting the party has ruled out contesting the Assembly election but has not ruled out becoming CM if the party wins",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 87,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Americas",
+    "country": "Congress",
+    "tags": [
+      "Public Health",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 78.7
   },
   {
     "id": "gn-86881e31d79885fe",
@@ -2512,7 +4182,7 @@
       "Cybersecurity",
       "Technology"
     ],
-    "rankScore": 88.47
+    "rankScore": 82.41
   },
   {
     "id": "gn-e897ecf70ecfed22",
@@ -2536,7 +4206,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 84.04
+    "rankScore": 77.99
   },
   {
     "id": "gn-df64c5a3f5d83f10",
@@ -2561,7 +4231,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 84.04
+    "rankScore": 77.99
   },
   {
     "id": "gn-94fe84d79a2418c9",
@@ -2584,7 +4254,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.57
+    "rankScore": 78.53
   },
   {
     "id": "gn-92f7935a8cc84d6d",
@@ -2607,7 +4277,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.43
+    "rankScore": 78.43
   },
   {
     "id": "gn-d9667311857d3895",
@@ -2635,27 +4305,27 @@
     "rankScore": 70.82
   },
   {
-    "id": "gn-3ed63292f55eb9ef",
-    "title": "Greaves last woman standing as Chisnall beats Ashton",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-19T16:55:25Z",
-    "summary": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+    "id": "gn-7c08383fa1f21462",
+    "title": "Leverkusen beat Frankfurt 4-1 to go top, nine-man Dortmund lose at Leipzig",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/sport/leverkusen-beat-frankfurt-4-1-go-top-nine-man-dortmund-lose-leipzig-6727321",
+    "publishedAt": "2026-12-19T16:52:28Z",
+    "summary": "",
     "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
     "language": "en",
-    "category": "sports",
+    "category": "world",
     "subcategory": "general",
-    "region": "Europe",
-    "country": "United Kingdom",
+    "region": "Asia",
+    "country": "Singapore",
     "tags": [
-      "Sports"
+      "World"
     ],
-    "rankScore": 86.6
+    "rankScore": 78.87
   },
   {
     "id": "gn-769b4c36ec7853e5",
@@ -2702,7 +4372,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 84.25
+    "rankScore": 78.31
   },
   {
     "id": "gn-f685928ae7161305",
@@ -2726,7 +4396,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 88.04
+    "rankScore": 82.11
   },
   {
     "id": "gn-e30c17331edeed95",
@@ -2749,7 +4419,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.11
+    "rankScore": 78.21
   },
   {
     "id": "gn-b8cb26016c3b638c",
@@ -2773,7 +4443,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 86.8
+    "rankScore": 80.92
   },
   {
     "id": "gn-1f6e73ea334598e9",
@@ -2797,7 +4467,7 @@
       "Business",
       "Banking"
     ],
-    "rankScore": 84.05
+    "rankScore": 78.16
   },
   {
     "id": "gn-2723bbe467e43700",
@@ -2848,7 +4518,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 83.29
+    "rankScore": 77.47
   },
   {
     "id": "gn-6cb9999486713ec3",
@@ -2872,7 +4542,7 @@
       "Ukraine",
       "World"
     ],
-    "rankScore": 84.93
+    "rankScore": 79.11
   },
   {
     "id": "gn-a8c1c73f746e25c7",
@@ -2896,7 +4566,7 @@
       "Environment",
       "Energy"
     ],
-    "rankScore": 83.8
+    "rankScore": 77.99
   },
   {
     "id": "gn-79bb5d00c2c55ed3",
@@ -2920,7 +4590,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 83.74
+    "rankScore": 77.95
   },
   {
     "id": "gn-ad47ab5ea91eb318",
@@ -2943,7 +4613,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.79
+    "rankScore": 79.01
   },
   {
     "id": "gn-ccfaedd80cbeb132",
@@ -2990,7 +4660,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 83.54
+    "rankScore": 77.81
   },
   {
     "id": "gn-d4f49cb086fca414",
@@ -3062,7 +4732,7 @@
       "Politics",
       "European Politics"
     ],
-    "rankScore": 83.41
+    "rankScore": 77.72
   },
   {
     "id": "gn-178f462b40debf0e",
@@ -3109,7 +4779,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 83.33
+    "rankScore": 77.66
   },
   {
     "id": "gn-1985ba89c815b8d3",
@@ -3133,7 +4803,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 82.72
+    "rankScore": 77.06
   },
   {
     "id": "gn-dee33d1dda2d8a33",
@@ -3181,7 +4851,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 84.21
+    "rankScore": 78.6
   },
   {
     "id": "gn-d3ee4d856b35e79b",
@@ -3204,7 +4874,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 82.98
+    "rankScore": 77.41
   },
   {
     "id": "gn-9c1a69af76f0ab90",
@@ -3228,7 +4898,7 @@
       "Health",
       "Medicine"
     ],
-    "rankScore": 82.95
+    "rankScore": 77.39
   },
   {
     "id": "gn-14dbae51dd4daed9",
@@ -3252,30 +4922,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 86.72
-  },
-  {
-    "id": "gn-33490c19feb1c90c",
-    "title": "World Darts Championship schedule and results",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-19T16:16:36Z",
-    "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
-    "language": "en",
-    "category": "sports",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "Sports"
-    ],
-    "rankScore": 85.07
+    "rankScore": 81.18
   },
   {
     "id": "gn-686fac77cf8344ad",
@@ -3321,7 +4968,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 82.52
+    "rankScore": 77.08
   },
   {
     "id": "gn-f53c1f761bc90c65",
@@ -3395,7 +5042,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 81.7
+    "rankScore": 76.34
   },
   {
     "id": "gn-4d112eca3d0ab2e9",
@@ -3419,7 +5066,7 @@
       "Ukraine",
       "World"
     ],
-    "rankScore": 87.2
+    "rankScore": 81.84
   },
   {
     "id": "gn-7b229934b7741b95",
@@ -3445,7 +5092,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 85.93
+    "rankScore": 80.62
   },
   {
     "id": "gn-8121752ff3803a1b",
@@ -3468,7 +5115,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 84.21
+    "rankScore": 78.92
   },
   {
     "id": "gn-667834304c3223db",
@@ -3491,7 +5138,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 84.2
+    "rankScore": 78.92
   },
   {
     "id": "gn-a5faf568feb0f453",
@@ -3586,7 +5233,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 81.19
+    "rankScore": 75.98
   },
   {
     "id": "gn-265f613ac6fc764d",
@@ -3610,7 +5257,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 84.46
+    "rankScore": 79.26
   },
   {
     "id": "gn-fd28bc39a96674f3",
@@ -3683,7 +5330,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 85.53
+    "rankScore": 80.33
   },
   {
     "id": "gn-38eda7ecc1ae9841",
@@ -3755,7 +5402,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 82.14
+    "rankScore": 76.97
   },
   {
     "id": "gn-2a1c5efe4d0e01d2",
@@ -3779,7 +5426,7 @@
       "Russia",
       "World"
     ],
-    "rankScore": 82.62
+    "rankScore": 77.47
   },
   {
     "id": "gn-40286bc7bc2a0dce",
@@ -4038,7 +5685,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 85.05
+    "rankScore": 79.99
   },
   {
     "id": "gn-9d0c7a3d13dc861a",
@@ -4202,7 +5849,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.42
+    "rankScore": 75.43
   },
   {
     "id": "gn-14b60402896a8a9a",
@@ -4225,7 +5872,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.39
+    "rankScore": 75.4
   },
   {
     "id": "gn-6de927e3c1b865ae",
@@ -4343,7 +5990,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 84.66
+    "rankScore": 79.71
   },
   {
     "id": "gn-deeada7d562f1d4a",
@@ -4367,6 +6014,30 @@
       "World"
     ],
     "rankScore": 90.59
+  },
+  {
+    "id": "gn-d3f159fa893d2524",
+    "title": "Small crowds in France defy bans on cost of living protests amid high police presence",
+    "source": "France 24",
+    "sourceId": "france24",
+    "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
+    "publishedAt": "2026-12-19T15:17:35Z",
+    "summary": "Some 70,000 police officers were deployed across France on Saturday and used tear gas to disperse small crowds of protesters, as authorities banned demonstrations in several cities. The country has seen successive weeks of mass street...",
+    "author": "FRANCE 24",
+    "sourceRegion": "Europe",
+    "sourceCountry": "France",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "culture",
+    "subcategory": "books",
+    "region": "Europe",
+    "country": "France",
+    "tags": [
+      "Culture",
+      "Books"
+    ],
+    "rankScore": 76.93
   },
   {
     "id": "gn-9036925d1947b47a",
@@ -4437,7 +6108,7 @@
       "Business",
       "Banking"
     ],
-    "rankScore": 83.33
+    "rankScore": 78.44
   },
   {
     "id": "gn-42d0343890aa8de3",
@@ -4506,7 +6177,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 83.31
+    "rankScore": 78.43
   },
   {
     "id": "gn-7550707e61a3e3c0",
@@ -4601,7 +6272,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 80.99
+    "rankScore": 76.14
   },
   {
     "id": "gn-cfe52ae66b9ff646",
@@ -4672,7 +6343,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 81.48
+    "rankScore": 76.65
   },
   {
     "id": "gn-68ccd2f131ba5f0b",
@@ -4811,7 +6482,7 @@
       "Health",
       "Medicine"
     ],
-    "rankScore": 84.06
+    "rankScore": 79.27
   },
   {
     "id": "gn-2e7b3fe9d2e346c6",
@@ -4835,7 +6506,7 @@
       "United Kingdom",
       "World"
     ],
-    "rankScore": 84.06
+    "rankScore": 79.27
   },
   {
     "id": "gn-59ab0416c49bd137",
@@ -4858,7 +6529,7 @@
     "tags": [
       "Politics"
     ],
-    "rankScore": 81.84
+    "rankScore": 77.06
   },
   {
     "id": "gn-d8ed1fb35c55e710",
@@ -4883,7 +6554,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 79.64
+    "rankScore": 74.86
   },
   {
     "id": "gn-6646cf908f010075",
@@ -4906,7 +6577,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 81.84
+    "rankScore": 77.06
   },
   {
     "id": "gn-a077186f78fc98de",
@@ -4931,7 +6602,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 81.84
+    "rankScore": 77.06
   },
   {
     "id": "gn-e6419b9651650d0e",
@@ -4956,7 +6627,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 80.74
+    "rankScore": 75.96
   },
   {
     "id": "gn-1407330267ea33a2",
@@ -5503,12 +7174,12 @@
   },
   {
     "id": "gn-3c9d1d78de2d4f95",
-    "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+    "title": "Liverpool 2-1 Tottenham Hotspur: Premier League – as it happened",
     "source": "Al Jazeera English",
     "sourceId": "al-jazeera",
     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
     "publishedAt": "2026-12-19T14:30:00Z",
-    "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+    "summary": "All the updates as Liverpool provisionally move up to third with a 2-1 win at Anfield over Tottenham Hotspur.",
     "author": "",
     "sourceRegion": "Middle East",
     "sourceCountry": "Qatar",
@@ -5524,7 +7195,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 82.0
+    "rankScore": 77.47
   },
   {
     "id": "gn-84ed8f7a7176fb59",
@@ -5547,7 +7218,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 78.7
+    "rankScore": 74.17
   },
   {
     "id": "gn-ad61421d50596f20",
@@ -5570,7 +7241,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 78.67
+    "rankScore": 74.15
   },
   {
     "id": "gn-3f05dd89ced77892",
@@ -5594,7 +7265,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 80.31
+    "rankScore": 75.79
   },
   {
     "id": "gn-5ef580c3ff15ff33",
@@ -5617,7 +7288,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 81.94
+    "rankScore": 77.43
   },
   {
     "id": "gn-1c9d2e66622da3ad",
@@ -5664,7 +7335,7 @@
       "Health",
       "Public Health"
     ],
-    "rankScore": 78.57
+    "rankScore": 74.08
   },
   {
     "id": "gn-d650a9f0fab2a8cc",
@@ -5689,7 +7360,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 78.47
+    "rankScore": 74.01
   },
   {
     "id": "gn-0ebfb4e1a7c9fb49",
@@ -5738,7 +7409,7 @@
       "Environment",
       "Energy"
     ],
-    "rankScore": 80.06
+    "rankScore": 75.61
   },
   {
     "id": "gn-40da6ae5fb261703",
@@ -5763,7 +7434,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 79.92
+    "rankScore": 75.51
   },
   {
     "id": "gn-aae22a80f401953a",
@@ -5786,7 +7457,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 79.7
+    "rankScore": 75.35
   },
   {
     "id": "gn-9cf7920dc641a820",
@@ -5811,7 +7482,7 @@
       "Russia",
       "World"
     ],
-    "rankScore": 81.33
+    "rankScore": 76.98
   },
   {
     "id": "gn-b2857d7a881f094b",
@@ -5836,7 +7507,7 @@
       "Health",
       "Public Health"
     ],
-    "rankScore": 79.56
+    "rankScore": 75.25
   },
   {
     "id": "gn-72d3a8f29bc8e4fb",
@@ -5862,7 +7533,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 82.23
+    "rankScore": 77.93
   },
   {
     "id": "gn-29e4bfbb102a6042",
@@ -5909,7 +7580,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 82.23
+    "rankScore": 77.93
   },
   {
     "id": "gn-d34290754206a180",
@@ -5934,7 +7605,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 82.23
+    "rankScore": 77.93
   },
   {
     "id": "gn-ff05bc7e831da9a4",
@@ -5958,7 +7629,7 @@
       "China",
       "World"
     ],
-    "rankScore": 79.47
+    "rankScore": 75.17
   },
   {
     "id": "gn-703a206d502abf28",
@@ -5983,7 +7654,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 77.81
+    "rankScore": 73.52
   },
   {
     "id": "gn-c0b01e6a35b080d8",
@@ -6008,32 +7679,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 77.81
-  },
-  {
-    "id": "gn-2e621f57aaa2133e",
-    "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
-    "source": "Financial Times",
-    "sourceId": "financial-times",
-    "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-    "publishedAt": "2026-12-19T14:00:00Z",
-    "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "business",
-    "priority": 95,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "us politics",
-    "region": "Americas",
-    "country": "Trump",
-    "tags": [
-      "Donald Trump",
-      "Politics",
-      "Us Politics"
-    ],
-    "rankScore": 82.76
+    "rankScore": 73.52
   },
   {
     "id": "gn-b17f2fbfd07a386d",
@@ -6058,7 +7704,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 80.01
+    "rankScore": 75.72
   },
   {
     "id": "gn-d33c5a1448ac8770",
@@ -6081,7 +7727,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 80.01
+    "rankScore": 75.72
   },
   {
     "id": "gn-3ed884a0ddb64825",
@@ -6105,7 +7751,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 77.61
+    "rankScore": 73.37
   },
   {
     "id": "gn-1846f4ad8169636c",
@@ -6129,7 +7775,7 @@
       "Business",
       "Companies"
     ],
-    "rankScore": 79.24
+    "rankScore": 75.01
   },
   {
     "id": "gn-21fc3678ab18f9da",
@@ -6155,7 +7801,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 79.17
+    "rankScore": 74.96
   },
   {
     "id": "gn-121cbacb4b27a149",
@@ -6178,7 +7824,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 79.1
+    "rankScore": 74.9
   },
   {
     "id": "gn-666f76fc1d5f39ec",
@@ -6202,7 +7848,7 @@
       "Russia",
       "World"
     ],
-    "rankScore": 78.98
+    "rankScore": 74.81
   },
   {
     "id": "gn-6887224221f7e95d",
@@ -6274,7 +7920,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 78.65
+    "rankScore": 74.57
   },
   {
     "id": "gn-d4457fbe37e4ec56",
@@ -6297,7 +7943,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 79.74
+    "rankScore": 75.66
   },
   {
     "id": "gn-a5fca6369c7f9115",
@@ -6418,7 +8064,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 76.33
+    "rankScore": 72.42
   },
   {
     "id": "gn-2fb5def157d73376",
@@ -6443,7 +8089,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 77.92
+    "rankScore": 74.03
   },
   {
     "id": "gn-f9b151e8365d0e6f",
@@ -6466,7 +8112,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 81.72
+    "rankScore": 77.83
   },
   {
     "id": "gn-dd69037f68b514c9",
@@ -6514,7 +8160,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 78.38
+    "rankScore": 74.51
   },
   {
     "id": "gn-7a5d46a69f6e6bcb",
@@ -6537,7 +8183,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 77.83
+    "rankScore": 73.96
   },
   {
     "id": "gn-fe4336314d622f38",
@@ -6562,7 +8208,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 77.28
+    "rankScore": 73.41
   },
   {
     "id": "gn-6beac550fa0925f1",
@@ -6750,7 +8396,7 @@
       "Culture",
       "Film"
     ],
-    "rankScore": 81.12
+    "rankScore": 77.39
   },
   {
     "id": "gn-53339fc2c2b67a23",
@@ -6872,7 +8518,7 @@
       "Culture",
       "Film"
     ],
-    "rankScore": 77.08
+    "rankScore": 73.39
   },
   {
     "id": "gn-43f472abf278f920",
@@ -6973,7 +8619,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 78.38
+    "rankScore": 74.78
   },
   {
     "id": "gn-60a9ac3cf1705c11",
@@ -7043,7 +8689,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.43
+    "rankScore": 72.9
   },
   {
     "id": "gn-259289d4b0abe011",
@@ -7068,7 +8714,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 79.13
+    "rankScore": 75.61
   },
   {
     "id": "gn-eaaea642f3a4bf02",
@@ -7093,7 +8739,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 79.13
+    "rankScore": 75.61
   },
   {
     "id": "gn-c6cc6798a9ab44e0",
@@ -7119,7 +8765,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 76.37
+    "rankScore": 72.85
   },
   {
     "id": "gn-940d3db2fd08cd41",
@@ -7144,7 +8790,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 76.91
+    "rankScore": 73.4
   },
   {
     "id": "gn-b44365042ad50cdc",
@@ -7167,7 +8813,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 76.36
+    "rankScore": 72.85
   },
   {
     "id": "gn-172d7e11a041a53b",
@@ -7190,7 +8836,7 @@
     "tags": [
       "Health"
     ],
-    "rankScore": 76.91
+    "rankScore": 73.4
   },
   {
     "id": "gn-776dabb9ab45b78c",
@@ -7214,7 +8860,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 77.97
+    "rankScore": 74.47
   },
   {
     "id": "gn-8550c9150ad11e31",
@@ -7261,7 +8907,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.07
+    "rankScore": 72.63
   },
   {
     "id": "gn-6efd8ab4e30dad3c",
@@ -7284,7 +8930,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.0
+    "rankScore": 72.57
   },
   {
     "id": "gn-2b6a19ce8b1cdf76",
@@ -7308,7 +8954,7 @@
       "Politics",
       "European Politics"
     ],
-    "rankScore": 75.97
+    "rankScore": 72.55
   },
   {
     "id": "gn-17702030583d6c51",
@@ -7332,7 +8978,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 77.07
+    "rankScore": 73.65
   },
   {
     "id": "gn-a15d3985dbdb7d2e",
@@ -7357,7 +9003,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 79.19
+    "rankScore": 75.79
   },
   {
     "id": "gn-248e2167b605ccb0",
@@ -7452,7 +9098,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 75.69
+    "rankScore": 72.33
   },
   {
     "id": "gn-442d8de141ec16e9",
@@ -7476,7 +9122,7 @@
       "China",
       "World"
     ],
-    "rankScore": 75.49
+    "rankScore": 72.19
   },
   {
     "id": "gn-06edddb930441710",
@@ -7525,7 +9171,7 @@
       "Business",
       "Companies"
     ],
-    "rankScore": 75.48
+    "rankScore": 72.18
   },
   {
     "id": "gn-d9abc1d5799ca44a",
@@ -7574,7 +9220,7 @@
       "Russia",
       "World"
     ],
-    "rankScore": 75.26
+    "rankScore": 72.01
   },
   {
     "id": "gn-9fd7051a11412b79",
@@ -7624,7 +9270,7 @@
       "Russia",
       "World"
     ],
-    "rankScore": 75.13
+    "rankScore": 71.91
   },
   {
     "id": "gn-1cc934b650c5cfea",
@@ -7698,7 +9344,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 77.8
+    "rankScore": 74.6
   },
   {
     "id": "gn-3758e0bc26972787",
@@ -7721,7 +9367,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.69
+    "rankScore": 73.49
   },
   {
     "id": "gn-15e7121027c6d4dd",
@@ -7746,7 +9392,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 73.39
+    "rankScore": 70.19
   },
   {
     "id": "gn-46ff3104c0e9b748",
@@ -7772,7 +9418,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 73.39
+    "rankScore": 70.19
   },
   {
     "id": "gn-5e97efdd4055c8be",
@@ -7798,7 +9444,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 78.34
+    "rankScore": 75.14
   },
   {
     "id": "gn-78f474b478ca9d4a",
@@ -7821,7 +9467,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 75.04
+    "rankScore": 71.84
   },
   {
     "id": "gn-f3b9236f3863e480",
@@ -7846,7 +9492,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 75.04
+    "rankScore": 71.84
   },
   {
     "id": "gn-4b8a1ffb49b2132f",
@@ -7870,7 +9516,7 @@
       "Culture",
       "Film"
     ],
-    "rankScore": 74.49
+    "rankScore": 71.29
   },
   {
     "id": "gn-40ddbdf680b7076f",
@@ -7965,7 +9611,7 @@
       "Business",
       "Banking"
     ],
-    "rankScore": 74.92
+    "rankScore": 71.75
   },
   {
     "id": "gn-38be366e43274dcd",
@@ -7990,7 +9636,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 74.92
+    "rankScore": 71.75
   },
   {
     "id": "gn-ff7cc252139ef847",
@@ -8014,7 +9660,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 76.02
+    "rankScore": 72.84
   },
   {
     "id": "gn-789bd254aa7a650f",
@@ -8038,7 +9684,7 @@
       "Science",
       "Biology"
     ],
-    "rankScore": 74.83
+    "rankScore": 71.68
   },
   {
     "id": "gn-6be3e8cdc6d19656",
@@ -8085,7 +9731,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 74.8
+    "rankScore": 71.65
   },
   {
     "id": "gn-62933c745f1943b2",
@@ -8109,7 +9755,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 74.64
+    "rankScore": 71.53
   },
   {
     "id": "gn-0a7f41dbbf6bc99b",
@@ -8252,7 +9898,7 @@
       "China",
       "World"
     ],
-    "rankScore": 74.42
+    "rankScore": 71.36
   },
   {
     "id": "gn-eadb7ba9df3b7e65",
@@ -8415,7 +10061,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 74.31
+    "rankScore": 71.27
   },
   {
     "id": "gn-90422a653ffcf8c2",
@@ -8486,7 +10132,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 75.35
+    "rankScore": 72.33
   },
   {
     "id": "gn-3f5eb4b4d7f9537f",
@@ -8602,7 +10248,7 @@
       "Science",
       "Research"
     ],
-    "rankScore": 74.02
+    "rankScore": 71.05
   },
   {
     "id": "gn-0e330ba4f6c05a63",
@@ -8699,7 +10345,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 73.91
+    "rankScore": 70.96
   },
   {
     "id": "gn-f56489aaa0cb9a5d",
@@ -8748,7 +10394,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 75.49
+    "rankScore": 72.56
   },
   {
     "id": "gn-5caed510492c0961",
@@ -8771,7 +10417,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 73.84
+    "rankScore": 70.91
   },
   {
     "id": "gn-c4df432ec3fdd1b8",
@@ -8794,7 +10440,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 73.84
+    "rankScore": 70.91
   },
   {
     "id": "gn-dc35a23f2e2ca606",
@@ -8818,7 +10464,7 @@
       "Business",
       "Companies"
     ],
-    "rankScore": 74.39
+    "rankScore": 71.46
   },
   {
     "id": "gn-278b56354d247dde",
@@ -9012,7 +10658,7 @@
       "Science",
       "Research"
     ],
-    "rankScore": 73.31
+    "rankScore": 70.5
   },
   {
     "id": "gn-d54c75ba4f0dcb45",
@@ -9082,7 +10728,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 71.57
+    "rankScore": 68.78
   },
   {
     "id": "gn-70d0eb8153ff8523",
@@ -9129,7 +10775,7 @@
       "Renewable Energy",
       "World"
     ],
-    "rankScore": 71.52
+    "rankScore": 68.74
   },
   {
     "id": "gn-be88f3408ef9fd84",
@@ -9272,7 +10918,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.62
+    "rankScore": 73.92
   },
   {
     "id": "gn-9d4b260cc3a45ea4",
@@ -9344,7 +10990,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 72.71
+    "rankScore": 70.03
   },
   {
     "id": "gn-96fb193ead41b647",
@@ -9729,7 +11375,7 @@
       "China",
       "World"
     ],
-    "rankScore": 72.23
+    "rankScore": 69.65
   },
   {
     "id": "gn-020026d3e9698b68",
@@ -9894,7 +11540,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 71.74
+    "rankScore": 69.26
   },
   {
     "id": "gn-c79eb88dc997d1b2",
@@ -9919,7 +11565,7 @@
       "Business",
       "Companies"
     ],
-    "rankScore": 71.74
+    "rankScore": 69.26
   },
   {
     "id": "gn-9f1d4a6496233738",
@@ -9991,7 +11637,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 71.53
+    "rankScore": 69.09
   },
   {
     "id": "gn-285895d29e445a37",
@@ -10086,7 +11732,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 71.33
+    "rankScore": 68.93
   },
   {
     "id": "gn-e5eeea73db1d0dd9",
@@ -10133,7 +11779,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 72.9
+    "rankScore": 70.52
   },
   {
     "id": "gn-28615def763c1bff",
@@ -10156,7 +11802,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.08
+    "rankScore": 72.7
   },
   {
     "id": "gn-2f365aa51a990197",
@@ -10179,7 +11825,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 71.22
+    "rankScore": 68.84
   },
   {
     "id": "gn-4d02bf1dce9d005f",
@@ -10276,1647 +11922,6 @@
       "United Kingdom",
       "World"
     ],
-    "rankScore": 74.96
-  },
-  {
-    "id": "gn-36a9442616fa57c0",
-    "title": "Over 40 Mumbai eateries lose licences as Maharashtra FDA intensifies crackdown",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/mumbai/over-40-mumbai-eateries-lose-licences-as-maharashtra-fda-intensifies-crackdown/article71834110.ece",
-    "publishedAt": "2026-12-19T07:19:18Z",
-    "summary": "Restaurant chains including MH99 Burger, Chinese Wok, and Five Spice China Box were also shut. The FDA cited contravention of the Food Safety and Standards Act. Only ANB Milk & Mava Centre were flagged for having ‘unsafe food’",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "health",
-    "subcategory": "medicine",
-    "region": "Asia",
-    "country": "China",
-    "tags": [
-      "China",
-      "Health",
-      "Medicine"
-    ],
-    "rankScore": 82.18
-  },
-  {
-    "id": "gn-2ac149e48c11bffb",
-    "title": "West Bengal mine blast: Rescuers reach areas where 20 workers may be trapped; 34 of 42 bodies recovered",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece",
-    "publishedAt": "2026-12-19T07:19:03Z",
-    "summary": "11 more bodies were brought to the surface during overnight operations, taking the total number of bodies recovered to 34, officials said",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 82.18
-  },
-  {
-    "id": "gn-121b63ef8e671de1",
-    "title": "Illegal water plant busted in M.P.'s Morena, 500 cases of misbranded water seized",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/madhya-pradesh/illegal-water-plant-busted-in-mps-morena-500-cases-of-misbranded-water-seized/article71834356.ece",
-    "publishedAt": "2026-12-19T07:18:00Z",
-    "summary": "The plant was allegedly packaging water under names similar to well-known brands, including Bisleri, QS, Enjoy and Aqualess, says Food Safety Officer Avnish Gupta",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 82.14
-  },
-  {
-    "id": "gn-15f407c920a8cb59",
-    "title": "UN extends peacekeeping mission in DR Congo for a year",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
-    "publishedAt": "2026-12-19T07:17:08Z",
-    "summary": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "France",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 84.86
-  },
-  {
-    "id": "gn-296f6c374e803024",
-    "title": "India watchdog proposes social media curbs, not ban, for children",
-    "source": "CNA",
-    "sourceId": "channel-news-asia",
-    "url": "https://www.channelnewsasia.com/business/india-watchdog-social-media-curbs-children-6726906",
-    "publishedAt": "2026-12-19T07:17:00Z",
-    "summary": "If the proposals are adopted, India will join a growing number of countries attempting to curb children's social media access.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Singapore",
-    "defaultCategory": "world",
-    "priority": 88,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 74.55
-  },
-  {
-    "id": "gn-9270efec6badc265",
-    "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
-    "publishedAt": "2026-12-19T07:16:03Z",
-    "summary": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Africa",
-    "country": "Nigeria",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 84.82
-  },
-  {
-    "id": "gn-0bf4bcaf53d81cb7",
-    "title": "Flat owners complain about 'unfair' service charges",
-    "source": "BBC News",
-    "sourceId": "bbc-news",
-    "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-19T07:12:39Z",
-    "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 96,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 74.85
-  },
-  {
-    "id": "gn-dcf157cd6cd54b76",
-    "title": "Move SC against proposal for Almatti dam height increase: BJP Telangana suggests CM Revanth",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/telangana/move-sc-against-proposal-foralmatti-dam-height-increase-bjp-telangana-suggests-cm-revanth/article71830747.ece",
-    "publishedAt": "2026-12-19T07:09:30Z",
-    "summary": "Ramchander Rao expresses concern over Karnataka Assembly’s resolution taken on December 10 to install skin plates on 26 radial crest gates of Almatti dam, raising its water storage level from 519.6 metres to 524.256 metres",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "science",
-    "subcategory": "physics",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Science",
-      "Physics"
-    ],
-    "rankScore": 81.83
-  },
-  {
-    "id": "gn-841e3fad842bd647",
-    "title": "‘I just want my son’: Families of Indian miners reject compensation offer",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
-    "publishedAt": "2026-12-19T07:07:34Z",
-    "summary": "The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "health",
-    "subcategory": "public health",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Public Health",
-      "Health"
-    ],
-    "rankScore": 84.51
-  },
-  {
-    "id": "gn-52cd9bde0ea1a14c",
-    "title": "US approves US$6 billion in arms sales to Israel",
-    "source": "CNA",
-    "sourceId": "channel-news-asia",
-    "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
-    "publishedAt": "2026-12-19T07:02:46Z",
-    "summary": "In a statement, a US State Department spokesman confirmed the sales of weapons without specifying which countries would receive the arms or how much.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Singapore",
-    "defaultCategory": "world",
-    "priority": 88,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Middle East",
-    "country": "Israel",
-    "tags": [
-      "Middle East",
-      "World"
-    ],
-    "rankScore": 74.25
-  },
-  {
-    "id": "gn-d85167fbffed8f03",
-    "title": "Karnataka HC grants two-day interim anticipatory bail to MLA Prabhu Chavan to attend Assembly special session",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/karnataka/karnataka-hc-grants-two-day-interim-anticipatory-bail-to-mla-prabhu-chavan-to-attend-assembly-special-session/article71832057.ece",
-    "publishedAt": "2026-12-19T07:02:01Z",
-    "summary": "Court observes that denying the MLA an opportunity to participate in the proceedings would deprive the people of his Aurad constituency of their right to representation during the debate on the Centre’s delimitation legislation",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 81.57
-  },
-  {
-    "id": "gn-80ed3a4d4809c868",
-    "title": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
-    "source": "CNA",
-    "sourceId": "channel-news-asia",
-    "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
-    "publishedAt": "2026-12-19T07:01:00Z",
-    "summary": "The personal finance platform has notified the Personal Data Protection Commission and is working with relevant banks and insurers to protect affected users.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Singapore",
-    "defaultCategory": "world",
-    "priority": 88,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "cybersecurity",
-    "region": "Asia",
-    "country": "Singapore",
-    "tags": [
-      "Technology",
-      "Cybersecurity"
-    ],
-    "rankScore": 74.21
-  },
-  {
-    "id": "gn-b6114437ea3c6c0e",
-    "title": "Here ideals of Ambedkar, Phule are taught",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/telangana/ambedkar-phule-ideas-not-confined-to-portraits-and-books-here/article71832207.ece",
-    "publishedAt": "2026-12-19T06:58:10Z",
-    "summary": "The Phule, Ambedkar Centre for Philosophical and English Training, popularly known as PACKPET, at Tellapur in Sangareddy disttrict is an unusual institution that seeks to combine education with social transformation",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 81.43
-  },
-  {
-    "id": "gn-59e6001334b75599",
-    "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
-    "publishedAt": "2026-12-19T06:52:02Z",
-    "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "health",
-    "subcategory": "medicine",
-    "region": "Africa",
-    "country": "Sudan",
-    "tags": [
-      "Health",
-      "Medicine"
-    ],
-    "rankScore": 83.97
-  },
-  {
-    "id": "gn-041a8a88be46b8ec",
-    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-    "source": "The Guardian",
-    "sourceId": "the-guardian",
-    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-    "publishedAt": "2026-12-19T06:49:56Z",
-    "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin...",
-    "author": "Tiago Rogero South America correspondent",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 94,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Americas",
-    "country": "Peru",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 73.42
-  },
-  {
-    "id": "gn-5baf52dd1a667370",
-    "title": "Rohit Pawar hospitalised in Pune with fever, weakness after Nagpur protests",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-hospitalisation-in-pune-fever-weakness/article71834285.ece",
-    "publishedAt": "2026-12-19T06:49:37Z",
-    "summary": "Rohit Pawar arrived at Pune airport from Nagpur after an overnight protest around 3 a.m., and was shifted for treatment, a close aide said",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "health",
-    "subcategory": "medicine",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Health",
-      "Medicine"
-    ],
-    "rankScore": 81.14
-  },
-  {
-    "id": "gn-400db4034a6fd751",
-    "title": "Archers battle for medal berths on day two of KIYG-2026 archery competitions in Khammam",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/telangana/archers-battle-for-medal-berths-on-day-two-of-kiyg-2026-archery-competitions-in-khammam/article71832131.ece",
-    "publishedAt": "2026-12-19T06:43:41Z",
-    "summary": "",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "sports",
-    "subcategory": "olympics",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Sports",
-      "Olympics"
-    ],
-    "rankScore": 80.94
-  },
-  {
-    "id": "gn-7c1ef5a1942bb01d",
-    "title": "What's your total Christmas present spend?",
-    "source": "BBC News",
-    "sourceId": "bbc-news",
-    "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-19T06:39:30Z",
-    "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 96,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Americas",
-    "country": "Us",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 74.37
-  },
-  {
-    "id": "gn-2a05c7578d3776e8",
-    "title": "Weather stress turns 2026 into a difficult year for agriculture and horticulture in Chittoor",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/andhra-pradesh/weather-stress-turns-2026-into-a-difficult-year-for-agriculture-and-horticulture-in-chittoor/article71832066.ece",
-    "publishedAt": "2026-12-19T06:36:39Z",
-    "summary": "From a crash in Totapuri mango prices to heat-damaged tomatoes, the weather-related stress exposed the vulnerability of Chittoor’s agricultural trade",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "cybersecurity",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Technology",
-      "Cybersecurity"
-    ],
-    "rankScore": 80.7
-  },
-  {
-    "id": "gn-9bbabbaf6a749b6c",
-    "title": "Telangana Open Data & AI Summit in Hyderabad on Jan 28",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/telangana/telangana-open-data-ai-summit-in-hyderabad-on-jan-28/article71832142.ece",
-    "publishedAt": "2026-12-19T06:33:56Z",
-    "summary": "",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "diplomacy",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Artificial Intelligence",
-      "Politics",
-      "Diplomacy"
-    ],
-    "rankScore": 80.61
-  },
-  {
-    "id": "gn-25d145f03a9f446d",
-    "title": "Non-service resident doctors in Tamil Nadu demand higher stipends",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/non-service-resident-doctors-in-tamil-nadu-demand-better-stipends/article71831604.ece",
-    "publishedAt": "2026-12-19T06:33:32Z",
-    "summary": "TNRDA compared the stipends paid to resident doctors in 18 States, highlighting the disparity between Tamil Nadu and other States",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 80.6
-  },
-  {
-    "id": "gn-ed7d7abd0c53f9da",
-    "title": "BTS members share message condemning senseless violence, RM remembers Jacky Liang",
-    "source": "CNA",
-    "sourceId": "channel-news-asia",
-    "url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-rm-jacky-liang-tribute-instagram-singapore-6726876",
-    "publishedAt": "2026-12-19T06:33:00Z",
-    "summary": "The K-pop septet, currently in Singapore for their Arirang world tour, shared a message expressing solidarity with those grieving the loss of loved ones.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Singapore",
-    "defaultCategory": "world",
-    "priority": 88,
-    "language": "en",
-    "category": "culture",
-    "subcategory": "music",
-    "region": "Asia",
-    "country": "Singapore",
-    "tags": [
-      "Middle East",
-      "Culture",
-      "Music"
-    ],
-    "rankScore": 73.65
-  },
-  {
-    "id": "gn-021a5b5050f849cf",
-    "title": "Hull City under investigation by regulator over stadium security disclosure",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-    "publishedAt": "2026-12-19T06:32:13Z",
-    "summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "health",
-    "subcategory": "public health",
-    "region": "Middle East",
-    "country": "Qatar",
-    "tags": [
-      "Public Health",
-      "Premier League",
-      "Health"
-    ],
-    "rankScore": 83.3
-  },
-  {
-    "id": "gn-4796b5dcbaac84cc",
-    "title": "United States approves US$6 billion in arms sales to Israel",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
-    "publishedAt": "2026-12-19T06:31:38Z",
-    "summary": "The White House has approved the sale of US$6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release on...",
-    "author": "Agence France-Presse",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "us politics",
-    "region": "Middle East",
-    "country": "Israel",
-    "tags": [
-      "Middle East",
-      "NATO",
-      "Public Health",
-      "Politics",
-      "Us Politics"
-    ],
-    "rankScore": 70.4
-  },
-  {
-    "id": "gn-fd0a3143d5c6320f",
-    "title": "Who am I? Plus today's other quizzes",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-19T06:30:52Z",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
-    "language": "en",
-    "category": "health",
-    "subcategory": "public health",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "Public Health",
-      "Health"
-    ],
-    "rankScore": 75.26
-  },
-  {
-    "id": "gn-befab505731514ab",
-    "title": "Winston Churchill’s love of animals earned him a lion, a leopard and two kangaroos",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/uk/winston-churchills-love-of-animals-brought-him-some-extraordinary-gifts-including-a-lion-a-leopard-and-two-kangaroos-he-nearly-kept-the-unusual-pair-in-his-orchard-at-chartwell-instead-of-sending-them-to-london-zoo/articleshow/136852082.cms",
-    "publishedAt": "2026-12-19T06:29:00Z",
-    "summary": "",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 79.35
-  },
-  {
-    "id": "gn-3b7a8e6674c6192b",
-    "title": "Andhra Pradesh DSC-2026 hall tickets released for download; exams from December 26",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-dsc-2026-hall-tickets-released-for-download-exams-from-december-26/article71833996.ece",
-    "publishedAt": "2026-12-19T06:27:38Z",
-    "summary": "The department received around 1.25 lakh applications for the recruitment examinations during the application period from November 11 to 30, 2026",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 80.4
-  },
-  {
-    "id": "gn-3e8ed71c19602612",
-    "title": "Irish council agrees to give up two homes after resident’s squatters’ rights claim",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/europe/an-irish-resident-claimed-squatters-rights-over-three-derelict-council-houses-next-door-under-a-settlement-the-council-is-giving-up-two-homes-including-the-one-the-resident-already-lives-in/articleshow/136851639.cms",
-    "publishedAt": "2026-12-19T06:27:17Z",
-    "summary": "",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 79.29
-  },
-  {
-    "id": "gn-997c56c3beaaa5e0",
-    "title": "How swimming is trying to catch the eye beyond the Olympics",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-19T06:26:40Z",
-    "summary": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
-    "language": "en",
-    "category": "sports",
-    "subcategory": "olympics",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "Sports",
-      "Olympics"
-    ],
-    "rankScore": 71.43
-  },
-  {
-    "id": "gn-5ad5a875f12ed8c7",
-    "title": "Mob violence over pledged gold jewellery in Bengal's Hasnabad; police vehicle, bikes torched",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/west-bengal/mob-violence-over-pledged-gold-jewellery-in-bengals-hasnabad-police-vehicle-bikes-torched/article71834244.ece",
-    "publishedAt": "2026-12-19T06:26:07Z",
-    "summary": "The trouble began at a jewellery shop in Talpukur Bazar on the night of December 18, where several locals had pledged their gold ornaments in exchange for cash",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "business",
-    "subcategory": "markets",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Business",
-      "Markets"
-    ],
-    "rankScore": 80.35
-  },
-  {
-    "id": "gn-901eb5f9008e3992",
-    "title": "How RSP is riding electoral comeback and Left discontent in a bid to broaden its base in Keralam",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/kerala/how-rsp-is-riding-electoral-comeback-and-left-discontent-in-a-bid-to-broaden-its-base-in-keralam/article71830382.ece",
-    "publishedAt": "2026-12-19T06:21:50Z",
-    "summary": "Though Revolutionary Socialist Party’s roots run deepest in Travancore-centred in Kollam, with secondary pockets in Thiruvananthapuram — its leaders now feel RSP’s reach stretches well beyond southern Keralam",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "science",
-    "subcategory": "biology",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Science",
-      "Biology"
-    ],
-    "rankScore": 80.21
-  },
-  {
-    "id": "gn-49b89363f4a02669",
-    "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
-    "publishedAt": "2026-12-19T06:19:27Z",
-    "summary": "His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "elections",
-    "region": "Europe",
-    "country": "France",
-    "tags": [
-      "Public Health",
-      "Politics",
-      "Elections"
-    ],
-    "rankScore": 82.89
-  },
-  {
-    "id": "gn-63942769248dc2c5",
-    "title": "The people in football with a mission to save lives",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-19T06:18:18Z",
-    "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "elections",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "Premier League",
-      "Politics",
-      "Elections"
-    ],
-    "rankScore": 75.02
-  },
-  {
-    "id": "gn-68f14c1b7b5bf560",
-    "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
-    "publishedAt": "2026-12-19T06:17:18Z",
-    "summary": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "ai",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Artificial Intelligence",
-      "Technology",
-      "Ai"
-    ],
-    "rankScore": 80.07
-  },
-  {
-    "id": "gn-dd6f720bfe6addbc",
-    "title": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece",
-    "publishedAt": "2026-12-19T06:07:34Z",
-    "summary": "Beef prices have remained high at ₹400-₹500 a kg across the State, while mutton costs around ₹1,000 a kg in central Keralam. Traders anticipate a possible rise in chicken prices owing to a demand-supply gap during the festive season",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 79.76
-  },
-  {
-    "id": "gn-b654ee892796a84b",
-    "title": "Hong Kong issues strong monsoon signal ahead of winter solstice",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378698/hongkongers-mark-winter-solstice-early-observatory-issues-cold-weather-warning",
-    "publishedAt": "2026-12-19T06:07:08Z",
-    "summary": "Temperatures in Hong Kong’s urban areas are forecast to fall from Saturday night, reaching as low as 10 degrees Celsius (50 Fahrenheit) on Monday, with even lower readings in the New Territories. The Hong Kong Observatory said an intense...",
-    "author": "Lo Hoi-ying,Ambrose Li",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "Hong Kong",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 70.06
-  },
-  {
-    "id": "gn-f0c89e2f17e7566e",
-    "title": "Maoist arms, explosives dump unearthed in Karregutta-Tadapala forest area",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/telangana/maoist-arms-explosives-dump-unearthed-in-karregutta-tadapala-forest-area/article71832517.ece",
-    "publishedAt": "2026-12-19T06:04:28Z",
-    "summary": "",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 79.66
-  },
-  {
-    "id": "gn-f2b9530fa7cc7268",
-    "title": "British man deported from Sweden ended up sleeping rough in UK",
-    "source": "The Guardian",
-    "sourceId": "the-guardian",
-    "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-    "publishedAt": "2026-12-19T06:00:29Z",
-    "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his...",
-    "author": "Lisa O’Carroll Senior correspondent",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 94,
-    "language": "en",
-    "category": "health",
-    "subcategory": "wellness",
-    "region": "Europe",
-    "country": "Uk",
-    "tags": [
-      "United Kingdom",
-      "Health",
-      "Wellness"
-    ],
-    "rankScore": 72.72
-  },
-  {
-    "id": "gn-daeb903e21475eb2",
-    "title": "What will China’s funding of governance research in Africa mean for its soft power?",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/news/china/diplomacy/article/3378662/what-will-chinas-funding-governance-research-africa-mean-its-soft-power",
-    "publishedAt": "2026-12-19T06:00:11Z",
-    "summary": "Moving beyond railways, airports and power plants, Beijing is expanding its footprint inside Africa’s public sector through a string of newly launched joint research centres under a 2024 pledge. In October, Chinese and local scholars...",
-    "author": "Jevans Nyabiage",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "China",
-    "tags": [
-      "China",
-      "World"
-    ],
-    "rankScore": 69.97
-  },
-  {
-    "id": "gn-9485dcf26e388f7e",
-    "title": "Vevor Coupon Codes & Discounts for January 2027",
-    "source": "Wired",
-    "sourceId": "wired",
-    "url": "https://www.wired.com/story/vevor-promo-code/",
-    "publishedAt": "2026-12-19T06:00:00Z",
-    "summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-    "author": "Molly Higgins",
-    "sourceRegion": "Americas",
-    "sourceCountry": "United States",
-    "defaultCategory": "technology",
-    "priority": 89,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "general",
-    "region": "Americas",
-    "country": "United States",
-    "tags": [
-      "Technology"
-    ],
-    "rankScore": 69.96
-  },
-  {
-    "id": "gn-d754db93993f7b98",
-    "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-    "source": "Wired",
-    "sourceId": "wired",
-    "url": "https://www.wired.com/story/dazn-promo-code/",
-    "publishedAt": "2026-12-19T06:00:00Z",
-    "summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-    "author": "Molly Higgins",
-    "sourceRegion": "Americas",
-    "sourceCountry": "United States",
-    "defaultCategory": "technology",
-    "priority": 89,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "general",
-    "region": "Americas",
-    "country": "United States",
-    "tags": [
-      "Technology"
-    ],
-    "rankScore": 69.96
-  },
-  {
-    "id": "gn-b71d7d66f5f46757",
-    "title": "Several dead and many missing after floods in Ecuador",
-    "source": "France 24",
-    "sourceId": "france24",
-    "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
-    "publishedAt": "2026-12-19T05:58:46Z",
-    "summary": "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s president to declare a national state of...",
-    "author": "FRANCE 24",
-    "sourceRegion": "Europe",
-    "sourceCountry": "France",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "France",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 80.58
-  },
-  {
-    "id": "gn-66f06b61c084f9a3",
-    "title": "Manusmriti burning: Programme to mark 99th year of historic event in Kalaburagi on December 25",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/karnataka/programme-to-mark-99th-year-of-manusmriti-burning-in-kalaburagi-on-december-25/article71831437.ece",
-    "publishedAt": "2026-12-19T05:57:09Z",
-    "summary": "Karnataka State Dalit Sangharsha Samiti will organise a programme in Kalaburagi on December 25 to mark the 99th year of Dr B.R. Ambedkar’s historic burning of the Manusmriti",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 79.44
-  },
-  {
-    "id": "gn-65521131ad0abecb",
-    "title": "Puthukkad flyover in Keralam: Action committee to intensify protest over public hardship",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/kerala/puthukkad-flyover-in-keralam-action-committee-to-intensify-protest-over-public-hardship/article71834194.ece",
-    "publishedAt": "2026-12-19T05:54:01Z",
-    "summary": "Residents, traders and commuters allege construction is progressing without adequate traffic arrangements or basic facilities; Action committee vows to continue agitation until grievances are addressed",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 79.34
-  },
-  {
-    "id": "gn-a7137d0f5db8aad8",
-    "title": "Journalists allegedly attacked, threatened by Minister Keerthana’s supporters outside Srivilliputhur temple",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/journalists-allegedly-attacked-threatened-by-minister-keerthanas-supporters-outside-srivilliputhur-temple/article71834123.ece",
-    "publishedAt": "2026-12-19T05:46:23Z",
-    "summary": "A police complaint was lodged by J. Senthilkumar, a reporter with a Tamil television channel, who alleged that Ms. Keerthana’s supporters allegedly chased and assaulted him before snatching his mobile phone, throwing it to the ground and...",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "health",
-    "subcategory": "public health",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Public Health",
-      "Health"
-    ],
-    "rankScore": 79.11
-  },
-  {
-    "id": "gn-d21e4203a1c3af95",
-    "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
-    "publishedAt": "2026-12-19T05:45:38Z",
-    "summary": "Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Middle East",
-    "country": "Qatar",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 81.83
-  },
-  {
-    "id": "gn-523c5072c1f45c7a",
-    "title": "Trump presses South Korea on trade gap, troop costs at summit",
-    "source": "CNA",
-    "sourceId": "channel-news-asia",
-    "url": "https://www.channelnewsasia.com/world/donald-trump-lee-jae-myung-south-korea-trade-surpls-defence-spending-6726846",
-    "publishedAt": "2026-12-19T05:33:55Z",
-    "summary": "Seoul said that US President Donald Trump and South Korean President Lee Jae-myung have agreed to continue consultations.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Singapore",
-    "defaultCategory": "world",
-    "priority": 88,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "us politics",
-    "region": "Asia",
-    "country": "South Korea",
-    "tags": [
-      "Donald Trump",
-      "Politics",
-      "Us Politics"
-    ],
-    "rankScore": 72.54
-  },
-  {
-    "id": "gn-de0750267103fef9",
-    "title": "New FIGC president Galliani reaffirms backing for Diallo in FIFA presidential race",
-    "source": "CNA",
-    "sourceId": "channel-news-asia",
-    "url": "https://www.channelnewsasia.com/sport/new-figc-president-galliani-reaffirms-backing-diallo-in-fifa-presidential-race-6726851",
-    "publishedAt": "2026-12-19T05:31:45Z",
-    "summary": "",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Singapore",
-    "defaultCategory": "world",
-    "priority": 88,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "elections",
-    "region": "Asia",
-    "country": "Singapore",
-    "tags": [
-      "Politics",
-      "Elections"
-    ],
-    "rankScore": 79.22
-  },
-  {
-    "id": "gn-54808de30a43fe39",
-    "title": "Philadelphia cleaned up vacant lots and planted grass and trees in 2013, and a 10-year follow-up now finds crime, including violent crime, about 9% lower around the greened lots than around lots left alone",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/us/philadelphia-cleaned-up-vacant-lots-and-planted-grass-and-trees-in-2013-and-a-10-year-follow-up-now-finds-crime-including-violent-crime-about-9-lower-around-the-greened-lots-than-around-lots-left-alone/articleshow/136846752.cms",
-    "publishedAt": "2026-12-19T05:28:31Z",
-    "summary": "A Philadelphia study found that greening vacant lots was associated with lower crime levels a decade after the intervention. Researchers examined a 2013 project and police-reported incidents through 2023, finding nine per cent lower...",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "science",
-    "subcategory": "research",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Science",
-      "Research"
-    ],
-    "rankScore": 65.86
-  },
-  {
-    "id": "gn-76adb5e00e7791e5",
-    "title": "Daughter disinherited after court upholds father's will despite original being destroyed in fire",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/us/a-virginia-woman-challenged-a-copy-of-her-fathers-will-after-he-died-in-a-house-fire-her-750-court-payment-arrived-seven-days-late-and-judges-have-now-upheld-a-ruling-that-stripped-her-of-her-inheritance/articleshow/136841011.cms",
-    "publishedAt": "2026-12-19T05:28:01Z",
-    "summary": "A Virginia woman lost her inheritance after challenging a copy of her father's will. The court had allowed her to continue the case on condition that she pay $750 in attorney's fees by a fixed date. However, the payment arrived seven days...",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 77.46
-  },
-  {
-    "id": "gn-a7a9b6a93d396758",
-    "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-    "publishedAt": "2026-12-19T05:22:54Z",
-    "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Middle East",
-    "country": "Yemen",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 81.16
-  },
-  {
-    "id": "gn-9d8389b456627813",
-    "title": "Hegseth casts himself apart from ‘boring’ conservatives",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
-    "publishedAt": "2026-12-19T05:20:28Z",
-    "summary": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "elections",
-    "region": "Americas",
-    "country": "Us",
-    "tags": [
-      "Politics",
-      "Elections"
-    ],
-    "rankScore": 81.09
-  },
-  {
-    "id": "gn-86fffc5f23c12a3a",
-    "title": "Trump ties future of US troops in South Korea to trade deficit",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
-    "publishedAt": "2026-12-19T05:18:42Z",
-    "summary": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, ‌with Seoul saying the two leaders agreed to continue consultations...",
-    "author": "Reuters",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "crypto",
-    "region": "Asia",
-    "country": "South Korea",
-    "tags": [
-      "Donald Trump",
-      "Technology",
-      "Crypto"
-    ],
-    "rankScore": 69.41
-  },
-  {
-    "id": "gn-2bae9c0906ad8641",
-    "title": "Some rides at AIA Carnival not available after late shipments delay safety tests",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378697/some-rides-aia-carnival-not-available-after-late-shipments-delay-safety-tests",
-    "publishedAt": "2026-12-19T05:17:27Z",
-    "summary": "Some amusement rides at the AIA Carnival to be held at Hong Kong’s Central harbourfront will not be available to the public when it opens on Tuesday, after delayed shipments left insufficient time for safety tests, prompting the organiser...",
-    "author": "Lo Hoi-ying,Eric Jiang",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "Hong Kong",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 69.4
-  },
-  {
-    "id": "gn-fb61c9854f36d5a6",
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "source": "BBC News",
-    "sourceId": "bbc-news",
-    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-19T05:13:33Z",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 96,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "Ukraine",
-    "tags": [
-      "Ukraine",
-      "Russia",
-      "World"
-    ],
-    "rankScore": 73.2
-  },
-  {
-    "id": "gn-40239746cae76cd0",
-    "title": "Human-elephant conflicts have affected 9.9% of Wayanad, says study",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/kerala/human-elephant-conflicts-have-affected-99-of-wayanad-says-study/article71831789.ece",
-    "publishedAt": "2026-12-19T05:13:31Z",
-    "summary": "The study found that elephant-related risks were concentrated mainly in eastern Wayanad, while wild boar conflict was spread across several parts of the district. Monkey-related conflict was more likely in the north-western region, while...",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 78.15
-  },
-  {
-    "id": "gn-b580cbd2eb99cbdb",
-    "title": "Could bring down J&K government in 10 minutes: BJP; do it today, dares Deputy CM",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/could-bring-down-jk-government-in-10-minutes-bjp-do-it-today-dares-deputy-cm/article71831654.ece",
-    "publishedAt": "2026-12-19T05:11:03Z",
-    "summary": "Won’t take much time to bring down govt., but we have no need or intent, says LoP a day after CM accused him of trying to destabilise govt. in wake of L-G move to nominate 5 persons to Assembly",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 78.08
-  },
-  {
-    "id": "gn-653f46e3aafa12f0",
-    "title": "Nine-year-old girl killed after being assaulted by drunk man in Gurugram; accused arrested",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/haryana/nine-year-old-girl-killed-after-being-assaulted-by-drunk-man-in-gurugram-accused-arrested/article71834114.ece",
-    "publishedAt": "2026-12-19T05:06:44Z",
-    "summary": "Preliminary investigation revealed that he was under the influence of an intoxicant when he committed the act, police said",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 77.96
-  },
-  {
-    "id": "gn-36cf049a2696c5f7",
-    "title": "Bihar Assembly ethics panel issues 7-day notice to Prashant Kishor over remarks against NDA MLAs",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/bihar/bihar-assembly-ethics-panel-issues-7-day-notice-to-prashant-kishor-over-remarks-against-nda-mlas/article71832975.ece",
-    "publishedAt": "2026-12-19T05:06:37Z",
-    "summary": "The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 77.95
-  },
-  {
-    "id": "gn-61feefe48e0b66ed",
-    "title": "The BBC’s real problem is with the public",
-    "source": "Financial Times",
-    "sourceId": "financial-times",
-    "url": "https://www.ft.com/content/dca6fcd3-de98-41cd-9654-bcc85073d021",
-    "publishedAt": "2026-12-19T05:00:41Z",
-    "summary": "While politicians debate the views and role of a core British institution, the audience is tuning out",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "business",
-    "priority": 95,
-    "language": "en",
-    "category": "business",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "British",
-    "tags": [
-      "Business"
-    ],
-    "rankScore": 72.48
-  },
-  {
-    "id": "gn-dccef439456cb690",
-    "title": "Speculation over further UK tax rises could deter investment, warn economists",
-    "source": "Financial Times",
-    "sourceId": "financial-times",
-    "url": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1",
-    "publishedAt": "2026-12-19T05:00:40Z",
-    "summary": "Burnham’s decision not to explain how he will pay for his 10-year plan until next autumn risks creating uncertainty over the outlook for fiscal policy",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "business",
-    "priority": 95,
-    "language": "en",
-    "category": "business",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "Uk",
-    "tags": [
-      "United Kingdom",
-      "Business"
-    ],
-    "rankScore": 72.48
-  },
-  {
-    "id": "gn-991c8a40b41429a6",
-    "title": "Macquarie hands KCom to lenders after £500mn writedown",
-    "source": "Financial Times",
-    "sourceId": "financial-times",
-    "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
-    "publishedAt": "2026-12-19T05:00:40Z",
-    "summary": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "business",
-    "priority": 95,
-    "language": "en",
-    "category": "culture",
-    "subcategory": "music",
-    "region": "Europe",
-    "country": "Uk",
-    "tags": [
-      "United Kingdom",
-      "Culture",
-      "Music"
-    ],
-    "rankScore": 82.19
-  },
-  {
-    "id": "gn-ac7f70e71badd2c1",
-    "title": "Be a Buffett of ideas",
-    "source": "Financial Times",
-    "sourceId": "financial-times",
-    "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
-    "publishedAt": "2026-12-19T05:00:30Z",
-    "summary": "Contempt for novelty is even more important in intellectual life than in investment",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "business",
-    "priority": 95,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "hardware",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "Technology",
-      "Hardware"
-    ],
-    "rankScore": 61.61
-  },
-  {
-    "id": "gn-c8dcac7d75624611",
-    "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-    "source": "Financial Times",
-    "sourceId": "financial-times",
-    "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
-    "publishedAt": "2026-12-19T05:00:30Z",
-    "summary": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "business",
-    "priority": 95,
-    "language": "en",
-    "category": "business",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "French",
-    "tags": [
-      "Business"
-    ],
-    "rankScore": 72.48
-  },
-  {
-    "id": "gn-943e880f40345856",
-    "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-    "source": "The Guardian",
-    "sourceId": "the-guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-    "publishedAt": "2026-12-19T05:00:28Z",
-    "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the...",
-    "author": "Shaun Walker",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 94,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "elections",
-    "region": "Europe",
-    "country": "Europe",
-    "tags": [
-      "Russia",
-      "NATO",
-      "Politics",
-      "Elections"
-    ],
-    "rankScore": 71.93
-  },
-  {
-    "id": "gn-43ef7808a418e455",
-    "title": "The big cultural quiz of 2026",
-    "source": "Financial Times",
-    "sourceId": "financial-times",
-    "url": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
-    "publishedAt": "2026-12-19T05:00:20Z",
-    "summary": "From AI to ET, Dylan to ‘Devil Woman’, SZA to Spider-Man: how well do you remember this year’s art, books, movies and music?",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "business",
-    "priority": 95,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "ai",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "Artificial Intelligence",
-      "Technology",
-      "Ai"
-    ],
-    "rankScore": 61.61
-  },
-  {
-    "id": "gn-74799f1da8a21181",
-    "title": "Delhi feels the chill as mercury dips 2 notches to 6.2 degree Celsius",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/Delhi/delhi-feels-the-chill-as-mercury-dips-2-notches-to-62-degree-celsius/article71834104.ece",
-    "publishedAt": "2026-12-19T04:59:50Z",
-    "summary": "",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "Delhi",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 90.53
-  },
-  {
-    "id": "gn-e32d64086eba0598",
-    "title": "BMC bans use of drinking water for construction, vehicle washing and gardening amid water shortage concerns",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/mumbai/bmc-bans-use-of-drinking-water-for-construction-vehicle-washing-and-gardening-amid-water-shortage-concerns/article71832542.ece",
-    "publishedAt": "2026-12-19T04:59:48Z",
-    "summary": "The BMC has warned of strict action against those found violating the directives",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "science",
-    "subcategory": "physics",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Science",
-      "Physics"
-    ],
-    "rankScore": 90.53
-  },
-  {
-    "id": "gn-fe72d3538f3d313d",
-    "title": "Rubio clears way to deport Somali refugees without permanent residence",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-    "publishedAt": "2026-12-19T04:57:37Z",
-    "summary": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "health",
-    "subcategory": "public health",
-    "region": "Americas",
-    "country": "Us",
-    "tags": [
-      "Public Health",
-      "Health"
-    ],
-    "rankScore": 80.45
+    "rankScore": 72.61
   }
 ]
