@@ -1,5 +1,1352 @@
 [
   {
+    "id": "gn-1892d19e19364faf",
+    "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+    "source": "The Guardian",
+    "sourceId": "the-guardian",
+    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+    "publishedAt": "2027-01-02T03:39:11Z",
+    "summary": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate...",
+    "author": "Jonathan Yerushalmy (now); Joanna Walters and Ryan Fonseca (earlier)",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "world",
+    "priority": 94,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Middle East",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 96.37
+  },
+  {
+    "id": "gn-43f2bafe7f597d37",
+    "title": "Live updates: Trump will address US strikes against Iran in morning briefing",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+    "publishedAt": "2027-01-02T03:39:04Z",
+    "summary": "The U.S. and Israel launched strikes against Iran on Friday, a resumption of major combat operations. Explosions were heard in the capital, Tehran, and across the Islamic republic. “This evening, the United States struck the Islamic...",
+    "author": "",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 91.96
+  },
+  {
+    "id": "gn-1aa798594fb5befa",
+    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "source": "NPR",
+    "sourceId": "npr",
+    "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+    "publishedAt": "2027-01-02T03:38:24Z",
+    "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+    "author": "Eliana Aponte Tobar",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "technology",
+    "subcategory": "hardware",
+    "region": "Americas",
+    "country": "Cuba",
+    "tags": [
+      "Technology",
+      "Hardware"
+    ],
+    "rankScore": 95.22
+  },
+  {
+    "id": "gn-705ea3e2b956f6a3",
+    "title": "Georgia's Ocmulgee Mounds preserve more than 12,000 years of human history, from Indigenous ceremonial sites to ancient earthworks; the site has now become the state's first national park under a new law",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/us/georgias-ocmulgee-mounds-preserve-more-than-12000-years-of-human-history-from-indigenous-ceremonial-sites-to-ancient-earthworks-the-site-has-now-become-the-states-first-national-park-under-a-new-law/articleshow/137220015.cms",
+    "publishedAt": "2027-01-02T03:31:48Z",
+    "summary": "With President Donald Trump’s signature on December 30, 2026, Ocmulgee Mounds became Georgia’s first national park. Its river landscape preserves more than 12,000 years of human history, including Mississippian earthworks such as the Great...",
+    "author": "TOI World Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Americas",
+    "country": "Trump",
+    "tags": [
+      "Donald Trump",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 77.32
+  },
+  {
+    "id": "gn-7f15a6f60949944a",
+    "title": "Brad Paisley and his wife once took their children to volunteer at a free grocery store",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/us/brad-paisley-and-his-wife-once-took-their-children-to-volunteer-at-a-free-grocery-store-in-california-the-idea-grew-into-a-nashville-charity-that-has-brought-christmas-gifts-to-1147-children-this-year/articleshow/137197362.cms",
+    "publishedAt": "2027-01-02T03:31:21Z",
+    "summary": "At The Store, Brad Paisley and Kimberly Williams-Paisley turned a response to hunger into year-round community care. The Nashville referral-based grocery, opened in March 2020 after the couple volunteered with their children, gives...",
+    "author": "TOI World Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 90.94
+  },
+  {
+    "id": "gn-bce92bfb87a3a092",
+    "title": "Louisiana man's mortgage payment more than tripled after insurance lapsed on his inherited house",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/us/a-louisiana-man-inherited-a-house-and-had-a-447-25-monthly-mortgage-payment-his-insurance-lapsed-the-bill-jumped-to-1375-54-and-foreclosure-began-but-a-judge-has-now-let-part-of-the-case-go-ahead/articleshow/137191389.cms",
+    "publishedAt": "2027-01-02T03:30:17Z",
+    "summary": "A Louisiana man's mortgage payment rose from $447.25 to $1,375.54 after his home insurance lapsed. A federal judge has allowed four claims against the lender to proceed, but has not stopped the foreclosure case.",
+    "author": "TOI World Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "business",
+    "subcategory": "banking",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "Business",
+      "Banking"
+    ],
+    "rankScore": 90.88
+  },
+  {
+    "id": "gn-f2592880d3ef19c4",
+    "title": "Hong Kong police flag fake website mimicking force’s anti-deception centre",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380103/hong-kong-police-flag-fake-website-mimicking-forces-anti-deception-centre",
+    "publishedAt": "2027-01-02T03:28:34Z",
+    "summary": "Hong Kong police have warned the public about a fake website impersonating the force’s Anti-Deception Coordination Centre to steal personal information. The police said on Saturday that the fraudulent website attempted to deceive residents...",
+    "author": "Edith Lin",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Hong Kong",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 92.98
+  },
+  {
+    "id": "gn-91f7011fe8b8e30a",
+    "title": "Avalanche warning: Kargil, Drass residents in vulnerable areas advised to shift to safer areas",
+    "source": "The Hindu",
+    "sourceId": "the-hindu",
+    "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-warning-kargil-drass-residents-in-vulnerable-areas-advised-to-shift-to-safer-areas/article71882558.ece",
+    "publishedAt": "2027-01-02T03:22:18Z",
+    "summary": "Residents have been advised to temporarily move to the homes of their relatives in safer areas or utilise designated shelter facilities established by the district administration",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 87,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 91.5
+  },
+  {
+    "id": "gn-d9f9893189819f72",
+    "title": "US military drops ‘Mother of All Bombs’ for first time against Iran",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/",
+    "publishedAt": "2027-01-02T03:20:02Z",
+    "summary": "The U.S. military dropped the so-called “Mother of All Bombs” — the U.S.’s largest non-nuclear bomb — on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC), the U.S. Central Command (Centcom) said late Friday. This is...",
+    "author": "Filip Timotija",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "science",
+    "subcategory": "biology",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Middle East",
+      "Science",
+      "Biology"
+    ],
+    "rankScore": 90.82
+  },
+  {
+    "id": "gn-d2d72fa9ce056653",
+    "title": "Incoming House Intelligence panel chair worried about ‘crazy’ Iran response after US strikes",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/homenews/house/6312465-jim-himes-trump-iran-military-strikes-retaliation/",
+    "publishedAt": "2027-01-02T03:13:13Z",
+    "summary": "Incoming House Intelligence Committee Chair Jim Himes (D-Conn.) on Friday said he was concerned Iran will retaliate with “unconventional, asymmetric” ways after the U.S. and Israel earlier in the evening resumed major combat operations...",
+    "author": "Ellen Mitchell",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "technology",
+    "subcategory": "hardware",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "Technology",
+      "Hardware"
+    ],
+    "rankScore": 90.43
+  },
+  {
+    "id": "gn-a0f496b75c093353",
+    "title": "Storm chaos grips California: Flooded streets, tornadoes and heavy snow disrupt New Year",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/us/storm-chaos-grips-california-flooded-streets-tornadoes-and-heavy-snow-disrupt-new-year/articleshow/137238030.cms",
+    "publishedAt": "2027-01-02T03:12:29Z",
+    "summary": "California’s winter storm disrupted New Year celebrations with flooding, tornado reports and heavy snowfall. In Los Angeles, floodwaters submerged homes, streets and sections of the Hollywood Walk of Fame. Rescue crews completed more than...",
+    "author": "Trisha Mahajan",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "culture",
+    "subcategory": "film",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "Culture",
+      "Film"
+    ],
+    "rankScore": 89.83
+  },
+  {
+    "id": "gn-2d8b1be5d8a46c65",
+    "title": "Trump’s Iran strikes set up showdown with incoming Democratic Congress",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/",
+    "publishedAt": "2027-01-02T03:08:00Z",
+    "summary": "President Trump’s decision to launch new strikes against Iran less than 48 hours before new Democratic majorities take power in Washington is as much a message to the new congressional majorities as it is to Tehran. The strikes, undertaken...",
+    "author": "Ian Swanson",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 90.13
+  },
+  {
+    "id": "gn-9a4d862385f1c286",
+    "title": "Cyclist fatally struck by crane truck in Tsing Yi industrial area",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3380102/cyclist-fatally-struck-crane-truck-tsing-yi-industrial-area",
+    "publishedAt": "2027-01-02T03:06:05Z",
+    "summary": "A cyclist has died after being run over by a heavy crane truck in an industrial area in Hong Kong’s New Territories. Police said they received a report at around 8.15am on Saturday about a traffic accident at Sai Tso Wan Road, a heavy...",
+    "author": "Lo Hoi-ying",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Hong Kong",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 91.67
+  },
+  {
+    "id": "gn-bfb657cdca073b0f",
+    "title": "Vance wishes troops goodwill, stops short of backing renewed Iran strikes",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/homenews/administration/6312448-vance-prays-us-troops-iran-strikes/",
+    "publishedAt": "2027-01-02T02:58:02Z",
+    "summary": "Vice President Vance wished goodwill on U.S. troops Friday as strikes resumed on Iran but stopped short of expressing support for the renewed military action. “God bless our troops. They’re the best in the world at what they do and their...",
+    "author": "Mallory Wilson",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Middle East",
+      "Politics"
+    ],
+    "rankScore": 89.57
+  },
+  {
+    "id": "gn-752897b9530d1b2d",
+    "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+    "publishedAt": "2027-01-02T02:47:19Z",
+    "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Iraq",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 92.29
+  },
+  {
+    "id": "gn-060290f2f0444a7b",
+    "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+    "publishedAt": "2027-01-02T02:43:38Z",
+    "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "football",
+    "region": "Middle East",
+    "country": "Qatar",
+    "tags": [
+      "Public Health",
+      "Premier League",
+      "Sports",
+      "Football"
+    ],
+    "rankScore": 92.09
+  },
+  {
+    "id": "gn-6469ccaa436c07f7",
+    "title": "Greene rips renewed Iran strikes: ‘I’m afraid this is going to really escalate’",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/homenews/house/6312421-greene-criticizes-trump-iran-strikes/",
+    "publishedAt": "2027-01-02T02:37:01Z",
+    "summary": "Former Rep. Marjorie Taylor Greene (R-Ga.) criticized the Trump administration’s Friday strikes on Iran and said she feared the new military operations could escalate the ongoing war, making her one of few Republicans to speak out against...",
+    "author": "Sarah Davis",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 88.44
+  },
+  {
+    "id": "gn-03a6a85f3fd94f36",
+    "title": "US and Israel launch strikes on Iran",
+    "source": "France 24",
+    "sourceId": "france24",
+    "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+    "publishedAt": "2027-01-02T02:29:23Z",
+    "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+    "author": "FRANCE24",
+    "sourceRegion": "Europe",
+    "sourceCountry": "France",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "World"
+    ],
+    "rankScore": 89.7
+  },
+  {
+    "id": "gn-475c8d830b044a29",
+    "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+    "source": "The Guardian",
+    "sourceId": "the-guardian",
+    "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+    "publishedAt": "2027-01-02T02:24:40Z",
+    "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of...",
+    "author": "David Smith in Washington",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "world",
+    "priority": 94,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Middle East",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 92.21
+  },
+  {
+    "id": "gn-1b674d863d778ba1",
+    "title": "GOP’s Cotton, Thune jump to defend New Year’s Day strikes against Iran",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/homenews/senate/6312380-cotton-thune-trump-iran-strike-reactions/",
+    "publishedAt": "2027-01-02T02:18:50Z",
+    "summary": "Senate Armed Services Committee Chair Tom Cotton (R-Ark.) was among the first of a group of GOP lawmakers to come to President Trump’s defense shortly after the administration confirmed it had resumed major combat operations against Iran...",
+    "author": "Sarah Davis",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 87.52
+  },
+  {
+    "id": "gn-e537754688db1c0e",
+    "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+    "source": "The Guardian",
+    "sourceId": "the-guardian",
+    "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+    "publishedAt": "2027-01-02T02:14:50Z",
+    "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major...",
+    "author": "Jason Burke in Jerusalem",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "world",
+    "priority": 94,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Middle East",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 91.72
+  },
+  {
+    "id": "gn-41f01cbb3672bbe4",
+    "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
+    "source": "Financial Times",
+    "sourceId": "financial-times",
+    "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+    "publishedAt": "2027-01-02T02:14:41Z",
+    "summary": "US president accuses Tehran of planning ‘assassination campaign’ against top officials",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "business",
+    "priority": 95,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 92.26
+  },
+  {
+    "id": "gn-ee7b537ad7dd5bce",
+    "title": "Democrats face choice on how hard to fight Iran war",
+    "source": "Politico",
+    "sourceId": "politico",
+    "url": "https://www.politico.com/news/2027/01/01/democrats-war-powers-cuba-iran-01232388",
+    "publishedAt": "2027-01-02T02:08:41Z",
+    "summary": "The party’s current strategy would allow the president to veto the legislation.",
+    "author": "By Riley Rogerson and Mia McCarthy",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 90,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 89.22
+  },
+  {
+    "id": "gn-54328054c7c4e436",
+    "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+    "publishedAt": "2027-01-02T02:06:00Z",
+    "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "France",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 90.18
+  },
+  {
+    "id": "gn-b046ea63802da5fc",
+    "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+    "source": "France 24",
+    "sourceId": "france24",
+    "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+    "publishedAt": "2027-01-02T02:04:40Z",
+    "summary": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears...",
+    "author": "FRANCE 24",
+    "sourceRegion": "Europe",
+    "sourceCountry": "France",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Middle East",
+    "tags": [
+      "Middle East",
+      "World"
+    ],
+    "rankScore": 88.47
+  },
+  {
+    "id": "gn-c8f4aef586ea332b",
+    "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+    "publishedAt": "2027-01-02T02:00:19Z",
+    "summary": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts...",
+    "author": "Park Chan-kyong",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "technology",
+    "subcategory": "ai",
+    "region": "Asia",
+    "country": "South Korea",
+    "tags": [
+      "Artificial Intelligence",
+      "Technology",
+      "Ai"
+    ],
+    "rankScore": 88.26
+  },
+  {
+    "id": "gn-df39f00664cb0941",
+    "title": "Outrage erupts over mild reprimand for Chinese student who threw hot coffee at waitress",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380088/outrage-erupts-over-mild-reprimand-chinese-student-who-threw-hot-coffee-waitress",
+    "publishedAt": "2027-01-02T02:00:17Z",
+    "summary": "A university in southwestern China has sparked public outcry after declining to impose a serious punishment on a student who threw hot coffee over a waitress because she was dissatisfied with the service. Southwest Jiaotong University, in...",
+    "author": "Alice Yan",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "health",
+    "subcategory": "public health",
+    "region": "Asia",
+    "country": "China",
+    "tags": [
+      "China",
+      "Public Health",
+      "Health"
+    ],
+    "rankScore": 88.26
+  },
+  {
+    "id": "gn-0adfb0a0554c95f4",
+    "title": "Beijing’s South China Sea outpost reports rising number of pupils in only school",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3380073/beijings-south-china-sea-outpost-reports-rising-number-pupils-only-school",
+    "publishedAt": "2027-01-02T02:00:11Z",
+    "summary": "A Chinese outpost in the disputed South China Sea has shown signs of a growing population, with the number of pupils in its only school rising as the local authorities highlight their efforts to improve the supply of fresh water and 5G...",
+    "author": "Orange Wang",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "culture",
+    "subcategory": "books",
+    "region": "Asia",
+    "country": "China",
+    "tags": [
+      "China",
+      "Culture",
+      "Books"
+    ],
+    "rankScore": 88.26
+  },
+  {
+    "id": "gn-1aab627b27a6093b",
+    "title": "Republican lawmakers line up behind Trump’s action against Iran",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/",
+    "publishedAt": "2027-01-02T01:53:01Z",
+    "summary": "Congressional Republicans were quick to back President Trump’s renewed military action against Iran on New Year’s Day. Senate Majority Leader John Thune (R-S.D.) reiterated his support for trying to end the Islamic Republic’s “reign of...",
+    "author": "Katie Wadington",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 86.27
+  },
+  {
+    "id": "gn-9763a877420db503",
+    "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+    "source": "The Guardian",
+    "sourceId": "the-guardian",
+    "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+    "publishedAt": "2027-01-02T01:52:09Z",
+    "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is anticipating its hottest day of the summer so far, with temperatures...",
+    "author": "Penry Buckley",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "world",
+    "priority": 94,
+    "language": "en",
+    "category": "environment",
+    "subcategory": "climate",
+    "region": "Oceania",
+    "country": "Australia",
+    "tags": [
+      "Environment",
+      "Climate"
+    ],
+    "rankScore": 90.63
+  },
+  {
+    "id": "gn-87b540136e9ae412",
+    "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+    "publishedAt": "2027-01-02T01:41:38Z",
+    "summary": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has...",
+    "author": "Agence France-Presse",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 87.39
+  },
+  {
+    "id": "gn-9ae870ad6ea85fe5",
+    "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+    "publishedAt": "2027-01-02T01:30:16Z",
+    "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "World"
+    ],
+    "rankScore": 88.53
+  },
+  {
+    "id": "gn-966085e32f9647a9",
+    "title": "Why Britain is in no position to lecture Hong Kong",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/opinion/world-opinion/article/3379557/why-britain-no-position-lecture-hong-kong",
+    "publishedAt": "2027-01-02T01:30:06Z",
+    "summary": "Why does Britain still publish its six-monthly assessments of political developments in Hong Kong, and why do its anti-China politicians and pundits continue to champion disgraced newsman Jimmy Lai Chee-ying? The country that claimed to...",
+    "author": "Alex Lo",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "elections",
+    "region": "Europe",
+    "country": "Britain",
+    "tags": [
+      "China",
+      "United Kingdom",
+      "Politics",
+      "Elections"
+    ],
+    "rankScore": 86.87
+  },
+  {
+    "id": "gn-df9995dcf9b7c3d0",
+    "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+    "publishedAt": "2027-01-02T01:29:08Z",
+    "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "World"
+    ],
+    "rankScore": 88.48
+  },
+  {
+    "id": "gn-b71a2a78bd134db2",
+    "title": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/",
+    "publishedAt": "2027-01-02T01:25:25Z",
+    "summary": "Rep. Ro Khanna (D-Calif.) announced he’s working with a fellow California Democrat, Rep.-elect Angela Gonzales-Torres, to introduce articles of impeachment against President Trump in light of the Friday resumption of U.S. military strikes...",
+    "author": "Sarah Davis",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 85.01
+  },
+  {
+    "id": "gn-b7479f19bee6e208",
+    "title": "Iran Guards say launching missile, drone attacks against US, Israeli targets",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311",
+    "publishedAt": "2027-01-02T01:21:00Z",
+    "summary": "US President Donald Trump had warned Iran against attacking regional energy infrastructure.",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 85.92
+  },
+  {
+    "id": "gn-df62cb051e587420",
+    "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+    "source": "NPR",
+    "sourceId": "npr",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+    "publishedAt": "2027-01-02T01:13:46Z",
+    "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+    "author": "Ava Pukatch",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Americas",
+    "country": "United States",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 87.81
+  },
+  {
+    "id": "gn-45bd3fefc9c838d9",
+    "title": "California hit by flash floods on New Year’s Day",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+    "publishedAt": "2027-01-02T01:07:09Z",
+    "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Qatar",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 87.53
+  },
+  {
+    "id": "gn-174f861eb39d5842",
+    "title": "Blonde and ‘Barbie-like’? Parents’ demands shape preschool English teacher hiring",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/news/hong-kong/education/article/3380091/blonde-and-barbie-parents-demands-shape-preschool-english-teacher-hiring",
+    "publishedAt": "2027-01-02T01:00:14Z",
+    "summary": "Hong Kong parents have tended to dictate which type of English teacher a preschool hires because of unclear official guidelines, a government-funded study has found, with one educator saying some kindergartens are even seeking a...",
+    "author": "William Yiu",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Hong Kong",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 85.59
+  },
+  {
+    "id": "gn-4514ef1475eecd0a",
+    "title": "Uganda’s Mount Elgon families fight to keep their land",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+    "publishedAt": "2027-01-02T00:55:24Z",
+    "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Africa",
+    "country": "Uganda",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 87.04
+  },
+  {
+    "id": "gn-30b8bd0076f99128",
+    "title": "Jeffries, Schumer vow to end ‘reckless’ war after renewed Iran strikes",
+    "source": "The Hill",
+    "sourceId": "the-hill",
+    "url": "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/",
+    "publishedAt": "2027-01-02T00:41:18Z",
+    "summary": "The incoming Democratic leaders of the 120th Congress swiftly decried the U.S.’s New Year’s Day attacks on Iran and vowed to use their upcoming legislative majority to curtail these military operations. Speaker-designate Hakeem Jeffries...",
+    "author": "Sarah Davis",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 86,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 83.17
+  },
+  {
+    "id": "gn-116ec1c87092686c",
+    "title": "South African son wins R22 million inheritance battle after siblings try to exclude him from mother's will",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/world/rest-of-world/a-son-left-out-of-a-key-clause-in-his-late-mothers-will-has-won-the-right-to-share-in-her-r22-million-estate-after-a-cape-town-judge-rejected-his-three-siblings-bid-to-split-the-remainder-only-among-themselves/articleshow/137188716.cms",
+    "publishedAt": "2027-01-02T00:32:00Z",
+    "summary": "",
+    "author": "TOI World Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Africa",
+    "country": "Africa",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 82.26
+  },
+  {
+    "id": "gn-1899df86b0560094",
+    "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+    "source": "The Guardian",
+    "sourceId": "the-guardian",
+    "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+    "publishedAt": "2027-01-02T00:30:16Z",
+    "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on...",
+    "author": "Edward Helmore",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "world",
+    "priority": 94,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Middle East",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 87.14
+  },
+  {
+    "id": "gn-a3de294ce1a6906b",
+    "title": "Kentucky coal miner spots something unusual; it turns out to be a 300-million-year-old shark fossil",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/science/archaeology/a-kentucky-coal-miner-was-bolting-a-mine-roof-700-feet-underground-when-a-rock-fell-and-he-saw-something-odd-he-pulled-out-the-jaw-of-a-shark-over-300-million-years-old/articleshow/137198774.cms",
+    "publishedAt": "2027-01-02T00:29:00Z",
+    "summary": "In 2011, Kentucky miner Jay Wright uncovered an unusual Edestus fossil deep inside Dotiki Mine: an 18-inch-plus tooth-bearing whorl preserved above a coal seam. The surrounding shale dates to about 307 million years ago, when shallow seas...",
+    "author": "TOI Science Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "science",
+    "subcategory": "biology",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "Science",
+      "Biology"
+    ],
+    "rankScore": 82.14
+  },
+  {
+    "id": "gn-12f7f6783d70120c",
+    "title": "Polymer Changes When Stretched: ORNL material turns cloudy under strain; clears without power",
+    "source": "The Times of India",
+    "sourceId": "times-of-india",
+    "url": "https://timesofindia.indiatimes.com/science/discovery/oak-ridge-scientists-created-a-polymer-that-turns-cloudy-when-stretched-and-clear-again-when-released-it-survived-more-than-100-cycles-without-failure-with-possible-uses-in-adaptive-windows-sensors-and-soft-robotics/articleshow/137196285.cms",
+    "publishedAt": "2027-01-02T00:25:00Z",
+    "summary": "Researchers at Oak Ridge have created a polymer that clouds when stretched and clears once released. As nanoparticles shift under strain, they scatter light; reversible hydrogen bonds help restore transparency. The material completed more...",
+    "author": "TOI Science Desk",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 85,
+    "language": "en",
+    "category": "technology",
+    "subcategory": "software",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "Technology",
+      "Software"
+    ],
+    "rankScore": 81.99
+  },
+  {
+    "id": "gn-3b2f58cefed0d7bc",
+    "title": "Explosions reported in Tel Aviv and Jerusalem",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+    "publishedAt": "2027-01-02T00:24:43Z",
+    "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "World"
+    ],
+    "rankScore": 85.83
+  },
+  {
+    "id": "gn-508870bd60eb1f8c",
+    "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+    "source": "The Guardian",
+    "sourceId": "the-guardian",
+    "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+    "publishedAt": "2027-01-02T00:17:54Z",
+    "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard...",
+    "author": "Associated Press",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "world",
+    "priority": 94,
+    "language": "en",
+    "category": "culture",
+    "subcategory": "film",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Culture",
+      "Film"
+    ],
+    "rankScore": 86.67
+  },
+  {
+    "id": "gn-158bbe7ae116fb1f",
+    "title": "Littler to face Humphries in huge semi-final clash",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2027-01-02T00:03:42Z",
+    "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "sports",
+    "subcategory": "general",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Sports"
+    ],
+    "rankScore": 84.49
+  },
+  {
+    "id": "gn-9ee23c621195c557",
+    "title": "New year, old problems: debt-laden Thais fear collectors knocking on doors",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/week-asia/economics/article/3380087/new-year-old-problems-debt-laden-thais-fear-collectors-knocking-doors",
+    "publishedAt": "2027-01-02T00:00:23Z",
+    "summary": "With a flick of his wrist, a pillion rider on the motorcycle flings business cards across the pavement into small shops along a road in Bangkok. “Get cash loans now!” – the card screams in Thai, promising anything from 10,000 baht (US$294)...",
+    "author": "Aidan Jones",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "business",
+    "subcategory": "banking",
+    "region": "Asia",
+    "country": "Bangkok",
+    "tags": [
+      "Business",
+      "Banking"
+    ],
+    "rankScore": 83.27
+  },
+  {
+    "id": "gn-9d6f76a63b564b73",
+    "title": "Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem",
+    "source": "South China Morning Post",
+    "sourceId": "scmp",
+    "url": "https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem",
+    "publishedAt": "2027-01-02T00:00:15Z",
+    "summary": "When Shanghai outlined its newest five-year plan, commodity pricing power – particularly that of strategically important gold – was placed on the centre stage alongside ambitions to create a global yuan asset hub. The mission statement...",
+    "author": "Eve Qiao",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Hong Kong",
+    "defaultCategory": "world",
+    "priority": 89,
+    "language": "en",
+    "category": "business",
+    "subcategory": "markets",
+    "region": "Asia",
+    "country": "Hong Kong",
+    "tags": [
+      "Business",
+      "Markets"
+    ],
+    "rankScore": 83.26
+  },
+  {
+    "id": "gn-4ae260e79d36e7fa",
+    "title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+    "publishedAt": "2027-01-02T00:00:00Z",
+    "summary": "Trump says there is a \"50-50\" chance Iran's supreme leader and IRGC chief were killed in a US strike, ruling out talks.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Iran",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 84.9
+  },
+  {
+    "id": "gn-e8417cea9a8935b7",
+    "title": "The Who to release first new album since 2019, says guitarist Pete Townshend",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/lifestyle/entertainment/who-new-album-2027-pete-townshend-6746246",
+    "publishedAt": "2027-01-01T23:58:43Z",
+    "summary": "The 81-year-old musician revealed that the legendary British rock band has signed a new record deal, with a collection of songs due for delivery in late spring 2027.",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "culture",
+    "subcategory": "music",
+    "region": "Europe",
+    "country": "British",
+    "tags": [
+      "Public Health",
+      "Culture",
+      "Music"
+    ],
+    "rankScore": 82.66
+  },
+  {
+    "id": "gn-522ef19f3934ea26",
+    "title": "House Democrats plan early votes targeting Trump’s Medicaid cuts, war powers and Canada tariffs",
+    "source": "Politico",
+    "sourceId": "politico",
+    "url": "https://www.politico.com/news/2027/01/01/house-democrats-rules-first-bills-01232379",
+    "publishedAt": "2027-01-01T23:52:55Z",
+    "summary": "The bills will be teed up for the floor as part of a rules package set for adoption Sunday.",
+    "author": "By Riley Rogerson and Kyle Cheney",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "politics",
+    "priority": 90,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Americas",
+    "country": "Trump",
+    "tags": [
+      "Donald Trump",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 83.55
+  },
+  {
+    "id": "gn-035b71effa22cdb2",
+    "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+    "source": "BBC Sport",
+    "sourceId": "bbc-sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2027-01-01T23:51:39Z",
+    "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "sports",
+    "priority": 91,
+    "language": "en",
+    "category": "science",
+    "subcategory": "biology",
+    "region": "Europe",
+    "country": "United Kingdom",
+    "tags": [
+      "Science",
+      "Biology"
+    ],
+    "rankScore": 84.05
+  },
+  {
+    "id": "gn-32148a5dfc904254",
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "source": "NPR",
+    "sourceId": "npr",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "publishedAt": "2027-01-01T23:48:46Z",
+    "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "author": "NPR Staff",
+    "sourceRegion": "Americas",
+    "sourceCountry": "United States",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Middle East",
+      "World"
+    ],
+    "rankScore": 84.5
+  },
+  {
     "id": "gn-dbd0bba1402a0862",
     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
     "source": "BBC News",
@@ -23,47 +1370,21 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 97.69
+    "rankScore": 86.49
   },
   {
-    "id": "gn-1892d19e19364faf",
-    "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
-    "source": "The Guardian",
-    "sourceId": "the-guardian",
-    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-    "publishedAt": "2027-01-01T23:38:55Z",
-    "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Sirens sounded across Israel at 1am...",
-    "author": "Ryan Fonseca",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 94,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "us politics",
-    "region": "Middle East",
-    "country": "Middle East",
-    "tags": [
-      "Donald Trump",
-      "Middle East",
-      "Politics",
-      "Us Politics"
-    ],
-    "rankScore": 96.35
-  },
-  {
-    "id": "gn-43f2bafe7f597d37",
-    "title": "Live updates: Trump announces US-Israeli strikes against Iran",
-    "source": "The Hill",
-    "sourceId": "the-hill",
-    "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
-    "publishedAt": "2027-01-01T23:37:48Z",
-    "summary": "The U.S. and Israel launched strikes against Iran on Friday, a resumption of major combat operations. Explosions were heard in the capital, Tehran, and across the Islamic republic. “This evening, the United States struck the Islamic...",
+    "id": "gn-45445a20ddb0dccd",
+    "title": "Trump says US and Israel have resumed strikes on Iran",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+    "publishedAt": "2027-01-01T23:42:40Z",
+    "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
     "author": "",
-    "sourceRegion": "Americas",
-    "sourceCountry": "United States",
-    "defaultCategory": "politics",
-    "priority": 86,
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
     "language": "en",
     "category": "politics",
     "subcategory": "us politics",
@@ -75,7 +1396,57 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 91.88
+    "rankScore": 84.29
+  },
+  {
+    "id": "gn-44e80630de199c7f",
+    "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+    "publishedAt": "2027-01-01T23:37:25Z",
+    "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "diplomacy",
+    "region": "Europe",
+    "country": "Ukraine",
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "Politics",
+      "Diplomacy"
+    ],
+    "rankScore": 84.1
+  },
+  {
+    "id": "gn-34339f3d4673b7f0",
+    "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+    "source": "Al Jazeera English",
+    "sourceId": "al-jazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+    "publishedAt": "2027-01-01T23:32:57Z",
+    "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+    "author": "",
+    "sourceRegion": "Middle East",
+    "sourceCountry": "Qatar",
+    "defaultCategory": "world",
+    "priority": 92,
+    "language": "en",
+    "category": "science",
+    "subcategory": "biology",
+    "region": "Americas",
+    "country": "Us",
+    "tags": [
+      "Science",
+      "Biology"
+    ],
+    "rankScore": 83.95
   },
   {
     "id": "gn-44d1d1aced0a6ce6",
@@ -99,7 +1470,7 @@
       "Business",
       "Banking"
     ],
-    "rankScore": 90.98
+    "rankScore": 80.07
   },
   {
     "id": "gn-bfc88c5f4cdcfbde",
@@ -123,7 +1494,7 @@
       "United Kingdom",
       "World"
     ],
-    "rankScore": 90.86
+    "rankScore": 80.0
   },
   {
     "id": "gn-2f5c2f5ab90a4957",
@@ -148,42 +1519,16 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 91.34
-  },
-  {
-    "id": "gn-e537754688db1c0e",
-    "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
-    "source": "The Guardian",
-    "sourceId": "the-guardian",
-    "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-    "publishedAt": "2027-01-01T23:28:45Z",
-    "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on social...",
-    "author": "Guardian staff",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 94,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "us politics",
-    "region": "Middle East",
-    "country": "Israel",
-    "tags": [
-      "Donald Trump",
-      "Middle East",
-      "Politics",
-      "Us Politics"
-    ],
-    "rankScore": 95.73
+    "rankScore": 80.51
   },
   {
     "id": "gn-22b1be40f1211fc3",
-    "title": "US resumes major attacks against Iran",
+    "title": "US, Israel launch major new strikes against Iran",
     "source": "The Hill",
     "sourceId": "the-hill",
     "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/",
     "publishedAt": "2027-01-01T23:26:13Z",
-    "summary": "The United States resumed major combat operations against Iran on Friday, with explosions reported across the country, including in the capital Tehran. “This evening, the United States struck the Islamic Republic of Iran in a missile...",
+    "summary": "The United States resumed major combat operations against Iran on Friday, with explosions reported across the country, including in the capital Tehran. The salvo is the first in what will be continued U.S.-Israeli strikes against Iran that...",
     "author": "Filip Timotija",
     "sourceRegion": "Americas",
     "sourceCountry": "United States",
@@ -193,38 +1538,36 @@
     "category": "politics",
     "subcategory": "general",
     "region": "Middle East",
-    "country": "Iran",
+    "country": "Israel",
     "tags": [
       "Middle East",
       "Politics"
     ],
-    "rankScore": 91.18
+    "rankScore": 80.42
   },
   {
     "id": "gn-eaae61efb1f95302",
-    "title": "US and Israel launch heavy strikes on Iran, Trump says",
+    "title": "US and Israel strike Iran, targeting nuclear site and supreme leader",
     "source": "South China Morning Post",
     "sourceId": "scmp",
     "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
     "publishedAt": "2027-01-01T23:20:58Z",
-    "summary": "US President Donald Trump said on Friday that the United States and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. “This evening, the United...",
-    "author": "Associated Press",
+    "summary": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility and the country’s supreme leader and sparking explosions across the country, including in Tehran. Iran responded by...",
+    "author": "Mark Magnier",
     "sourceRegion": "Asia",
     "sourceCountry": "Hong Kong",
     "defaultCategory": "world",
     "priority": 89,
     "language": "en",
-    "category": "politics",
-    "subcategory": "us politics",
+    "category": "world",
+    "subcategory": "general",
     "region": "Middle East",
     "country": "Israel",
     "tags": [
-      "Donald Trump",
       "Middle East",
-      "Politics",
-      "Us Politics"
+      "World"
     ],
-    "rankScore": 92.52
+    "rankScore": 81.89
   },
   {
     "id": "gn-b01de41fc8c6c5fd",
@@ -248,57 +1591,57 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 93.45
+    "rankScore": 82.89
   },
   {
     "id": "gn-a54c7725cb83c457",
-    "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+    "title": "Iran fires missiles after new joint US-Israeli attack",
     "source": "Al Jazeera English",
     "sourceId": "al-jazeera",
     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
     "publishedAt": "2027-01-01T23:14:56Z",
-    "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+    "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
     "author": "",
     "sourceRegion": "Middle East",
     "sourceCountry": "Qatar",
     "defaultCategory": "world",
     "priority": 92,
     "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Middle East",
-    "country": "Israel",
-    "tags": [
-      "Middle East",
-      "World"
-    ],
-    "rankScore": 93.82
-  },
-  {
-    "id": "gn-15f903dc9d4a7cd5",
-    "title": "US launches new strikes on Iran",
-    "source": "Financial Times",
-    "sourceId": "financial-times",
-    "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-    "publishedAt": "2027-01-01T23:14:46Z",
-    "summary": "Donald Trump says Washington has launched missile, aerial and drone attacks",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "business",
-    "priority": 95,
-    "language": "en",
     "category": "politics",
     "subcategory": "us politics",
     "region": "Middle East",
-    "country": "Iran",
+    "country": "Israel",
     "tags": [
       "Donald Trump",
       "Middle East",
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 95.46
+    "rankScore": 83.34
+  },
+  {
+    "id": "gn-15f903dc9d4a7cd5",
+    "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+    "source": "Financial Times",
+    "sourceId": "financial-times",
+    "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+    "publishedAt": "2027-01-01T23:14:46Z",
+    "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+    "author": "",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "business",
+    "priority": 95,
+    "language": "en",
+    "category": "business",
+    "subcategory": "general",
+    "region": "Middle East",
+    "country": "Middle East",
+    "tags": [
+      "Middle East",
+      "Business"
+    ],
+    "rankScore": 84.99
   },
   {
     "id": "gn-be938dec1610f1a2",
@@ -321,7 +1664,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 93.76
+    "rankScore": 83.3
   },
   {
     "id": "gn-bc9ece9eb3b1e000",
@@ -347,7 +1690,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 89.87
+    "rankScore": 79.44
   },
   {
     "id": "gn-34de024b8613d35b",
@@ -370,7 +1713,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 92.8
+    "rankScore": 82.52
   },
   {
     "id": "gn-dbfcff24097e9fa6",
@@ -394,7 +1737,7 @@
       "Science",
       "Research"
     ],
-    "rankScore": 91.1
+    "rankScore": 80.84
   },
   {
     "id": "gn-d36263cc51d996d0",
@@ -417,7 +1760,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 91.04
+    "rankScore": 80.81
   },
   {
     "id": "gn-aa5ff8be00d1aac5",
@@ -440,7 +1783,7 @@
     "tags": [
       "Politics"
     ],
-    "rankScore": 89.92
+    "rankScore": 79.69
   },
   {
     "id": "gn-206b017efbf3e633",
@@ -463,7 +1806,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 92.48
+    "rankScore": 82.33
   },
   {
     "id": "gn-5fb9a48cf75647ca",
@@ -488,7 +1831,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 92.17
+    "rankScore": 82.16
   },
   {
     "id": "gn-a2a92323aa1af8db",
@@ -512,30 +1855,7 @@
       "United Kingdom",
       "World"
     ],
-    "rankScore": 92.58
-  },
-  {
-    "id": "gn-158bbe7ae116fb1f",
-    "title": "Littler to face Humphries in huge semi-final clash",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2027-01-01T22:49:28Z",
-    "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
-    "language": "en",
-    "category": "sports",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "Sports"
-    ],
-    "rankScore": 91.85
+    "rankScore": 82.62
   },
   {
     "id": "gn-5694595192a53d21",
@@ -562,7 +1882,33 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 93.47
+    "rankScore": 83.6
+  },
+  {
+    "id": "gn-5d8f0d5602c45efd",
+    "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
+    "publishedAt": "2027-01-01T22:48:00Z",
+    "summary": "US President Donald Trump said that the strikes on Iran were not finished \"by a long shot\".",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "us politics",
+    "region": "Middle East",
+    "country": "Israel",
+    "tags": [
+      "Donald Trump",
+      "Middle East",
+      "Politics",
+      "Us Politics"
+    ],
+    "rankScore": 80.27
   },
   {
     "id": "gn-a8df03823f9e12b1",
@@ -610,7 +1956,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 91.71
+    "rankScore": 81.89
   },
   {
     "id": "gn-1418b25b7053fe2c",
@@ -634,7 +1980,7 @@
       "Culture",
       "Film"
     ],
-    "rankScore": 88.91
+    "rankScore": 79.11
   },
   {
     "id": "gn-c3e4367c2df641c5",
@@ -658,7 +2004,7 @@
       "Russia",
       "World"
     ],
-    "rankScore": 92.05
+    "rankScore": 82.31
   },
   {
     "id": "gn-fbfcd9e475cb93c0",
@@ -683,7 +2029,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 91.31
+    "rankScore": 81.65
   },
   {
     "id": "gn-78f9c108b1070969",
@@ -707,7 +2053,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 91.52
+    "rankScore": 82.01
   },
   {
     "id": "gn-ee7f39f4a2e69521",
@@ -730,7 +2076,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.63
+    "rankScore": 78.13
   },
   {
     "id": "gn-fdc26ee4aab27d88",
@@ -753,7 +2099,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.48
+    "rankScore": 78.04
   },
   {
     "id": "gn-674baaba198ed3b4",
@@ -777,7 +2123,7 @@
       "Science",
       "Research"
     ],
-    "rankScore": 87.27
+    "rankScore": 77.92
   },
   {
     "id": "gn-2b3026fbf84d3bc0",
@@ -801,7 +2147,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 93.12
+    "rankScore": 83.85
   },
   {
     "id": "gn-7acd37c3f8bf04ee",
@@ -824,7 +2170,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 86.64
+    "rankScore": 77.54
   },
   {
     "id": "gn-6bb51c67a3516b04",
@@ -848,7 +2194,32 @@
       "Sports",
       "Basketball"
     ],
-    "rankScore": 88.13
+    "rankScore": 79.1
+  },
+  {
+    "id": "gn-5e919b74c93ffa50",
+    "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+    "source": "The Hindu",
+    "sourceId": "the-hindu",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
+    "publishedAt": "2027-01-01T22:07:16Z",
+    "summary": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 87,
+    "language": "en",
+    "category": "technology",
+    "subcategory": "ai",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "Artificial Intelligence",
+      "Technology",
+      "Ai"
+    ],
+    "rankScore": 78.5
   },
   {
     "id": "gn-fe80a4d4e35b4567",
@@ -871,7 +2242,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.25
+    "rankScore": 78.35
   },
   {
     "id": "gn-4de103b8c14742b3",
@@ -894,30 +2265,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.26
-  },
-  {
-    "id": "gn-25cf7634d327c09a",
-    "title": "How much screen time is too much for seniors? It’s not just about the hours",
-    "source": "CNA",
-    "sourceId": "channel-news-asia",
-    "url": "https://www.channelnewsasia.com/singapore/seniors-screen-time-mobile-device-hours-6709311",
-    "publishedAt": "2027-01-01T22:00:14Z",
-    "summary": "Digital devices can help seniors stay connected and maintain their independence. But when screen time comes at the expense of physical activity, social interaction or other pursuits, it may take a toll on their health, experts tell CNA.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Singapore",
-    "defaultCategory": "world",
-    "priority": 88,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "Singapore",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 87.71
+    "rankScore": 79.4
   },
   {
     "id": "gn-f86c8d26108fc64a",
@@ -942,7 +2290,7 @@
       "Health",
       "Medicine"
     ],
-    "rankScore": 86.59
+    "rankScore": 77.74
   },
   {
     "id": "gn-44f02ec7fffb94bc",
@@ -966,7 +2314,7 @@
       "Cybersecurity",
       "World"
     ],
-    "rankScore": 87.69
+    "rankScore": 78.84
   },
   {
     "id": "gn-187d9ca4a2bd2b8e",
@@ -989,7 +2337,30 @@
     "tags": [
       "World"
     ],
-    "rankScore": 87.69
+    "rankScore": 78.84
+  },
+  {
+    "id": "gn-25cf7634d327c09a",
+    "title": "How much screen time is too much for seniors? It’s not just about the hours",
+    "source": "CNA",
+    "sourceId": "channel-news-asia",
+    "url": "https://www.channelnewsasia.com/singapore/seniors-screen-time-mobile-device-hours-6709311",
+    "publishedAt": "2027-01-01T22:00:00Z",
+    "summary": "Digital devices can help seniors stay connected and maintain their independence. But when screen time comes at the expense of physical activity, social interaction or other pursuits, it may take a toll on their health, experts tell CNA.",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "Singapore",
+    "defaultCategory": "world",
+    "priority": 88,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "Singapore",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 78.84
   },
   {
     "id": "gn-096fe4139aa022f8",
@@ -1015,7 +2386,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 88.2
+    "rankScore": 79.36
   },
   {
     "id": "gn-f774d2a99ccc693e",
@@ -1039,7 +2410,7 @@
       "Technology",
       "Software"
     ],
-    "rankScore": 90.95
+    "rankScore": 82.11
   },
   {
     "id": "gn-466c1629ce5bd7e1",
@@ -1064,7 +2435,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 91.44
+    "rankScore": 82.62
   },
   {
     "id": "gn-962ce9a50a806cbe",
@@ -1088,7 +2459,7 @@
       "Technology",
       "Cybersecurity"
     ],
-    "rankScore": 87.58
+    "rankScore": 78.77
   },
   {
     "id": "gn-e8467905a6b433d4",
@@ -1113,7 +2484,7 @@
       "Russia",
       "World"
     ],
-    "rankScore": 87.44
+    "rankScore": 78.68
   },
   {
     "id": "gn-cb781c37d52e7f5f",
@@ -1137,7 +2508,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 90.72
+    "rankScore": 81.97
   },
   {
     "id": "gn-c4a2407994f45f3f",
@@ -1160,7 +2531,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 89.42
+    "rankScore": 80.75
   },
   {
     "id": "gn-c028a19a1babb8d1",
@@ -1183,7 +2554,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 91.57
+    "rankScore": 82.92
   },
   {
     "id": "gn-50fe0522a3884429",
@@ -1206,7 +2577,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 89.24
+    "rankScore": 80.64
   },
   {
     "id": "gn-fbbf028e80af9881",
@@ -1231,7 +2602,7 @@
       "Technology",
       "Hardware"
     ],
-    "rankScore": 86.63
+    "rankScore": 78.19
   },
   {
     "id": "gn-779c0b76d8c561bd",
@@ -1240,7 +2611,7 @@
     "sourceId": "the-guardian",
     "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
     "publishedAt": "2027-01-01T21:32:45Z",
-    "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of...",
+    "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California ’s supreme court has blocked the outgoing governor, Gavin Newsom , from carrying out mass commutations for hundreds of...",
     "author": "Sam Levin",
     "sourceRegion": "Europe",
     "sourceCountry": "United Kingdom",
@@ -1255,7 +2626,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 89.74
+    "rankScore": 81.38
   },
   {
     "id": "gn-fca1d4316f05d494",
@@ -1303,7 +2674,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 86.95
+    "rankScore": 78.6
   },
   {
     "id": "gn-3fda3a424000b762",
@@ -1326,7 +2697,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 86.32
+    "rankScore": 78.0
   },
   {
     "id": "gn-020cd737ca7915bc",
@@ -1374,7 +2745,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 85.15
+    "rankScore": 76.86
   },
   {
     "id": "gn-fb1847bd7a889270",
@@ -1397,7 +2768,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 88.42
+    "rankScore": 80.15
   },
   {
     "id": "gn-74ac8de7c6eeaf1b",
@@ -1444,7 +2815,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.9
+    "rankScore": 76.71
   },
   {
     "id": "gn-1e1d4354adbec534",
@@ -1467,7 +2838,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 85.43
+    "rankScore": 77.25
   },
   {
     "id": "gn-2dfe12e33cfc29d7",
@@ -1490,7 +2861,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 85.41
+    "rankScore": 77.23
   },
   {
     "id": "gn-d09ea14f6dcc1e93",
@@ -1513,7 +2884,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 89.2
+    "rankScore": 81.05
   },
   {
     "id": "gn-9bc1ace059a62476",
@@ -1536,7 +2907,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 85.26
+    "rankScore": 77.14
   },
   {
     "id": "gn-866a936d2cbc0478",
@@ -1561,7 +2932,7 @@
       "Technology",
       "Cybersecurity"
     ],
-    "rankScore": 86.48
+    "rankScore": 78.53
   },
   {
     "id": "gn-5796677aa59168dd",
@@ -1585,7 +2956,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 84.36
+    "rankScore": 76.59
   },
   {
     "id": "gn-153ea0fae4ba0819",
@@ -1608,7 +2979,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.66
+    "rankScore": 76.98
   },
   {
     "id": "gn-81854beb2ec821e0",
@@ -1631,7 +3002,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.0
+    "rankScore": 76.37
   },
   {
     "id": "gn-9d8ae0dfa7a96991",
@@ -1654,7 +3025,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 86.47
+    "rankScore": 78.94
   },
   {
     "id": "gn-3f6a7cfd5405f482",
@@ -1678,7 +3049,7 @@
       "Culture",
       "Books"
     ],
-    "rankScore": 88.57
+    "rankScore": 81.08
   },
   {
     "id": "gn-1a50e4b72c138298",
@@ -1771,7 +3142,7 @@
       "Culture",
       "Art"
     ],
-    "rankScore": 83.03
+    "rankScore": 75.76
   },
   {
     "id": "gn-5f9dc7460a2022c5",
@@ -1795,7 +3166,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 85.59
+    "rankScore": 78.39
   },
   {
     "id": "gn-4198cce704a5e279",
@@ -1818,7 +3189,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 85.02
+    "rankScore": 77.82
   },
   {
     "id": "gn-00ec41651e6f5be9",
@@ -1841,7 +3212,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 82.73
+    "rankScore": 75.57
   },
   {
     "id": "gn-36d3385168213c19",
@@ -1867,7 +3238,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 81.91
+    "rankScore": 74.85
   },
   {
     "id": "gn-f393da0878250fbe",
@@ -1890,7 +3261,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 82.19
+    "rankScore": 75.23
   },
   {
     "id": "gn-c5f217dcce00e3d7",
@@ -1913,7 +3284,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.93
+    "rankScore": 77.97
   },
   {
     "id": "gn-e8d5856a9a598495",
@@ -1936,7 +3307,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 68.88
+    "rankScore": 62.98
   },
   {
     "id": "gn-0f5644c8a894b093",
@@ -1959,7 +3330,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.87
+    "rankScore": 77.93
   },
   {
     "id": "gn-6ea910aa76d84c93",
@@ -1985,7 +3356,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 82.49
+    "rankScore": 75.62
   },
   {
     "id": "gn-43d13729870be34a",
@@ -2008,7 +3379,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 86.83
+    "rankScore": 79.98
   },
   {
     "id": "gn-0aa7d2aade5c4e67",
@@ -2031,7 +3402,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.25
+    "rankScore": 73.59
   },
   {
     "id": "gn-705812c814efe9cb",
@@ -2054,7 +3425,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.08
+    "rankScore": 73.48
   },
   {
     "id": "gn-514b3e2c65cee930",
@@ -2077,7 +3448,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 84.92
+    "rankScore": 78.36
   },
   {
     "id": "gn-a5792d8a47efc85a",
@@ -2124,7 +3495,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 80.46
+    "rankScore": 73.92
   },
   {
     "id": "gn-f533e1d214641c3b",
@@ -2148,7 +3519,7 @@
       "Business",
       "Banking"
     ],
-    "rankScore": 79.86
+    "rankScore": 73.34
   },
   {
     "id": "gn-b34329905b85ff7e",
@@ -2171,7 +3542,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.96
+    "rankScore": 74.44
   },
   {
     "id": "gn-9099e6f2d8884bdf",
@@ -2194,7 +3565,31 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.95
+    "rankScore": 74.43
+  },
+  {
+    "id": "gn-996ea7d6f79031cb",
+    "title": "Karnataka caps cab surge pricing at 20%, revises minimum fares across vehicle categories",
+    "source": "The Hindu",
+    "sourceId": "the-hindu",
+    "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece",
+    "publishedAt": "2027-01-01T19:24:51Z",
+    "summary": "The new rates, which take immediate effect, cover taxis operating across Bengaluru, including areas within 40 km of the Greater Bengaluru Authority (GBA) limits, and introduce revised provisions for cab services across the State.",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 87,
+    "language": "en",
+    "category": "culture",
+    "subcategory": "books",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "Culture",
+      "Books"
+    ],
+    "rankScore": 74.42
   },
   {
     "id": "gn-d7b0e33e171e2ed2",
@@ -2217,7 +3612,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.91
+    "rankScore": 74.41
   },
   {
     "id": "gn-8b7ad5a4aec9faa0",
@@ -2240,7 +3635,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.91
+    "rankScore": 74.41
   },
   {
     "id": "gn-7738b759dba51b32",
@@ -2263,7 +3658,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.9
+    "rankScore": 74.4
   },
   {
     "id": "gn-fec7b0dc5f1df0af",
@@ -2287,7 +3682,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 83.63
+    "rankScore": 77.14
   },
   {
     "id": "gn-d93123ff018349b4",
@@ -2312,7 +3707,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 80.86
+    "rankScore": 74.37
   },
   {
     "id": "gn-17cad78861b7160b",
@@ -2335,7 +3730,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.75
+    "rankScore": 74.31
   },
   {
     "id": "gn-846071140495ac48",
@@ -2358,7 +3753,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.7
+    "rankScore": 74.27
   },
   {
     "id": "gn-df360f08b12d6735",
@@ -2381,7 +3776,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.69
+    "rankScore": 74.27
   },
   {
     "id": "gn-b3eb63d64b112b87",
@@ -2407,7 +3802,7 @@
       "Science",
       "Physics"
     ],
-    "rankScore": 80.14
+    "rankScore": 73.71
   },
   {
     "id": "gn-cc2d3aec84e74d0d",
@@ -2431,7 +3826,7 @@
       "Health",
       "Wellness"
     ],
-    "rankScore": 80.65
+    "rankScore": 74.24
   },
   {
     "id": "gn-1e64777a64c6673f",
@@ -2455,7 +3850,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 83.34
+    "rankScore": 76.95
   },
   {
     "id": "gn-c37297941fdfa3f3",
@@ -2478,7 +3873,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 82.58
+    "rankScore": 76.26
   },
   {
     "id": "gn-ae9d3cff72bcc042",
@@ -2501,7 +3896,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.36
+    "rankScore": 74.05
   },
   {
     "id": "gn-64a61019d6217643",
@@ -2524,7 +3919,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 79.23
+    "rankScore": 72.93
   },
   {
     "id": "gn-f2ff3416a4db37ad",
@@ -2547,7 +3942,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 82.48
+    "rankScore": 76.2
   },
   {
     "id": "gn-bb8aadcfff8cdf89",
@@ -2570,7 +3965,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.27
+    "rankScore": 74.0
   },
   {
     "id": "gn-d69c4eb4108d94bd",
@@ -2594,7 +3989,7 @@
       "Science",
       "Physics"
     ],
-    "rankScore": 82.91
+    "rankScore": 76.67
   },
   {
     "id": "gn-4e3b1f06f4dc653d",
@@ -2619,7 +4014,7 @@
       "Sports",
       "Tennis"
     ],
-    "rankScore": 82.33
+    "rankScore": 76.1
   },
   {
     "id": "gn-e2f245796cbc891d",
@@ -2642,7 +4037,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.1
+    "rankScore": 73.88
   },
   {
     "id": "gn-346c079261071e9f",
@@ -2665,7 +4060,7 @@
     "tags": [
       "Politics"
     ],
-    "rankScore": 79.52
+    "rankScore": 73.31
   },
   {
     "id": "gn-087399c387695c23",
@@ -2688,7 +4083,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.02
+    "rankScore": 73.83
   },
   {
     "id": "gn-1661da6f71c63f22",
@@ -2711,7 +4106,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 79.92
+    "rankScore": 73.76
   },
   {
     "id": "gn-e013e1ff27ba1498",
@@ -2735,7 +4130,7 @@
       "Culture",
       "Art"
     ],
-    "rankScore": 79.86
+    "rankScore": 73.73
   },
   {
     "id": "gn-dd97092db2acf311",
@@ -2759,7 +4154,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 80.01
+    "rankScore": 74.01
   },
   {
     "id": "gn-7aa463d16222eea4",
@@ -2784,7 +4179,7 @@
       "Technology",
       "Software"
     ],
-    "rankScore": 82.13
+    "rankScore": 76.16
   },
   {
     "id": "gn-02d85a22eee3252e",
@@ -2807,7 +4202,7 @@
     "tags": [
       "Politics"
     ],
-    "rankScore": 78.82
+    "rankScore": 72.86
   },
   {
     "id": "gn-2ae941ee1d1aadeb",
@@ -2832,7 +4227,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 79.85
+    "rankScore": 73.91
   },
   {
     "id": "gn-77bbffa2cdc52d2e",
@@ -2855,7 +4250,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 79.28
+    "rankScore": 73.35
   },
   {
     "id": "gn-5f3101a33f5b0cdc",
@@ -2878,7 +4273,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 79.22
+    "rankScore": 73.3
   },
   {
     "id": "gn-f808c5ddc9d6bdce",
@@ -2901,7 +4296,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 79.15
+    "rankScore": 73.26
   },
   {
     "id": "gn-cd8cabc2f9ebe7b5",
@@ -2924,7 +4319,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 82.98
+    "rankScore": 77.1
   },
   {
     "id": "gn-570f5c3fc87e238f",
@@ -2970,7 +4365,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 83.76
+    "rankScore": 77.99
   },
   {
     "id": "gn-37e59f1461a5b0f1",
@@ -2993,7 +4388,7 @@
     "tags": [
       "Politics"
     ],
-    "rankScore": 78.04
+    "rankScore": 72.34
   },
   {
     "id": "gn-56b7a8fc52affde4",
@@ -3016,7 +4411,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 78.59
+    "rankScore": 72.89
   },
   {
     "id": "gn-36acc1d657732887",
@@ -3041,7 +4436,7 @@
       "Technology",
       "Software"
     ],
-    "rankScore": 80.04
+    "rankScore": 74.4
   },
   {
     "id": "gn-be9bf15e3acde492",
@@ -3064,7 +4459,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 79.45
+    "rankScore": 73.83
   },
   {
     "id": "gn-6384f506d158b514",
@@ -3087,7 +4482,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 77.76
+    "rankScore": 72.16
   },
   {
     "id": "gn-ed93c6636d21bc46",
@@ -3111,7 +4506,7 @@
       "Technology",
       "Hardware"
     ],
-    "rankScore": 77.7
+    "rankScore": 72.12
   },
   {
     "id": "gn-e38a155fdbc7b2fd",
@@ -3134,7 +4529,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 78.25
+    "rankScore": 72.67
   },
   {
     "id": "gn-9fa649e2a1dc175c",
@@ -3158,7 +4553,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 78.23
+    "rankScore": 72.65
   },
   {
     "id": "gn-a75a56f5a92667af",
@@ -3183,7 +4578,7 @@
       "Technology",
       "Hardware"
     ],
-    "rankScore": 79.31
+    "rankScore": 73.74
   },
   {
     "id": "gn-220c7404349fe13d",
@@ -3206,7 +4601,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 77.56
+    "rankScore": 72.02
   },
   {
     "id": "gn-86126d00f9e32b92",
@@ -3230,7 +4625,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 77.52
+    "rankScore": 71.99
   },
   {
     "id": "gn-6cf1a0a6bb56c668",
@@ -3257,7 +4652,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 76.83
+    "rankScore": 71.35
   },
   {
     "id": "gn-98339e29f7dd02d0",
@@ -3280,7 +4675,31 @@
     "tags": [
       "World"
     ],
-    "rankScore": 77.83
+    "rankScore": 72.38
+  },
+  {
+    "id": "gn-042d5497c9dc0481",
+    "title": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
+    "source": "The Hindu",
+    "sourceId": "the-hindu",
+    "url": "https://www.thehindu.com/news/cities/chennai/state-government-sanctions-establishment-of-four-regional-directorates-of-medical-education-across-tamil-nadu/article71880383.ece",
+    "publishedAt": "2027-01-01T17:43:47Z",
+    "summary": "According to an order, the government has given the nod for creation of 44 posts, comprising 28 regular and 16 contract posts, by surrendering 74 non-essential posts of equivalent financial value",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 87,
+    "language": "en",
+    "category": "politics",
+    "subcategory": "diplomacy",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "Politics",
+      "Diplomacy"
+    ],
+    "rankScore": 72.38
   },
   {
     "id": "gn-061a3d3d66ad5527",
@@ -3329,7 +4748,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 77.22
+    "rankScore": 71.8
   },
   {
     "id": "gn-c572713bfba63fe8",
@@ -3377,7 +4796,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 82.61
+    "rankScore": 77.22
   },
   {
     "id": "gn-4700ac64a012c7e1",
@@ -3494,7 +4913,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 77.47
+    "rankScore": 72.14
   },
   {
     "id": "gn-9efd3e44f0bd980c",
@@ -3517,7 +4936,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 77.39
+    "rankScore": 72.09
   },
   {
     "id": "gn-8cfd24c1c10d60d3",
@@ -3563,7 +4982,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.82
+    "rankScore": 71.52
   },
   {
     "id": "gn-07e3895d06735b23",
@@ -3588,7 +5007,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 77.34
+    "rankScore": 72.05
   },
   {
     "id": "gn-bb6f1c07e08232db",
@@ -3612,7 +5031,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 77.33
+    "rankScore": 72.05
   },
   {
     "id": "gn-334c7a56249922f7",
@@ -3635,7 +5054,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.05
+    "rankScore": 74.77
   },
   {
     "id": "gn-e7294f074c8c9694",
@@ -3658,7 +5077,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 77.28
+    "rankScore": 72.01
   },
   {
     "id": "gn-da81ea435cda4f53",
@@ -3681,7 +5100,7 @@
     "tags": [
       "Politics"
     ],
-    "rankScore": 76.67
+    "rankScore": 71.42
   },
   {
     "id": "gn-f89f4f2eec976f83",
@@ -3705,7 +5124,7 @@
       "Business",
       "Companies"
     ],
-    "rankScore": 77.18
+    "rankScore": 71.95
   },
   {
     "id": "gn-addbe806ba87a952",
@@ -3728,7 +5147,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 77.61
+    "rankScore": 72.42
   },
   {
     "id": "gn-612f9760ba7456a2",
@@ -3751,7 +5170,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 81.94
+    "rankScore": 76.77
   },
   {
     "id": "gn-88b17bf963830cfa",
@@ -3774,7 +5193,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.97
+    "rankScore": 71.81
   },
   {
     "id": "gn-e639e2410d01c29a",
@@ -3821,7 +5240,7 @@
       "Health",
       "Wellness"
     ],
-    "rankScore": 76.94
+    "rankScore": 71.78
   },
   {
     "id": "gn-345351261aefe39d",
@@ -3846,7 +5265,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 76.9
+    "rankScore": 71.75
   },
   {
     "id": "gn-e8ccc699ae1f77e8",
@@ -3896,7 +5315,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 80.67
+    "rankScore": 75.55
   },
   {
     "id": "gn-11788f17c6569e53",
@@ -3919,7 +5338,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.82
+    "rankScore": 71.7
   },
   {
     "id": "gn-b434dbcb58b28044",
@@ -3944,7 +5363,7 @@
       "Technology",
       "Crypto"
     ],
-    "rankScore": 80.65
+    "rankScore": 75.54
   },
   {
     "id": "gn-fbdded8d2a768d80",
@@ -3967,7 +5386,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.78
+    "rankScore": 71.68
   },
   {
     "id": "gn-0ff70ad73e665745",
@@ -3991,7 +5410,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 76.77
+    "rankScore": 71.67
   },
   {
     "id": "gn-57c13339b8159720",
@@ -4014,7 +5433,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.57
+    "rankScore": 75.49
   },
   {
     "id": "gn-4f8e4f7bf4bd086e",
@@ -4037,7 +5456,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 79.44
+    "rankScore": 74.36
   },
   {
     "id": "gn-f0a5adc9bdce78ad",
@@ -4063,7 +5482,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 76.11
+    "rankScore": 71.05
   },
   {
     "id": "gn-84992e71ae9fb144",
@@ -4087,7 +5506,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 78.23
+    "rankScore": 73.19
   },
   {
     "id": "gn-183d7e01af41811b",
@@ -4111,7 +5530,7 @@
       "Sports",
       "Motorsport"
     ],
-    "rankScore": 80.38
+    "rankScore": 75.36
   },
   {
     "id": "gn-df6bb8b20a0f0c23",
@@ -4134,7 +5553,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.52
+    "rankScore": 71.5
   },
   {
     "id": "gn-c4459cf75d635882",
@@ -4158,7 +5577,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 75.97
+    "rankScore": 70.95
   },
   {
     "id": "gn-e06a3df7b494e42c",
@@ -4181,7 +5600,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 78.68
+    "rankScore": 73.67
   },
   {
     "id": "gn-2d957855640fdd59",
@@ -4206,7 +5625,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 76.47
+    "rankScore": 71.46
   },
   {
     "id": "gn-e62b884e6c41a353",
@@ -4230,7 +5649,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 76.45
+    "rankScore": 71.45
   },
   {
     "id": "gn-3b395ee17ebd190d",
@@ -4256,7 +5675,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 77.52
+    "rankScore": 72.53
   },
   {
     "id": "gn-cec4f675abc5bbc8",
@@ -4304,7 +5723,7 @@
       "United Kingdom",
       "World"
     ],
-    "rankScore": 77.48
+    "rankScore": 72.5
   },
   {
     "id": "gn-ffb91757b5f48e44",
@@ -4351,7 +5770,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 80.18
+    "rankScore": 75.22
   },
   {
     "id": "gn-36cdb3c2e9f4f0bc",
@@ -4399,7 +5818,7 @@
       "Politics",
       "European Politics"
     ],
-    "rankScore": 77.29
+    "rankScore": 72.37
   },
   {
     "id": "gn-c3d603082c64d634",
@@ -4422,7 +5841,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.13
+    "rankScore": 71.23
   },
   {
     "id": "gn-61211d7459c2bc24",
@@ -4445,7 +5864,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.67
+    "rankScore": 71.78
   },
   {
     "id": "gn-5b59a1d27e059bc4",
@@ -4468,7 +5887,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.64
+    "rankScore": 71.76
   },
   {
     "id": "gn-00cd08ba3c96e0ab",
@@ -4539,7 +5958,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.02
+    "rankScore": 71.16
   },
   {
     "id": "gn-fc26057ce77d9ea3",
@@ -4563,7 +5982,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 65.07
+    "rankScore": 60.94
   },
   {
     "id": "gn-cc7f4551f6fca9a0",
@@ -4610,7 +6029,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.95
+    "rankScore": 71.11
   },
   {
     "id": "gn-22897cfe03853ef9",
@@ -4638,6 +6057,29 @@
     "rankScore": 78.68
   },
   {
+    "id": "gn-55b945891c0b67da",
+    "title": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
+    "source": "The Hindu",
+    "sourceId": "the-hindu",
+    "url": "https://www.thehindu.com/business/Industry/pawan-hans-plans-fixed-wing-foray-next-fiscal-eyes-2500-crore-turnover-in-five-years/article71876787.ece",
+    "publishedAt": "2027-01-01T16:23:38Z",
+    "summary": "The Pawan Hans Board gives in-principle approval for the proposed aircraft venture; Prime Minister Narendra Modi has a vision for a ‘Made in India’ passenger aircraft, but global original equipment manufacturers want a firm aircraft order",
+    "author": "",
+    "sourceRegion": "Asia",
+    "sourceCountry": "India",
+    "defaultCategory": "world",
+    "priority": 87,
+    "language": "en",
+    "category": "world",
+    "subcategory": "general",
+    "region": "Asia",
+    "country": "India",
+    "tags": [
+      "World"
+    ],
+    "rankScore": 70.98
+  },
+  {
     "id": "gn-1bd93fa1f1ff3df3",
     "title": "UGC equity rules, reservation debates gain momentum in U.P. as Assembly election approaches",
     "source": "The Hindu",
@@ -4659,7 +6101,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 75.75
+    "rankScore": 70.97
   },
   {
     "id": "gn-1fc43612db43e507",
@@ -4682,7 +6124,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.72
+    "rankScore": 70.95
   },
   {
     "id": "gn-8631616d2d3d0e84",
@@ -4706,7 +6148,7 @@
       "Russia",
       "Technology"
     ],
-    "rankScore": 78.45
+    "rankScore": 73.69
   },
   {
     "id": "gn-a7588bda4874dc9f",
@@ -4729,7 +6171,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.56
+    "rankScore": 70.84
   },
   {
     "id": "gn-57f62474d7ba6292",
@@ -4752,7 +6194,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.54
+    "rankScore": 70.83
   },
   {
     "id": "gn-d9fd51793d841a4e",
@@ -4798,7 +6240,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.42
+    "rankScore": 70.75
   },
   {
     "id": "gn-c4d0d57407b08627",
@@ -4822,7 +6264,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 75.93
+    "rankScore": 71.27
   },
   {
     "id": "gn-379af9eb1f05cff2",
@@ -5054,7 +6496,7 @@
       "Business",
       "Economy"
     ],
-    "rankScore": 74.65
+    "rankScore": 70.04
   },
   {
     "id": "gn-a6c1da204bff0e5b",
@@ -5078,7 +6520,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 75.75
+    "rankScore": 71.14
   },
   {
     "id": "gn-85c450ac50dc9c4a",
@@ -5103,7 +6545,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 75.75
+    "rankScore": 71.14
   },
   {
     "id": "gn-3356553bf531b678",
@@ -5221,7 +6663,7 @@
       "Business",
       "Banking"
     ],
-    "rankScore": 78.97
+    "rankScore": 74.39
   },
   {
     "id": "gn-eb11002145ce98c0",
@@ -5361,7 +6803,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 74.47
+    "rankScore": 69.92
   },
   {
     "id": "gn-43bcf3478a6ce784",
@@ -5432,7 +6874,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 78.82
+    "rankScore": 74.28
   },
   {
     "id": "gn-9ba75bcd3dcb2ad9",
@@ -5575,7 +7017,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 77.05
+    "rankScore": 72.55
   },
   {
     "id": "gn-fd4cd24dfae80cd5",
@@ -5669,7 +7111,7 @@
       "Business",
       "Banking"
     ],
-    "rankScore": 74.16
+    "rankScore": 69.71
   },
   {
     "id": "gn-088b2e8435d2818d",
@@ -5836,7 +7278,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 73.95
+    "rankScore": 69.56
   },
   {
     "id": "gn-b3acbba8f41cd0e0",
@@ -6049,7 +7491,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 79.3
+    "rankScore": 74.95
   },
   {
     "id": "gn-38acabfea6aa9af1",
@@ -6073,7 +7515,7 @@
       "Culture",
       "Books"
     ],
-    "rankScore": 75.41
+    "rankScore": 71.07
   },
   {
     "id": "gn-d5c718a8511e2f74",
@@ -6143,7 +7585,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 73.7
+    "rankScore": 69.38
   },
   {
     "id": "gn-0f90f96247b905c6",
@@ -6191,7 +7633,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.17
+    "rankScore": 70.91
   },
   {
     "id": "gn-da9e01c6ea45281f",
@@ -6216,7 +7658,7 @@
       "Business",
       "Economy"
     ],
-    "rankScore": 75.14
+    "rankScore": 70.89
   },
   {
     "id": "gn-5c63dd7277e827e4",
@@ -6288,7 +7730,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 77.74
+    "rankScore": 73.53
   },
   {
     "id": "gn-acf4378e6ca041ae",
@@ -6314,7 +7756,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 77.74
+    "rankScore": 73.53
   },
   {
     "id": "gn-73945aae1b0f4635",
@@ -6338,7 +7780,7 @@
       "Middle East",
       "Politics"
     ],
-    "rankScore": 73.33
+    "rankScore": 69.13
   },
   {
     "id": "gn-cf59c6b2997b53d1",
@@ -6361,7 +7803,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 77.71
+    "rankScore": 73.51
   },
   {
     "id": "gn-9d3f19b2b0a915d1",
@@ -6407,7 +7849,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 73.27
+    "rankScore": 69.08
   },
   {
     "id": "gn-a9a0f12b5f5b9575",
@@ -6527,7 +7969,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.32
+    "rankScore": 72.2
   },
   {
     "id": "gn-dc606b9d315a8cd8",
@@ -6551,7 +7993,7 @@
       "Russia",
       "World"
     ],
-    "rankScore": 78.42
+    "rankScore": 74.33
   },
   {
     "id": "gn-9d6566c1a32e5619",
@@ -6575,7 +8017,7 @@
       "Environment",
       "Energy"
     ],
-    "rankScore": 74.56
+    "rankScore": 70.48
   },
   {
     "id": "gn-5937dd4769c08bbd",
@@ -6648,7 +8090,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 74.44
+    "rankScore": 70.39
   },
   {
     "id": "gn-c55995836a30718e",
@@ -6673,7 +8115,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 72.62
+    "rankScore": 68.62
   },
   {
     "id": "gn-392c20d634ae3502",
@@ -6697,7 +8139,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 75.26
+    "rankScore": 71.3
   },
   {
     "id": "gn-d43605a83a6da942",
@@ -6722,7 +8164,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 77.46
+    "rankScore": 73.49
   },
   {
     "id": "gn-473728ca251d6b35",
@@ -6796,7 +8238,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 76.76
+    "rankScore": 72.84
   },
   {
     "id": "gn-c661db02f408c7a1",
@@ -6819,7 +8261,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 75.65
+    "rankScore": 71.73
   },
   {
     "id": "gn-fc76362581229a88",
@@ -6845,7 +8287,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 73.79
+    "rankScore": 69.93
   },
   {
     "id": "gn-cf1b098d41075c2d",
@@ -6870,7 +8312,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 76.54
+    "rankScore": 72.68
   },
   {
     "id": "gn-c600ca6bb2c3fa97",
@@ -6893,7 +8335,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.54
+    "rankScore": 72.68
   },
   {
     "id": "gn-1e7ea9863f4083b7",
@@ -6917,7 +8359,7 @@
       "China",
       "World"
     ],
-    "rankScore": 73.79
+    "rankScore": 69.93
   },
   {
     "id": "gn-218057cd2064188d",
@@ -6940,7 +8382,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 74.34
+    "rankScore": 70.48
   },
   {
     "id": "gn-c8f2cd7449f26ce8",
@@ -6987,7 +8429,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 76.33
+    "rankScore": 72.53
   },
   {
     "id": "gn-28412978a5cd8812",
@@ -7061,7 +8503,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 71.82
+    "rankScore": 68.05
   },
   {
     "id": "gn-c9e4af605954b904",
@@ -7085,7 +8527,7 @@
       "Health",
       "Public Health"
     ],
-    "rankScore": 71.8
+    "rankScore": 68.04
   },
   {
     "id": "gn-d535ab4e9e4a4f5b",
@@ -7110,7 +8552,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 71.67
+    "rankScore": 67.95
   },
   {
     "id": "gn-184f82efe21c3217",
@@ -7134,7 +8576,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 73.31
+    "rankScore": 69.59
   },
   {
     "id": "gn-6ffeca60824d9071",
@@ -7252,7 +8694,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 75.92
+    "rankScore": 72.23
   },
   {
     "id": "gn-f9b22db9229784af",
@@ -7323,7 +8765,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 75.88
+    "rankScore": 72.21
   },
   {
     "id": "gn-54a71ec3b253f98b",
@@ -7419,7 +8861,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 72.82
+    "rankScore": 69.23
   },
   {
     "id": "gn-848b0a780dbb33cd",
@@ -7469,7 +8911,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 72.75
+    "rankScore": 69.19
   },
   {
     "id": "gn-928440b801c6d2cc",
@@ -7494,7 +8936,7 @@
       "Russia",
       "World"
     ],
-    "rankScore": 72.71
+    "rankScore": 69.16
   },
   {
     "id": "gn-12978def514b1ca8",
@@ -7518,7 +8960,7 @@
       "China",
       "World"
     ],
-    "rankScore": 72.7
+    "rankScore": 69.15
   },
   {
     "id": "gn-763c66663b778f7d",
@@ -7542,7 +8984,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 71.04
+    "rankScore": 67.49
   },
   {
     "id": "gn-64cff4f5d0de3b2e",
@@ -7565,7 +9007,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 74.34
+    "rankScore": 70.79
   },
   {
     "id": "gn-739a2bee42024203",
@@ -7590,7 +9032,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 73.24
+    "rankScore": 69.69
   },
   {
     "id": "gn-bd284e6c4ff1b334",
@@ -7613,7 +9055,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 62.26
+    "rankScore": 59.24
   },
   {
     "id": "gn-025d3ed1f64121d8",
@@ -7637,7 +9079,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 72.14
+    "rankScore": 68.59
   },
   {
     "id": "gn-7ddf33bdc3828f50",
@@ -7661,7 +9103,7 @@
       "Culture",
       "Books"
     ],
-    "rankScore": 71.03
+    "rankScore": 67.48
   },
   {
     "id": "gn-001fd28676ea2a97",
@@ -7782,7 +9224,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 73.64
+    "rankScore": 70.13
   },
   {
     "id": "gn-85805471d30d31f9",
@@ -7807,7 +9249,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 70.88
+    "rankScore": 67.38
   },
   {
     "id": "gn-9d6072e97f9e2a96",
@@ -7831,7 +9273,7 @@
       "Technology",
       "Crypto"
     ],
-    "rankScore": 72.46
+    "rankScore": 68.97
   },
   {
     "id": "gn-804b3e030c1b3515",
@@ -7854,7 +9296,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 73.39
+    "rankScore": 69.95
   },
   {
     "id": "gn-432b1f6c8b6e9866",
@@ -7905,7 +9347,7 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 72.18
+    "rankScore": 68.77
   },
   {
     "id": "gn-5a4cfc530c4774f0",
@@ -7931,7 +9373,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 73.72
+    "rankScore": 70.34
   },
   {
     "id": "gn-cf7fbb23e939bfc1",
@@ -7955,7 +9397,7 @@
       "China",
       "World"
     ],
-    "rankScore": 72.01
+    "rankScore": 68.64
   },
   {
     "id": "gn-ecb87ce91a44a50b",
@@ -7978,7 +9420,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 73.08
+    "rankScore": 69.72
   },
   {
     "id": "gn-b1687ff38c3f5b51",
@@ -8001,7 +9443,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.82
+    "rankScore": 72.46
   },
   {
     "id": "gn-18fb6a5273597350",
@@ -8073,7 +9515,32 @@
       "Technology",
       "Ai"
     ],
-    "rankScore": 73.36
+    "rankScore": 70.08
+  },
+  {
+    "id": "gn-3a6165930d967388",
+    "title": "US school group that educates children using AI prepares to open London branch",
+    "source": "The Guardian",
+    "sourceId": "the-guardian",
+    "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+    "publishedAt": "2027-01-01T12:00:19Z",
+    "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using...",
+    "author": "Richard Adams and Ena Saracevic",
+    "sourceRegion": "Europe",
+    "sourceCountry": "United Kingdom",
+    "defaultCategory": "world",
+    "priority": 94,
+    "language": "en",
+    "category": "technology",
+    "subcategory": "ai",
+    "region": "Europe",
+    "country": "London",
+    "tags": [
+      "Artificial Intelligence",
+      "Technology",
+      "Ai"
+    ],
+    "rankScore": 71.17
   },
   {
     "id": "gn-f9a54559277c2126",
@@ -8097,7 +9564,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 72.24
+    "rankScore": 68.97
   },
   {
     "id": "gn-deb373452b156d4e",
@@ -8120,7 +9587,7 @@
     "tags": [
       "Politics"
     ],
-    "rankScore": 70.04
+    "rankScore": 66.77
   },
   {
     "id": "gn-702f9b3424984f7f",
@@ -8143,7 +9610,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 71.69
+    "rankScore": 68.42
   },
   {
     "id": "gn-48cfadb534398adf",
@@ -8190,7 +9657,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 73.2
+    "rankScore": 69.96
   },
   {
     "id": "gn-662e3704e26d17aa",
@@ -8214,7 +9681,7 @@
       "Culture",
       "Books"
     ],
-    "rankScore": 71.53
+    "rankScore": 68.29
   },
   {
     "id": "gn-58b3934910049fbe",
@@ -8237,7 +9704,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 75.34
+    "rankScore": 72.12
   },
   {
     "id": "gn-c982ffb7150d0070",
@@ -8260,7 +9727,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 69.81
+    "rankScore": 66.59
   },
   {
     "id": "gn-e56496bb6ebebf55",
@@ -8286,7 +9753,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 71.44
+    "rankScore": 68.23
   },
   {
     "id": "gn-c9b205230a83dbfb",
@@ -8310,7 +9777,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 71.43
+    "rankScore": 68.22
   },
   {
     "id": "gn-52ee811dee6d3d2f",
@@ -8333,7 +9800,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 72.47
+    "rankScore": 69.28
   },
   {
     "id": "gn-2d1996fd57c068a7",
@@ -8356,7 +9823,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 69.7
+    "rankScore": 66.51
   },
   {
     "id": "gn-01a2a37c3fcfa754",
@@ -8379,7 +9846,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 71.29
+    "rankScore": 68.12
   },
   {
     "id": "gn-4e39942c6001c929",
@@ -8449,7 +9916,7 @@
       "Technology",
       "Cybersecurity"
     ],
-    "rankScore": 71.1
+    "rankScore": 67.98
   },
   {
     "id": "gn-e75144d5da932a72",
@@ -8522,7 +9989,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 70.91
+    "rankScore": 67.84
   },
   {
     "id": "gn-180f05d72005736f",
@@ -8547,7 +10014,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 70.86
+    "rankScore": 67.8
   },
   {
     "id": "gn-2f5662b0c3b1515d",
@@ -8571,7 +10038,7 @@
       "Technology",
       "Gadgets"
     ],
-    "rankScore": 73.53
+    "rankScore": 70.49
   },
   {
     "id": "gn-dfa556683c9ceef4",
@@ -8597,7 +10064,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 70.78
+    "rankScore": 67.74
   },
   {
     "id": "gn-688cb989ca3d9adb",
@@ -8622,7 +10089,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 69.12
+    "rankScore": 66.09
   },
   {
     "id": "gn-1c2dd1b4cd7c3c11",
@@ -8647,7 +10114,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 69.12
+    "rankScore": 66.09
   },
   {
     "id": "gn-8e25c364e5ca5256",
@@ -8672,7 +10139,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 69.12
+    "rankScore": 66.09
   },
   {
     "id": "gn-589e78a97a41c46c",
@@ -8696,7 +10163,7 @@
       "Technology",
       "Software"
     ],
-    "rankScore": 73.47
+    "rankScore": 70.44
   },
   {
     "id": "gn-4e2a03cef425e3f7",
@@ -8719,7 +10186,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 71.78
+    "rankScore": 68.77
   },
   {
     "id": "gn-03739adc22c29b05",
@@ -8742,7 +10209,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 74.39
+    "rankScore": 71.41
   },
   {
     "id": "gn-0d580da405bd5d44",
@@ -8766,7 +10233,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 68.88
+    "rankScore": 65.9
   },
   {
     "id": "gn-107f09a9073c2b71",
@@ -8815,7 +10282,7 @@
       "Health",
       "Medicine"
     ],
-    "rankScore": 70.43
+    "rankScore": 67.48
   },
   {
     "id": "gn-72d42041115d2656",
@@ -8839,7 +10306,7 @@
       "Sports",
       "Basketball"
     ],
-    "rankScore": 71.48
+    "rankScore": 68.54
   },
   {
     "id": "gn-b6ce13262bb7c3f7",
@@ -8863,7 +10330,7 @@
       "Environment",
       "Energy"
     ],
-    "rankScore": 70.34
+    "rankScore": 67.42
   },
   {
     "id": "gn-99a134313c1e0a4d",
@@ -8886,7 +10353,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 70.26
+    "rankScore": 67.35
   },
   {
     "id": "gn-f68ddaae85f81cf9",
@@ -8909,7 +10376,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 69.96
+    "rankScore": 67.13
   },
   {
     "id": "gn-8b2b0fe012a72005",
@@ -8934,7 +10401,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 69.93
+    "rankScore": 67.11
   },
   {
     "id": "gn-84fecc1b6abd450d",
@@ -8959,7 +10426,7 @@
       "China",
       "World"
     ],
-    "rankScore": 69.93
+    "rankScore": 67.11
   },
   {
     "id": "gn-6bfefc7eb2e5c786",
@@ -8983,7 +10450,7 @@
       "United Kingdom",
       "World"
     ],
-    "rankScore": 72.68
+    "rankScore": 69.86
   },
   {
     "id": "gn-ddf9e7d4ff28d044",
@@ -9008,7 +10475,7 @@
       "Science",
       "Space"
     ],
-    "rankScore": 69.93
+    "rankScore": 67.11
   },
   {
     "id": "gn-ecf85928a3ad182e",
@@ -9032,7 +10499,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 71.03
+    "rankScore": 68.21
   },
   {
     "id": "gn-44e6c496c479ad36",
@@ -9055,7 +10522,7 @@
     "tags": [
       "Politics"
     ],
-    "rankScore": 70.48
+    "rankScore": 67.66
   },
   {
     "id": "gn-7396ac17275e1503",
@@ -9078,7 +10545,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 69.93
+    "rankScore": 67.11
   },
   {
     "id": "gn-a3112adc697f3dc7",
@@ -9101,7 +10568,7 @@
     "tags": [
       "Technology"
     ],
-    "rankScore": 61.31
+    "rankScore": 58.91
   },
   {
     "id": "gn-c949a0fa071fd6c4",
@@ -9124,7 +10591,7 @@
     "tags": [
       "Science"
     ],
-    "rankScore": 69.93
+    "rankScore": 67.11
   },
   {
     "id": "gn-918407177073f2d5",
@@ -9148,7 +10615,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 70.48
+    "rankScore": 67.66
   },
   {
     "id": "gn-930a044edcd56cc0",
@@ -9173,7 +10640,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 68.25
+    "rankScore": 65.44
   },
   {
     "id": "gn-c48f510338720ea8",
@@ -9196,7 +10663,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 68.23
+    "rankScore": 65.42
   },
   {
     "id": "gn-1cacce3de601b31c",
@@ -9220,7 +10687,7 @@
       "Health",
       "Medicine"
     ],
-    "rankScore": 68.21
+    "rankScore": 65.4
   },
   {
     "id": "gn-006ad08bde460354",
@@ -9243,7 +10710,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 68.2
+    "rankScore": 65.4
   },
   {
     "id": "gn-4963938f9530881a",
@@ -9266,7 +10733,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 68.19
+    "rankScore": 65.39
   },
   {
     "id": "gn-3c0ddcb739575bc7",
@@ -9290,7 +10757,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 70.89
+    "rankScore": 68.11
   },
   {
     "id": "gn-ed019384e7cb95fe",
@@ -9313,7 +10780,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 68.14
+    "rankScore": 65.35
   },
   {
     "id": "gn-442dbef71db8c0aa",
@@ -9382,7 +10849,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 70.78
+    "rankScore": 68.02
   },
   {
     "id": "gn-f842c9674f39fe0a",
@@ -9475,7 +10942,7 @@
     "tags": [
       "Sports"
     ],
-    "rankScore": 70.71
+    "rankScore": 67.97
   },
   {
     "id": "gn-b803cbb9ab459342",
@@ -9499,7 +10966,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 67.95
+    "rankScore": 65.21
   },
   {
     "id": "gn-785a7f90fe0cbb76",
@@ -9523,7 +10990,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 67.95
+    "rankScore": 65.21
   },
   {
     "id": "gn-fef7994fa7cb8b9f",
@@ -9570,7 +11037,7 @@
       "Sports",
       "Basketball"
     ],
-    "rankScore": 70.66
+    "rankScore": 67.93
   },
   {
     "id": "gn-e58782e88a692ec7",
@@ -9663,7 +11130,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 69.53
+    "rankScore": 66.81
   },
   {
     "id": "gn-13ed67f608e4bce5",
@@ -9710,7 +11177,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 69.52
+    "rankScore": 66.8
   },
   {
     "id": "gn-e793b99ecc736de2",
@@ -9734,7 +11201,7 @@
       "Middle East",
       "World"
     ],
-    "rankScore": 69.51
+    "rankScore": 66.79
   },
   {
     "id": "gn-afe27f0a419c8857",
@@ -9757,7 +11224,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 69.5
+    "rankScore": 66.79
   },
   {
     "id": "gn-1aa6d5bd0fef544a",
@@ -9781,7 +11248,7 @@
       "Culture",
       "Music"
     ],
-    "rankScore": 69.49
+    "rankScore": 66.78
   },
   {
     "id": "gn-ce77e68d3a1d8cb7",
@@ -9807,7 +11274,7 @@
       "Politics",
       "Diplomacy"
     ],
-    "rankScore": 69.48
+    "rankScore": 66.77
   },
   {
     "id": "gn-4ad9910de1d9d155",
@@ -9856,7 +11323,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 71.02
+    "rankScore": 68.34
   },
   {
     "id": "gn-1e2097fb0719656c",
@@ -9879,7 +11346,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 60.36
+    "rankScore": 58.08
   },
   {
     "id": "gn-078e3b12f4f20eb3",
@@ -9949,7 +11416,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 73.19
+    "rankScore": 70.52
   },
   {
     "id": "gn-0a569dfcbe6a0887",
@@ -10127,7 +11594,7 @@
       "Politics",
       "Us Politics"
     ],
-    "rankScore": 60.21
+    "rankScore": 57.97
   },
   {
     "id": "gn-0e1271bf3cc7122a",
@@ -10175,7 +11642,7 @@
       "Culture",
       "Books"
     ],
-    "rankScore": 69.15
+    "rankScore": 66.52
   },
   {
     "id": "gn-bdda60a1f186605d",
@@ -10224,7 +11691,7 @@
       "Technology",
       "Gadgets"
     ],
-    "rankScore": 71.9
+    "rankScore": 69.27
   },
   {
     "id": "gn-4d2a29e407fbe07e",
@@ -10272,7 +11739,7 @@
       "Politics",
       "Elections"
     ],
-    "rankScore": 69.15
+    "rankScore": 66.52
   },
   {
     "id": "gn-2946dbcd33f87ac3",
@@ -10295,7 +11762,7 @@
     "tags": [
       "World"
     ],
-    "rankScore": 72.99
+    "rankScore": 70.36
   },
   {
     "id": "gn-60dfea0bd7376995",
@@ -10343,7 +11810,7 @@
       "Sports",
       "Football"
     ],
-    "rankScore": 70.18
+    "rankScore": 67.57
   },
   {
     "id": "gn-8d0f21fab450dde1",
@@ -10415,7 +11882,7 @@
       "China",
       "World"
     ],
-    "rankScore": 69.0
+    "rankScore": 66.41
   },
   {
     "id": "gn-901ff47afd7e7e90",
@@ -10439,7 +11906,7 @@
       "Public Health",
       "Health"
     ],
-    "rankScore": 70.06
+    "rankScore": 67.48
   },
   {
     "id": "gn-543f050174e853ba",
@@ -10489,1425 +11956,5 @@
       "Us Politics"
     ],
     "rankScore": 68.96
-  },
-  {
-    "id": "gn-fb46ff506f95c57e",
-    "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
-    "publishedAt": "2027-01-01T08:43:39Z",
-    "summary": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "culture",
-    "subcategory": "music",
-    "region": "Middle East",
-    "country": "Qatar",
-    "tags": [
-      "Culture",
-      "Music"
-    ],
-    "rankScore": 91.75
-  },
-  {
-    "id": "gn-d8e0c0ae5afeee02",
-    "title": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece",
-    "publishedAt": "2027-01-01T08:41:57Z",
-    "summary": "In November 2025, the International Crimes Tribunal of Bangladesh sentenced Ms. Hasina to death holding her responsible for the killing of nearly 1400 people in the crackdown of July-August 2024",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 88.92
-  },
-  {
-    "id": "gn-0531debebea10e7d",
-    "title": "Israeli attacks in Gaza kill 14, including two children",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-    "publishedAt": "2027-01-01T08:36:29Z",
-    "summary": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "health",
-    "subcategory": "public health",
-    "region": "Middle East",
-    "country": "Israel",
-    "tags": [
-      "Middle East",
-      "Public Health",
-      "Health"
-    ],
-    "rankScore": 91.38
-  },
-  {
-    "id": "gn-f7d88cbba670168e",
-    "title": "Loudest Burp Record: Kimberly Winter hits 108 decibels; tops her 107.3-decibel mark",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/us/in-springfield-virginia-kimberly-winter-broke-her-own-guinness-world-records-title-by-producing-a-108-decibel-burp-the-march-2026-attempt-raised-the-bar-from-her-previous-107-3-decibel-record-and-was-featured-in-guinnesss-year-end-review/articleshow/137189789.cms",
-    "publishedAt": "2027-01-01T08:31:00Z",
-    "summary": "Kimberly Winter set the women’s loudest burp record at 108 decibels in Springfield on March 12, 2026, surpassing her earlier 107.3-decibel mark. She first claimed the title in 2023 after a bar incident. Guinness used C-weighted...",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 87.25
-  },
-  {
-    "id": "gn-4eaea4d043925926",
-    "title": "A 92-year-old woman tripped on lifted Costco floor tape; judge lets main claim proceed",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/us/a-92-year-old-woman-caught-her-foot-under-a-lifted-strip-of-yellow-floor-tape-near-a-costco-food-court-and-fell-costco-asked-a-judge-to-throw-out-her-case-but-he-says-a-jury-can-hear-her-main-claim/articleshow/137188447.cms",
-    "publishedAt": "2027-01-01T08:31:00Z",
-    "summary": "Judge Thrash let Segan’s premises-liability claim against Costco move forward, leaving jurors to decide whether the company knew about a hazard. Segan said her foot caught under lifted tape at Costco’s food court in March 2024. Costco...",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 87.25
-  },
-  {
-    "id": "gn-2474ce04ff45d200",
-    "title": "Focusing on Ocean Park’s finances ignores its scientific potential",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379944/focusing-ocean-parks-finances-ignores-its-scientific-potential",
-    "publishedAt": "2027-01-01T08:30:09Z",
-    "summary": "Hong Kong is hearing the wrong story about Ocean Park. Focusing too much on dollars and cents ignores the true value it can provide to the city. In March, a veterinary team at Ocean Park operated on a cownose ray whose stomach had...",
-    "author": "Ryan Ip,David Yu Chak-wai",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "environment",
-    "subcategory": "conservation",
-    "region": "Asia",
-    "country": "Hong Kong",
-    "tags": [
-      "Environment",
-      "Conservation"
-    ],
-    "rankScore": 68.77
-  },
-  {
-    "id": "gn-9f1d24ab7cfe54c4",
-    "title": "Three IT corridor routes to get additional Telangana RTC buses",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/Hyderabad/three-it-corridor-routes-to-get-additional-telangana-rtc-buses/article71877111.ece",
-    "publishedAt": "2027-01-01T08:29:34Z",
-    "summary": "Telangana RTC to add 31 buses on Patancheru-Airport, Miyapur-IT corridor and Bachupally-Waverock routes",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 88.28
-  },
-  {
-    "id": "gn-1d5604e647979acc",
-    "title": "Can growing Dragons lose tag as Wales' bottom team?",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cklyynjd2en6o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2027-01-01T08:28:48Z",
-    "summary": "Dragons aim to keep hitting milestones in their progress under Filo Tiatia in the United Rugby Championship (URC).",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
-    "language": "en",
-    "category": "sports",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "Sports"
-    ],
-    "rankScore": 90.44
-  },
-  {
-    "id": "gn-cde62bc28322c148",
-    "title": "‘Karnan Family’: Vijay Antony teams up with ‘Ayothi’ director for his next",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/entertainment/movies/karnan-family-vijay-antony-ayothi-director-manthira-moorthy-remya-nambeesan-kvn-productions/article71879529.ece",
-    "publishedAt": "2027-01-01T08:28:47Z",
-    "summary": "Said to be a film based on a true story, the film also stars Remya Nambeesan, Dravid Selvam, and Akshara Kishor",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "culture",
-    "subcategory": "film",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Culture",
-      "Film"
-    ],
-    "rankScore": 88.24
-  },
-  {
-    "id": "gn-eef9bbe086ce4c57",
-    "title": "Multi storey integrated outpatient block to come up at Chengalpattu govt. medical college hospital",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/chennai/multi-storey-integrated-outpatient-block-to-come-up-at-chengalpattu-govt-medical-college-hospital/article71876581.ece",
-    "publishedAt": "2027-01-01T08:28:19Z",
-    "summary": "",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 88.22
-  },
-  {
-    "id": "gn-4f78c4708b9be83c",
-    "title": "Visakhapatnam region to get ₹6.75 crore in job incentives at Rozgar Mela on January 2",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-region-to-get-675-crore-in-job-incentives-at-rozgar-mela-on-january-2/article71877005.ece",
-    "publishedAt": "2027-01-01T08:24:17Z",
-    "summary": "Nearly 9,000 first-time employees and more than 183 employers will benefit at events in Visakhapatnam and Atchutapuram",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 88.02
-  },
-  {
-    "id": "gn-0c090d2ec70d8eb5",
-    "title": "2027: Looking ahead, what does the youth aspire to, and expect of themselves and society",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/society/2027-looking-ahead-what-does-the-youth-aspire-to-and-expect-of-themselves-and-society/article71872394.ece",
-    "publishedAt": "2027-01-01T08:23:59Z",
-    "summary": "2026 was a year when the voice of the youth found resonance. From public protests to powerful social media campaigns, they showed the nation that they are a force to reckon with. We speak to a few youngsters on their aspirations and...",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "elections",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Politics",
-      "Elections"
-    ],
-    "rankScore": 88.0
-  },
-  {
-    "id": "gn-482b03d640c62003",
-    "title": "Air India made meaningful improvements in customer experience; still much to accomplish: CEO",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/business/Industry/air-india-made-meaningful-improvements-in-customer-experience-still-much-to-accomplish-ceo/article71879555.ece",
-    "publishedAt": "2027-01-01T08:20:56Z",
-    "summary": "Tewolde Gebremariam said the airline would continue to make necessary investments in cabin products and services as well as work to strengthen Mumbai and Bengaluru as important hubs",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "business",
-    "subcategory": "companies",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Business",
-      "Companies"
-    ],
-    "rankScore": 87.85
-  },
-  {
-    "id": "gn-879c4808bb39034d",
-    "title": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece",
-    "publishedAt": "2027-01-01T08:16:29Z",
-    "summary": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, those deployed in combat zones be immediately withdrawn, and families be provided regular and transparent information about their whereabouts",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "Russia",
-    "tags": [
-      "Russia",
-      "World"
-    ],
-    "rankScore": 87.63
-  },
-  {
-    "id": "gn-760b7e8ad39ed283",
-    "title": "From Havana: Cuba on edge amid fears of another US attack",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-    "publishedAt": "2027-01-01T08:12:45Z",
-    "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Americas",
-    "country": "Us",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 90.2
-  },
-  {
-    "id": "gn-1496afd94aa67849",
-    "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece",
-    "publishedAt": "2027-01-01T08:08:51Z",
-    "summary": "Fr. Jijo Kurian, an Idukki-based Capuchin priest, and his team founded the housing movement in the wake of August 2018 floods in Keralam",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 87.26
-  },
-  {
-    "id": "gn-8be2c2a02470aa3d",
-    "title": "Iran to host foreign ministers of five nations for regional security talks",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-    "publishedAt": "2027-01-01T08:07:19Z",
-    "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Middle East",
-    "country": "Iran",
-    "tags": [
-      "Middle East",
-      "World"
-    ],
-    "rankScore": 89.94
-  },
-  {
-    "id": "gn-aa3b74e5e2b20433",
-    "title": "Chennai rings in 2027 with celebrations; elaborate police security in place",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece",
-    "publishedAt": "2027-01-01T08:05:06Z",
-    "summary": "The Greater Chennai Police made elaborate security arrangements across the city to ensure peaceful celebrations. Police Commissioner A. Amalraj inspected the security arrangements at key locations",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 87.08
-  },
-  {
-    "id": "gn-6f4ed9ad1170f166",
-    "title": "BBC Thrive - your new home for fitness, nutrition and wellbeing content",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2027-01-01T08:00:33Z",
-    "summary": "The BBC is kicking off 2027 with the launch of BBC Thrive, helping audiences across the UK to get moving, eat well and feel good.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
-    "language": "en",
-    "category": "health",
-    "subcategory": "wellness",
-    "region": "Europe",
-    "country": "Uk",
-    "tags": [
-      "United Kingdom",
-      "Health",
-      "Wellness"
-    ],
-    "rankScore": 69.52
-  },
-  {
-    "id": "gn-256a3565b86e5dc5",
-    "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
-    "source": "The Guardian",
-    "sourceId": "the-guardian",
-    "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
-    "publishedAt": "2027-01-01T08:00:14Z",
-    "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap...",
-    "author": "Jane Clinton",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 94,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "British",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 90.7
-  },
-  {
-    "id": "gn-cd454dad866753dd",
-    "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-    "source": "The Guardian",
-    "sourceId": "the-guardian",
-    "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-    "publishedAt": "2027-01-01T08:00:13Z",
-    "summary": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel High-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on the climate. However, some...",
-    "author": "Fiona Harvey Environment editor",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 94,
-    "language": "en",
-    "category": "business",
-    "subcategory": "economy",
-    "region": "Europe",
-    "country": "Uk",
-    "tags": [
-      "United Kingdom",
-      "Business",
-      "Economy"
-    ],
-    "rankScore": 90.7
-  },
-  {
-    "id": "gn-5112d722a6fb7dcd",
-    "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
-    "publishedAt": "2027-01-01T08:00:10Z",
-    "summary": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm...",
-    "author": "Vincent Chow,Chong Ming Lee",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "software",
-    "region": "Asia",
-    "country": "China",
-    "tags": [
-      "Artificial Intelligence",
-      "China",
-      "Technology",
-      "Software"
-    ],
-    "rankScore": 68.42
-  },
-  {
-    "id": "gn-95ce10c14caabbe2",
-    "title": "Over 1,300 fines issued for possession of alternative smoking products since ban",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban",
-    "publishedAt": "2027-01-01T07:58:09Z",
-    "summary": "Hong Kong health authorities have issued more than 1,300 fixed penalty notices for the illegal possession of alternative smoking products, including vape pods and heat sticks, since a ban took effect in April last year. The Tobacco and...",
-    "author": "Emily Hung",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "culture",
-    "subcategory": "books",
-    "region": "Asia",
-    "country": "Hong Kong",
-    "tags": [
-      "Culture",
-      "Books"
-    ],
-    "rankScore": 68.39
-  },
-  {
-    "id": "gn-c198794fd5940b79",
-    "title": "Trinamool’s symbol wars to dominate Bengal politics in 2027",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/west-bengal/trinamools-symbol-wars-to-dominate-bengal-politics-in-2027/article71877054.ece",
-    "publishedAt": "2027-01-01T07:56:46Z",
-    "summary": "Trinamool Congress was set up by Mamata Banerjee on January 1, 1998; both the factions of Trinamool — Mamata AITC and Democratic Trinamool Congress — will observe foundation day on January 1, 2027",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "us politics",
-    "region": "Americas",
-    "country": "Congress",
-    "tags": [
-      "Politics",
-      "Us Politics"
-    ],
-    "rankScore": 86.69
-  },
-  {
-    "id": "gn-5b5cf06130f1e8d9",
-    "title": "Hyderabad Police book 1,472 drunk-driving cases from New Year’s Eve to 6 a.m. on January 1",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-police-book-1472-drunk-driving-cases-from-new-years-eve-to-6-am-on-january-1/article71879323.ece",
-    "publishedAt": "2027-01-01T07:51:28Z",
-    "summary": "Police began the drive by booking six cases between 5 p.m. and 6 p.m. It ended with three cases between 5 a.m. and 6 a.m.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 86.45
-  },
-  {
-    "id": "gn-e527adf3f63a9647",
-    "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-    "source": "BBC News",
-    "sourceId": "bbc-news",
-    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2027-01-01T07:50:49Z",
-    "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 96,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 91.37
-  },
-  {
-    "id": "gn-80c48a0f4bd980bf",
-    "title": "Sharad Pawar admitted to south Mumbai hospital for follow-up tests: Supriya Sule",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/cities/mumbai/sharad-pawar-hospitalised-mumbai-supriya-sule-updates/article71879458.ece",
-    "publishedAt": "2027-01-01T07:41:59Z",
-    "summary": "Earlier, the 86-year-old former Union minister was admitted to Breach Candy Hospital on November 26 with dehydration. He was discharged after 13 days",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "cybersecurity",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Technology",
-      "Cybersecurity"
-    ],
-    "rankScore": 86.02
-  },
-  {
-    "id": "gn-972b1b47438971e0",
-    "title": "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece",
-    "publishedAt": "2027-01-01T07:40:07Z",
-    "summary": "Assam will be the third State in the country to implement the Uniform Civil Code",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 85.93
-  },
-  {
-    "id": "gn-e7175d1768235bff",
-    "title": "Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/kerala/ministry-of-information-and-broadcasting-revokes-broadcasting-licence-of-reporter-tv/article71877651.ece",
-    "publishedAt": "2027-01-01T07:39:14Z",
-    "summary": "The action followed a complaint and legal petition filed by Kitex Group Managing Director and Twenty20 leader Sabu M. Jacob alleging unauthorised licence transfers",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "culture",
-    "subcategory": "film",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Culture",
-      "Film"
-    ],
-    "rankScore": 85.89
-  },
-  {
-    "id": "gn-9a544ee14c53334f",
-    "title": "Forest Department staff injured in elephant attack in Kodagu district",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/karnataka/forest-department-staff-injured-in-elephant-attack-in-kodagu-district/article71879283.ece",
-    "publishedAt": "2027-01-01T07:38:53Z",
-    "summary": "He was part of a team that was driving away a herd of elephants from a coffee plantation on December 31 evening",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 85.88
-  },
-  {
-    "id": "gn-b47440859b5bea37",
-    "title": "No players, no money and four months to form a GB team",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/tennis/articles/cm4ggd1pexdno?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2027-01-01T07:38:37Z",
-    "summary": "How two Spaniards and a nearly 80-year-old Briton took Great Britain to the padel World Championships when hardly anyone knew what the sport was.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
-    "language": "en",
-    "category": "sports",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "Britain",
-    "tags": [
-      "United Kingdom",
-      "Sports"
-    ],
-    "rankScore": 69.27
-  },
-  {
-    "id": "gn-25a0cf2d8690b49f",
-    "title": "Government notifies Telecommunications (Television, Radio and Associated Services) Rules, 2026",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/article71879445.ece",
-    "publishedAt": "2027-01-01T07:36:13Z",
-    "summary": "The scope includes television channels, teleport, DTH, HITS, IPTV, News Agency for television, private radio and community radio",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 85.76
-  },
-  {
-    "id": "gn-a0cc129efb879dbb",
-    "title": "AI note-taking firm Plaud hit by cybersecurity incident; user data including recordings and transcripts accessed",
-    "source": "CNA",
-    "sourceId": "channel-news-asia",
-    "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676",
-    "publishedAt": "2027-01-01T07:34:00Z",
-    "summary": "Recordings, transcriptions and AI summaries belonging to a subset of its customers were accessed by an unauthorised actor, said Plaud.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Singapore",
-    "defaultCategory": "world",
-    "priority": 88,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "cybersecurity",
-    "region": "Asia",
-    "country": "Singapore",
-    "tags": [
-      "Artificial Intelligence",
-      "Cybersecurity",
-      "Technology"
-    ],
-    "rankScore": 86.21
-  },
-  {
-    "id": "gn-0328dd86e8cf59bf",
-    "title": "Devotees throng Vizianagaram temples on New Year’s Day 2027 to offer special prayers",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotees-throng-vizianagaram-temples-on-new-years-day-2027-to-offer-special-prayers/article71878927.ece",
-    "publishedAt": "2027-01-01T07:33:12Z",
-    "summary": "Sri Kanyaka Parameswari temple offered prayers to Goddess Godadevi in its month-long festival, which ends on Bhogi on January 14",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 85.62
-  },
-  {
-    "id": "gn-c6d2c5b123768825",
-    "title": "Forbes 30 Under 30: Mihir Garimella co-founded AI sales startup Actively; raised $68 million",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/us/at-14-indian-origin-student-mihir-garimella-from-pittsburgh-built-a-fruit-fly-inspired-robot-and-won-a-google-science-award-his-ai-startup-has-raised-68-million-and-he-is-on-the-forbes-30-under-30-list/articleshow/137186888.cms",
-    "publishedAt": "2027-01-01T07:31:00Z",
-    "summary": "As a Pittsburgh student, Mihir Garimella used computer science to tackle real-world problems through robotics. At 14, he created FlyBot, a drone collision-avoidance system inspired by fruit flies. The project earned him Google Science...",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "ai",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Artificial Intelligence",
-      "Google",
-      "Technology",
-      "Ai"
-    ],
-    "rankScore": 84.43
-  },
-  {
-    "id": "gn-d3b28f7839ef83b4",
-    "title": "Indian-origin researchers help develop waterproof heart monitor that can be worn for 14 days",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/rest-of-world/indian-origin-researchers-in-australia-helped-develop-a-waterproof-heart-monitor-that-can-be-worn-for-up-to-14-days-without-wires-or-gel-their-lightweight-patch-has-now-entered-clinical-trials-in-perth/articleshow/137164408.cms",
-    "publishedAt": "2027-01-01T07:31:00Z",
-    "summary": "Researchers at Australia's RMIT University have developed a waterproof wireless heart monitor that can be worn for up to 14 days. The patch uses flexible sensors and dry electrodes to record heart activity without the wires and gel used in...",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "science",
-    "subcategory": "research",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Science",
-      "Research"
-    ],
-    "rankScore": 84.43
-  },
-  {
-    "id": "gn-661c25a0ba3c97b0",
-    "title": "UK council ordered to reassess £4.58 million payout to former director with ADHD and PTSD",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/uk/a-london-council-director-lost-her-job-in-2018-after-a-period-of-sick-leave-and-won-4-58-million-for-disability-discrimination-eight-years-after-her-dismissal-a-tribunal-has-ordered-parts-of-the-award-reassessed/articleshow/137160948.cms",
-    "publishedAt": "2027-01-01T07:31:00Z",
-    "summary": "A London tribunal has ordered parts of Rachael Wright-Turner’s £4.58 million disability discrimination compensation award to be reassessed, after finding errors in the calculation of future losses, damages and an ACAS uplift.",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "culture",
-    "subcategory": "film",
-    "region": "Europe",
-    "country": "Uk",
-    "tags": [
-      "United Kingdom",
-      "Culture",
-      "Film"
-    ],
-    "rankScore": 84.43
-  },
-  {
-    "id": "gn-027158f2da4adb5c",
-    "title": "US Minimum Wage Rises In 16 States From January 1; Michigan Sees Biggest Increase, Washington Leads At $17.73 An Hour",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/us/minimum-wages-rise-in-16-us-states-on-january-1-affecting-more-than-6-6-million-workers-with-michigan-getting-the-biggest-jump-from-13-73-to-15-an-hour-and-washington-state-now-paying-the-highest-at-17-73/articleshow/137217928.cms",
-    "publishedAt": "2027-01-01T07:31:00Z",
-    "summary": "As 2027 begins, minimum wages are rising in 16 US states, affecting an estimated 6.6 million workers. Michigan is seeing the largest increase, with its hourly rate climbing to $15, while Washington state now has the country's highest state...",
-    "author": "TOI World Desk",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Americas",
-    "country": "Us",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 84.43
-  },
-  {
-    "id": "gn-0102fc67ff82a3b9",
-    "title": "Why is the government seeking citizens’ inputs on online safety? | Explained",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece",
-    "publishedAt": "2027-01-01T07:30:23Z",
-    "summary": "The paper seeks wider deliberation on whether to have a dedicated statutory framework given the rapid evolution of online harms arising from both the conduct of individual offenders and the design of digital services",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "science",
-    "subcategory": "biology",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Science",
-      "Biology"
-    ],
-    "rankScore": 85.5
-  },
-  {
-    "id": "gn-78233663bc053064",
-    "title": "Hongkongers, mainland visitors mark New Year’s Day with rare PLA garrison visit",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/news/hong-kong/politics/article/3380041/hongkongers-mainland-visitors-mark-new-years-day-rare-pla-garrison-visit",
-    "publishedAt": "2027-01-01T07:30:08Z",
-    "summary": "Hongkongers and mainland Chinese visitors have welcomed the new year by exploring a normally off-limits People’s Liberation Army (PLA) garrison compound, with many saying they relished a rare glimpse inside the military site. Families with...",
-    "author": "Roetta Wang",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "Chinese",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 68.07
-  },
-  {
-    "id": "gn-ec1113979f6007c0",
-    "title": "Praja Seve event in Tikota in Vijayapura on February 2",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/karnataka/praja-seve-event-in-tikota-in-vijayapura-on-february-2/article71877349.ece",
-    "publishedAt": "2027-01-01T07:24:35Z",
-    "summary": "Deputy Commissioner Anand K. holds meeting to review preparations",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 85.25
-  },
-  {
-    "id": "gn-1eb14d98dc73717a",
-    "title": "Who am I? Plus today's other quizzes",
-    "source": "BBC Sport",
-    "sourceId": "bbc-sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cxj00292zr82o?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2027-01-01T07:24:19Z",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "author": "",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "sports",
-    "priority": 91,
-    "language": "en",
-    "category": "health",
-    "subcategory": "public health",
-    "region": "Europe",
-    "country": "United Kingdom",
-    "tags": [
-      "Public Health",
-      "Health"
-    ],
-    "rankScore": 73.92
-  },
-  {
-    "id": "gn-7d79fb5262f2306a",
-    "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
-    "publishedAt": "2027-01-01T07:23:11Z",
-    "summary": "A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "health",
-    "subcategory": "public health",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "Public Health",
-      "Health"
-    ],
-    "rankScore": 85.19
-  },
-  {
-    "id": "gn-3bf7d20420dadde0",
-    "title": "Cyberabad traffic police review traffic management amid Miyapur flyover, NH-65 works",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/telangana/cyberabad-traffic-police-review-traffic-management-amid-miyapur-flyover-nh-65-works/article71877487.ece",
-    "publishedAt": "2027-01-01T07:20:07Z",
-    "summary": "",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 85.06
-  },
-  {
-    "id": "gn-afeae7ff14e91a7d",
-    "title": "Crimes in Bapatla district fall 29.23% in 2026 while cybercrime cases rise, says SP",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/andhra-pradesh/crimes-in-bapatla-district-fall-2923-in-2026-while-cybercrime-cases-rise-says-sp/article71876194.ece",
-    "publishedAt": "2027-01-01T07:19:09Z",
-    "summary": "Crimes against women fell 22.6% and road deaths 13.97%, while the police seized 285.583 kg of ganja and arrested 81 persons in narcotics cases",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 85.02
-  },
-  {
-    "id": "gn-9cae5b7a735d55b8",
-    "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-    "publishedAt": "2027-01-01T07:19:03Z",
-    "summary": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "sports",
-    "subcategory": "basketball",
-    "region": "Middle East",
-    "country": "Qatar",
-    "tags": [
-      "Sports",
-      "Basketball"
-    ],
-    "rankScore": 87.76
-  },
-  {
-    "id": "gn-a500c36d7234df71",
-    "title": "Suicide by woman in Belagavi triggers demand for action against private finance companies that ‘harass farmers for loan repayment’",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/karnataka/suicide-by-woman-in-belagavi-triggers-demand-for-action-against-private-finance-companies-that-harass-farmers-for-loan-repayment/article71876672.ece",
-    "publishedAt": "2027-01-01T07:12:27Z",
-    "summary": "Shobha Hiremath (52), a resident of Kokatanur village in Belagavi district, was found dead in her home on December 31",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 84.73
-  },
-  {
-    "id": "gn-7145855b97f0b786",
-    "title": "Cold weather prevails in Punjab and Haryana; Faridkot reels at 1.2°C",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/punjab/cold-weather-prevails-in-punjab-and-haryana-faridkot-reels-at-12c/article71879343.ece",
-    "publishedAt": "2027-01-01T07:10:57Z",
-    "summary": "According to the MeT Office in Chandigarh, among other places in Punjab, Amritsar recorded a low of 3.9°C",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 84.67
-  },
-  {
-    "id": "gn-1679c8eedc41b7b4",
-    "title": "Minister for Scheduled Tribes Welfare T. Raghumurthy directs officials to complete electrification for 120 borewells by March 2027",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/karnataka/minister-for-scheduled-tribes-welfare-t-raghumurthy-directs-officials-to-complete-electrification-for-120-borewells-by-march-2027/article71877074.ece",
-    "publishedAt": "2027-01-01T07:10:55Z",
-    "summary": "Ensure transparency and quality in SCSP-TSP works, Minister tells officials",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 84.67
-  },
-  {
-    "id": "gn-d53741e66b67f8e3",
-    "title": "Eisenkot is carrying on Netanyahu’s settlement project",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-    "publishedAt": "2027-01-01T07:10:41Z",
-    "summary": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Middle East",
-    "country": "Israel",
-    "tags": [
-      "Middle East",
-      "World"
-    ],
-    "rankScore": 87.41
-  },
-  {
-    "id": "gn-e1f036ecd4766e88",
-    "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-    "publishedAt": "2027-01-01T07:10:27Z",
-    "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Africa",
-    "country": "Ethiopia",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 87.4
-  },
-  {
-    "id": "gn-a5c518b957b52d12",
-    "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-    "publishedAt": "2027-01-01T07:08:24Z",
-    "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Africa",
-    "country": "Nigeria",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 87.31
-  },
-  {
-    "id": "gn-f077743f16f68879",
-    "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-    "publishedAt": "2027-01-01T07:06:38Z",
-    "summary": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "politics",
-    "subcategory": "us politics",
-    "region": "Americas",
-    "country": "Us",
-    "tags": [
-      "Donald Trump",
-      "Politics",
-      "Us Politics"
-    ],
-    "rankScore": 87.24
-  },
-  {
-    "id": "gn-004b5140f1a86bff",
-    "title": "Shelton seeks to take 2026 momentum forward",
-    "source": "CNA",
-    "sourceId": "channel-news-asia",
-    "url": "https://www.channelnewsasia.com/sport/shelton-seeks-take-2026-momentum-forward-6745671",
-    "publishedAt": "2027-01-01T07:06:00Z",
-    "summary": "",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Singapore",
-    "defaultCategory": "world",
-    "priority": 88,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "Singapore",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 85.01
-  },
-  {
-    "id": "gn-e296fd28e15a8cf4",
-    "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-    "source": "Al Jazeera English",
-    "sourceId": "al-jazeera",
-    "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
-    "publishedAt": "2027-01-01T07:04:16Z",
-    "summary": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
-    "author": "",
-    "sourceRegion": "Middle East",
-    "sourceCountry": "Qatar",
-    "defaultCategory": "world",
-    "priority": 92,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Middle East",
-    "country": "Iran",
-    "tags": [
-      "Middle East",
-      "World"
-    ],
-    "rankScore": 87.14
-  },
-  {
-    "id": "gn-87a1bd24fb4892ce",
-    "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national//article71875600.ece",
-    "publishedAt": "2027-01-01T07:02:12Z",
-    "summary": "The tiger deaths for the entire country in 2026 are lower than the 174 deaths recorded in 2025, according to the NTCA.",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 84.31
-  },
-  {
-    "id": "gn-ffa2ff7195eb8fff",
-    "title": "Death of doctor arrested over ‘poison’ liquor post revives rule-of-law debate in China",
-    "source": "South China Morning Post",
-    "sourceId": "scmp",
-    "url": "https://www.scmp.com/news/china/politics/article/3380027/death-doctor-arrested-over-poison-liquor-post-revives-rule-law-debate-china",
-    "publishedAt": "2027-01-01T07:00:14Z",
-    "summary": "Tan Qindong, a former Chinese anaesthesiologist whose arrest over a social media post sparked nationwide discussions on the limits of police power and free speech, died on Monday. He was 47. Tan’s wife, Liu Xuan, wrote on social media on...",
-    "author": "Phoebe Zhang",
-    "sourceRegion": "Asia",
-    "sourceCountry": "Hong Kong",
-    "defaultCategory": "world",
-    "priority": 89,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "China",
-    "tags": [
-      "China",
-      "World"
-    ],
-    "rankScore": 67.74
-  },
-  {
-    "id": "gn-d3ba4f41e893c433",
-    "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-    "source": "The Guardian",
-    "sourceId": "the-guardian",
-    "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
-    "publishedAt": "2027-01-01T06:58:16Z",
-    "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed...",
-    "author": "Achol Arok",
-    "sourceRegion": "Europe",
-    "sourceCountry": "United Kingdom",
-    "defaultCategory": "world",
-    "priority": 94,
-    "language": "en",
-    "category": "technology",
-    "subcategory": "cybersecurity",
-    "region": "Oceania",
-    "country": "Australia",
-    "tags": [
-      "Technology",
-      "Cybersecurity"
-    ],
-    "rankScore": 70.47
-  },
-  {
-    "id": "gn-6ae422e173c5320f",
-    "title": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
-    "source": "The Hindu",
-    "sourceId": "the-hindu",
-    "url": "https://www.thehindu.com/news/national/west-bengal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71879033.ece",
-    "publishedAt": "2027-01-01T06:54:15Z",
-    "summary": "Altogether 320 mine rescue team deployments have been undertaken since the December 13 explosion. At present, two rescue teams are working underground, while another two are on standby on the surface, another official said",
-    "author": "",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 87,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Asia",
-    "country": "India",
-    "tags": [
-      "World"
-    ],
-    "rankScore": 83.98
-  },
-  {
-    "id": "gn-4370231de298df08",
-    "title": "UK bans cigarette and tobacco sales to people born after 2008",
-    "source": "The Times of India",
-    "sourceId": "times-of-india",
-    "url": "https://timesofindia.indiatimes.com/world/uk/uks-first-smoke-free-generation-in-sight-ban-on-cigarette-and-tobacco-sales-to-people-born-after-2008-comes-into-effect/articleshow/137217571.cms",
-    "publishedAt": "2027-01-01T06:50:58Z",
-    "summary": "",
-    "author": "Karan Manral",
-    "sourceRegion": "Asia",
-    "sourceCountry": "India",
-    "defaultCategory": "world",
-    "priority": 85,
-    "language": "en",
-    "category": "world",
-    "subcategory": "general",
-    "region": "Europe",
-    "country": "Uk",
-    "tags": [
-      "United Kingdom",
-      "World"
-    ],
-    "rankScore": 82.75
   }
 ]
